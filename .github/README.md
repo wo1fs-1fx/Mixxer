@@ -6,7 +6,7 @@
 
 <h1 align="center">Mixxer</h1>
 
-<p align="center"><b>Drop a song in, get a 3D audio visualizer out.</b><br>Blender 5.2, rebuilt for one job.</p>
+<p align="center"><b>Drop a song in get a 3D audio visualizer.</b><br>Blender 5.2, rebuilt for one job.</p>
 
 <p align="center">
   <picture>
@@ -18,17 +18,17 @@
   Blender Foundation. Blender is a registered trademark of the Blender Foundation.</sub>
 </p>
 
-> **Mac only for now** (Apple silicon, M1 or later). Windows and Linux builds are planned for future releases.
+> **Mac only** (Apple Metal). Windows and Linux builds are planned for future releases.
 >
-> **Open source** ([GPL-3.0](../LICENSE)). Anyone can take the code and remix it.
+> **Open source** ([GPL-3.0](../LICENSE)).
 
 ## How it works
 
 Drop a song in. In one go, Mixxer:
 
 - **splits it into stems** (drums, bass, vocals and more),
-- **finds the BPM, bars and sections**, and syncs rotations and camera moves to them,
-- **builds a 3D visualizer that reacts to the audio**: kick, snare, hats, bass and vocals can each drive motion, light and effects.
+- **finds the BPM, bars and sections**, and syncs camera spins or movements to the bpm (180 rotations every bar),
+- **builds a 3D visualizer that reacts to the audio**: kick, snare, hats, bass and vocals can each drive motion, light and effects,
 
 A copy built from this code installs the stem splitter with one click the first time (about 350 MB).
 
@@ -85,8 +85,7 @@ Two-second loops from the app's own preset gallery.
 
 ## Demo song
 
-[`Demo/Wraith - wo1fs (early demo).wav`](../Demo/Wraith%20-%20wo1fs%20%28early%20demo%29.wav) is an original by
-wo1fs, at 174 BPM. It is the song in the screenshots above.
+[`Demo/Wraith - wo1fs (early demo).wav`](../Demo/Wraith%20-%20wo1fs%20%28early%20demo%29.wav) early demo song I made awhile back. 174 BPM
 
 ## License
 

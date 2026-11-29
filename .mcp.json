@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mixxer": {
+      "command": "/bin/sh",
+      "args": ["${CLAUDE_PROJECT_DIR:-.}/agent/mcp/mixxer-mcp-server.sh"]
+    }
+  }
+}

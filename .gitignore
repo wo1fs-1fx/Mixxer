@@ -1,0 +1,47 @@
+# What goes to GitHub is the project. The folder on the Mac holds more; what is left out is listed here.
+
+# The built app (build/build_app.py makes it from src/)
+/Mixxer.app/
+
+# Scratch, test material, job logs, the packing list
+/_work/
+/delete me/
+/MANIFEST.sha256
+
+# The earlier accounts' notes about the user and copies of their skills (not part of the app)
+/_handoff/
+
+# Songs: other people's music is never uploaded
+/Songs/
+/Unison/
+/Demo/All Is Fair In Love And Brostep - Mixxer Demo.blend
+
+# No audio or video anywhere, except the demo song (an original by wo1fs)
+*.wav
+*.mp3
+*.flac
+*.aif
+*.aiff
+*.m4a
+*.aac
+*.ogg
+*.opus
+*.wma
+*.caf
+*.mp4
+*.m4v
+*.mov
+*.mkv
+*.webm
+*.avi
+!/Demo/Wraith - wo1fs (early demo).wav
+
+# Local files
+.DS_Store
+._*
+__pycache__/
+*.pyc
+.ruff_cache/
+*.blend1
+waveletNoiseTile.bin
+.claude/settings.local.json

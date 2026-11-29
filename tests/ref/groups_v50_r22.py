@@ -1,0 +1,429 @@
+"""v50: Modular, round 22 ("the audio reactive presets where not my favorite- lets try to stick with modular
+techniques that dont require much model building if any"). Two modules, each worn by several Looks - the presets are
+patches of them, not models:
+
+  MX Cloner   simple shapes - columns, tiles, dots, square frames, bars - cloned on a grid, on rings or down a
+              tunnel, and moved by the song through stacked effectors: the clone's band of the spectrum (Spectrum), a
+              wave (Wave), the kick and the snare (Ripple), a turn stepped on every beat (Turn) and, on rings, each
+              ring going round a whole number of times a phrase so they all line up on its downbeat (Phase). Every
+              effector reads the song Delay x the clone's distance ago (from the middle, or down the tunnel), so
+              everything the song does spreads out across the field; copies of a clone where it was trail behind it
+  MX Screen   a flat screen filling the camera's view that carries the song for a shader to draw on (the Screen
+              surfaces in surfaces_v50: Plasma Lines, Moire, Video Synth, Raster Bars): the beat, the bar and the
+              seconds, the beat stepped, the hits' envelopes, the bass and the energy, and the spectrum across it
+
+Both read the baked audio like groups.py's (MX_DATA_*: plays, scrubs and renders exactly, nothing running at render
+time) and store mx_val / mx_age / mx_u / mx_lvl / mx_hit / mx_kick / mx_glow, so they wear any Surface.
+"""
+import math
+
+from .groups import SPEC_SOURCES, Ctx, _join, _menu_default, data_inputs
+from .groups_v29b import _at_t, _smooth
+from .groups_v44 import _remove, _set_mat
+from .groups_v47 import _parts
+from .groups_v48 import _euler, _level, _on, _rate, _sixteenth, _snap, _xform
+from .nodes import NB, Iface, new_tree
+
+V50_VERSION = 1
+TAU = 2.0 * math.pi
+HALF_PI = 0.5 * math.pi
+
+# (the menus' items: each Menu input is linked to ONE menu switch giving its index - nodes.menu_switch)
+CL_ARRANGE = [('Grid', 0), ('Rings', 1), ('Tunnel', 2)]
+CL_SHAPES = [('Column', 0), ('Tile', 1), ('Dot', 2), ('Frame', 3), ('Bar', 4)]
+
+
+def _f(nb, v):
+    """An integer socket (a menu's index) as a float."""
+    return nb.add(v, 0.0)
+
+
+def _is(nb, v, i):
+    return nb.compare('EQUAL', v, float(i))
+
+
+def _tick_of(nb, b, ease, snap):
+    """A count b stepped: floor(b) + the step eased over the first Ease of each whole (snapped from it with snap 1)."""
+    return nb.add(nb.math('FLOOR', b), _snap(nb, nb.div(nb.math('FRACT', b), nb.math('MAXIMUM', ease, 0.01)), snap))
+
+
+def _shape_box(nb, sx, sy, sz, z0):
+    """A box sx x sy x sz whose bottom (z0 0.5) or middle (z0 0) is at the origin, with its place inside itself stored
+    as mxc_q (-1 .. 1 on each axis) for the shader's edges and faces."""
+    m = nb.node('GeometryNodeMeshCube', {'Size': nb.xyz(1.0, 1.0, 1.0), 'Vertices X': 2, 'Vertices Y': 2,
+                                         'Vertices Z': 2}).outputs['Mesh']
+    m = nb.store(m, 'mxc_q', nb.vmath('SCALE', nb.position(), scale=2.0), data_type='FLOAT_VECTOR')
+    return _xform(nb, m, translate=nb.xyz(0.0, 0.0, z0), scale=nb.xyz(sx, sy, sz))
+
+
+# ------------------------------------------------------------------------------------ MX Cloner
+def build_cloner():
+    """v50: simple shapes cloned and moved by the song. Arrangement - Grid: Count x Count 2 on the floor, Spacing
+    apart, each standing up; Rings: Count rings round the middle in the x-z plane facing you, Spacing apart from Inner
+    Radius out, Count 2 clones on the inmost and Ring Growth more on each ring out; Tunnel: Count frames going away
+    from you along +y, Spacing apart (flying at you Fly frames a beat, wrapping round), each Twist further round.
+    Every clone has a distance d (from the middle; down the tunnel) and a place u (0 - 1: the middle to the edge, the
+    inmost ring to the outmost, near to far), and reads the song at its moment - Delay x d beats ago (and Trail Step
+    x its copy further back for a trail copy) - so whatever the song does spreads out across the clones:
+      Drive  D = Base + Spectrum x its band's level (band by u from Low Band to High Band, snapped to each 16th with
+             Snap) + Wave x cos(2 pi Waves a Beat x beat) (as big as the bass with Wave Bass) + Ripple x the kick's
+             envelope + Snare Ripple x the snare's. D is a Column's or Bar's height, a Tile's lift off the floor (Grid;
+             its size on rings or in the tunnel), a Dot's or Frame's size; Push moves a clone out by (D - Base) (up on
+             the grid, out on the rings).
+      Turn   Turn x the beats so far x Turns a Beat, each step eased over Turn Ease from the beat (Turn Snap) - about
+             z on the grid, about the tunnel's axis, round the middle on rings; half way through a step a clone shrinks
+             by Turn Shrink and rises by Turn Lift (so turning tiles clear each other).
+      Phase  Rings: ring k going round (Phase Turns + k Phase Step) times a phrase of Phrase Bars, so they all line
+             up on the phrase's downbeat - spirals and petals between - smoothly or stepped on the beats (Beat
+             Step).
+    The light (mx_lvl): Rest Light + Light x its level + Kick Light x the kick + a Beat Flash decaying from every beat
+    (the downbeat 1.8 x), as it reaches the clone; a trail copy fades away behind. Parts: 0 the clones (mxc_q their
+    place inside their shape, mxc_s the shape: 0 column, 1 tile, 2 dot, 3 frame, 4 bar), 1 the rings' guide lines."""
+    t = new_tree('MX Cloner')
+    nb, g = NB(t), Iface(t)
+    g.outp('Geometry', 'GEOMETRY')
+    g.panel('Clones')
+    g.inp('Arrangement', 'MENU', key='Arr', description='Grid: a field on the floor, each clone standing up; Rings: '
+          'rings round the middle facing you; Tunnel: frames going away from you')
+    g.inp('Shape', 'MENU', key='Shape', description='What is cloned: a column, a flat tile, a dot, a square frame, a '
+          'thin bar')
+    g.inp('Count', 'INT', 24, 1, 400, description='Grid: across; Rings: how many rings; Tunnel: how many frames')
+    g.inp('Count 2', 'INT', 24, 1, 400, key='Count2', description='Grid: deep; Rings: clones on the inmost ring')
+    g.inp('Ring Growth', 'INT', 0, 0, 64, key='Grow', description='Rings: clones more on each ring out')
+    g.inp('Spacing', 'FLOAT', 0.4, 0.001, 50.0, subtype='DISTANCE', description='Grid: clone to clone; Rings: ring to '
+          'ring; Tunnel: frame to frame')
+    g.inp('Inner Radius', 'FLOAT', 0.4, 0.0, 50.0, subtype='DISTANCE', key='R0', description='Rings: the inmost '
+          'ring\'s radius')
+    g.inp('Size', 'FLOAT', 0.34, 0.001, 50.0, subtype='DISTANCE', description='A clone\'s width (a frame\'s side, a '
+          'dot\'s diameter)')
+    g.inp('Thickness', 'FLOAT', 0.05, 0.001, 10.0, subtype='DISTANCE', key='Thick', description='A tile\'s '
+          'thickness; a frame\'s and a bar\'s width')
+    g.inp('Height', 'FLOAT', 0.0, -50.0, 50.0, subtype='DISTANCE', key='H0', description='The floor (Grid), the '
+          'middle (Rings, Tunnel)')
+    g.inp('Twist', 'FLOAT', 0.0, -6.3, 6.3, subtype='ANGLE', description='Tunnel: each frame turned this much more '
+          'than the one before it')
+    g.inp('Fly', 'FLOAT', 0.0, -16.0, 16.0, description='Tunnel: frames coming at you a beat')
+    g.inp('Guides', 'FLOAT', 0.0, 0.0, 4.0, description='Rings: each ring\'s own line, this bright (0: none)')
+    g.panel('Spectrum')
+    g.inp('Source', 'MENU', key='Source', description='The spectrum whose bands the clones have (the lows in the '
+          'middle, on the inmost ring, near)')
+    g.inp('Low Band', 'FLOAT', 1.0, 0.0, 511.0, key='BandLo')
+    g.inp('High Band', 'FLOAT', 48.0, 0.0, 511.0, key='BandHi')
+    g.inp('Curve', 'FLOAT', 1.5, 0.2, 6.0)
+    g.inp('Gain', 'FLOAT', 1.0, 0.0, 20.0)
+    g.inp('Snap', 'FLOAT', 1.0, 0.0, 1.0, subtype='FACTOR', description='1: each clone snapping to its band on '
+          'every 16th note; 0: following it')
+    g.panel('Drive')
+    g.inp('Base', 'FLOAT', 0.3, -50.0, 50.0, description='The drive at rest: a column\'s height, a dot\'s or frame\'s '
+          'size (x Size), a tile\'s lift')
+    g.inp('Spectrum', 'FLOAT', 1.0, -50.0, 50.0, key='SpecK', description='x the clone\'s band\'s level')
+    g.inp('Wave', 'FLOAT', 0.0, -50.0, 50.0, key='WaveK', description='x a wave rolling out on the beat')
+    g.inp('Waves a Beat', 'FLOAT', 0.5, -8.0, 8.0, key='WaveF')
+    g.inp('Wave Bass', 'FLOAT', 0.5, 0.0, 1.0, subtype='FACTOR', key='WaveB', description='1: the wave as big as the '
+          'bass; 0: always full')
+    g.inp('Ripple', 'FLOAT', 0.0, -50.0, 50.0, key='RipK', description='x the kick racing out')
+    g.inp('Snare Ripple', 'FLOAT', 0.0, -50.0, 50.0, key='SnK', description='x the snare racing out')
+    g.inp('Push', 'FLOAT', 0.0, -50.0, 50.0, description='How far a clone moves out (up on the grid, out on the '
+          'rings) by its drive')
+    g.inp('Delay', 'FLOAT', 0.25, -8.0, 8.0, description='Beats a metre: each clone reads the song this much later '
+          'the further out it is, so the song spreads across them')
+    g.panel('Turn')
+    g.inp('Turn', 'FLOAT', 0.0, -6.3, 6.3, subtype='ANGLE', description='How far each clone turns on every step')
+    g.inp('Turns a Beat', 'FLOAT', 1.0, 0.0, 16.0, key='TurnN', description='Steps a beat')
+    g.inp('Turn Ease', 'FLOAT', 0.4, 0.02, 1.0, subtype='FACTOR', key='TurnE', description='The share of a step the '
+          'turn takes')
+    g.inp('Turn Snap', 'FLOAT', 1.0, 0.0, 1.0, subtype='FACTOR', key='TurnS', description='1: at full speed from '
+          'the beat, settling; 0: easing in and out')
+    g.inp('Turn Shrink', 'FLOAT', 0.0, 0.0, 1.0, subtype='FACTOR', key='Shrink', description='How much a clone '
+          'shrinks half way through a turn')
+    g.inp('Turn Lift', 'FLOAT', 0.0, -10.0, 10.0, subtype='DISTANCE', key='TLift', description='Grid: how far a '
+          'clone rises half way through a turn')
+    g.panel('Phase')
+    g.inp('Phase Turns', 'FLOAT', 0.0, -64.0, 64.0, key='PhA', description='Rings: the turns the inmost ring makes '
+          'a phrase')
+    g.inp('Phase Step', 'FLOAT', 0.0, -16.0, 16.0, key='PhB', description='Rings: the turns more each ring out makes '
+          '(whole numbers line them up on the phrase\'s downbeat)')
+    g.inp('Phrase Bars', 'FLOAT', 8.0, 1.0, 128.0, key='PhBars')
+    g.inp('Beat Step', 'FLOAT', 0.0, 0.0, 1.0, subtype='FACTOR', key='PhStep', description='0: going round '
+          'smoothly; 1: stepping on the beats (over Turn Ease)')
+    g.inp('Trail', 'INT', 0, 0, 48, description='Rings: copies of each clone where it was, fading behind it')
+    g.inp('Trail Step', 'FLOAT', 0.06, 0.002, 2.0, key='TrailS', description='Beats from one trail copy to the next')
+    g.panel('Light')
+    g.inp('Light', 'FLOAT', 1.0, 0.0, 50.0, description='x the clone\'s band\'s level')
+    g.inp('Rest Light', 'FLOAT', 0.05, 0.0, 10.0, key='RestL')
+    g.inp('Kick Light', 'FLOAT', 0.8, 0.0, 50.0, key='KickL', description='The kick racing out as light')
+    g.inp('Beat Flash', 'FLOAT', 0.5, 0.0, 50.0, key='Flash', description='A flash on every beat as it reaches the '
+          'clone (the downbeat 1.8 x)')
+    g.inp('Flash Decay', 'FLOAT', 6.0, 0.1, 50.0, key='FlashD')
+    g.inp('Drop Glow', 'FLOAT', 0.8, 0.0, 10.0, key='DropGlow')
+    g.panel('Look')
+    g.inp('Material', 'MATERIAL', description='The clones (Clone surface: dark glossy bodies, edges and faces lit in '
+          'a gradient from the middle out)')
+    data_inputs(g)
+    g.nodes(nb)
+    C = Ctx(nb, g)
+    src = nb.menu_switch(g.socket('Source'), SPEC_SOURCES)
+    arr = _f(nb, nb.menu_switch(g.socket('Arr'), CL_ARRANGE, data_type='INT'))
+    shp = _f(nb, nb.menu_switch(g.socket('Shape'), CL_SHAPES, data_type='INT'))
+    is_g, is_r, is_t = _is(nb, arr, 0), _is(nb, arr, 1), _is(nb, arr, 2)
+    s_col, s_tile, s_dot, s_frm, s_bar = (_is(nb, shp, i) for i in range(5))
+    sp = g.socket('Spacing')
+    H0 = g.socket('H0')
+    beat_now = _smooth(nb, C, 'ch_beat')
+    rate = _rate(nb, C, C.frame)                                 # (beats a frame now)
+    kick_now = nb.math('MAXIMUM', _smooth(nb, C, 'ch_kick'), 0.0)
+    drop = nb.madd(C.chan_at('ch_drop', C.frame), g.socket('DropGlow'), 1.0)
+    nb.next_col()
+    # ---- Grid: Count x Count 2 on the floor (x across, y deep), the middle at the origin
+    nx = nb.math('MAXIMUM', nb.math('ROUND', g.socket('Count')), 1.0)
+    ny = nb.math('MAXIMUM', nb.math('ROUND', g.socket('Count2')), 1.0)
+    gp = nb.node('GeometryNodePoints', {'Count': nb.float_to_int(nb.mul(nx, ny), 'ROUND'), 'Radius': 0.01}
+                 ).outputs[0]
+    gi = nb.index()
+    gcol = nb.math('FLOORED_MODULO', gi, nx)
+    grow = nb.math('FLOOR', nb.div(gi, nx))
+    gx = nb.mul(nb.sub(gcol, nb.mul(nb.sub(nx, 1.0), 0.5)), sp)
+    gy = nb.mul(nb.sub(grow, nb.mul(nb.sub(ny, 1.0), 0.5)), sp)
+    gd = nb.math('SQRT', nb.add(nb.mul(gx, gx), nb.mul(gy, gy)))
+    gdmax = nb.math('MAXIMUM', nb.mul(nb.mul(sp, 0.5), nb.math('SQRT', nb.add(
+        nb.mul(nb.sub(nx, 1.0), nb.sub(nx, 1.0)), nb.mul(nb.sub(ny, 1.0), nb.sub(ny, 1.0))))), 0.001)
+    gp = nb.node('GeometryNodeSetPosition', {'Geometry': gp, 'Position': nb.xyz(gx, gy, H0)}).outputs[0]
+    for nm, v in (('mxc_d', gd), ('mxc_u', nb.div(gd, gdmax)), ('mxc_k', grow), ('mxc_t', 0.0), ('mxc_c', 0.0),
+                  ('mxc_a', 0.0), ('mxc_r', 0.0)):
+        gp = nb.store(gp, nm, v)
+    nb.next_col()
+    # ---- Rings: ring k (Count of them) at Inner Radius + k Spacing, Count 2 + k Ring Growth clones round it, each
+    # (Trail + 1) times: copy 0 now, copy c where it was c Trail Steps ago
+    nk = nb.math('MAXIMUM', nb.math('ROUND', g.socket('Count')), 1.0)
+    n0 = nb.math('MAXIMUM', nb.math('ROUND', g.socket('Count2')), 1.0)
+    ngr = nb.math('MAXIMUM', nb.math('ROUND', g.socket('Grow')), 0.0)
+    ntr = nb.add(nb.math('MAXIMUM', nb.math('ROUND', g.socket('Trail')), 0.0), 1.0)
+    mper = nb.madd(ngr, nb.sub(nk, 1.0), n0)                    # (the most on a ring: the outmost's)
+    rp = nb.node('GeometryNodePoints', {'Count': nb.float_to_int(nb.mul(nb.mul(nk, mper), ntr), 'ROUND'),
+                                        'Radius': 0.01}).outputs[0]
+    ri = nb.index()
+    rrest = nb.math('FLOOR', nb.div(ri, ntr))
+    # (each point's copy, place on its ring and ring, stored before the extra places on the inner rings go)
+    rp = nb.store(rp, 'mxc_c', nb.math('FLOORED_MODULO', ri, ntr))
+    rp = nb.store(rp, 'mxc_j', nb.math('FLOORED_MODULO', rrest, mper))
+    rp = nb.store(rp, 'mxc_k', nb.math('FLOOR', nb.div(rrest, mper)))
+    rk = nb.named('mxc_k')
+    rn = nb.madd(ngr, rk, n0)
+    rp = nb.node('GeometryNodeDeleteGeometry', props={'domain': 'POINT'}, inputs={
+        'Geometry': rp, 'Selection': nb.compare('GREATER_THAN', nb.named('mxc_j'), nb.sub(rn, 0.5))}).outputs[0]
+    rad = nb.madd(rk, sp, g.socket('R0'))
+    for nm, v in (('mxc_d', rad), ('mxc_u', nb.div(rk, nb.math('MAXIMUM', nb.sub(nk, 1.0), 1.0))),
+                  ('mxc_t', nb.div(nb.named('mxc_c'), ntr)), ('mxc_a', nb.mul(nb.div(nb.named('mxc_j'), rn), TAU)),
+                  ('mxc_r', rad)):
+        rp = nb.store(rp, nm, v)
+    nb.next_col()
+    # ---- Tunnel: frame k at depth s (k Spacing, less Fly x the beats x Spacing, wrapped to the tunnel's length)
+    nt = nb.math('MAXIMUM', nb.math('ROUND', g.socket('Count')), 1.0)
+    tl = nb.mul(nt, sp)
+    tp = nb.node('GeometryNodePoints', {'Count': nb.float_to_int(nt, 'ROUND'), 'Radius': 0.01}).outputs[0]
+    ti = nb.index()
+    ts = nb.math('FLOORED_MODULO', nb.sub(nb.mul(ti, sp), nb.mul(nb.mul(g.socket('Fly'), beat_now), sp)), tl)
+    tp = nb.node('GeometryNodeSetPosition', {'Geometry': tp, 'Position': nb.xyz(0.0, ts, H0)}).outputs[0]
+    for nm, v in (('mxc_d', ts), ('mxc_u', nb.div(ts, tl)), ('mxc_k', ti), ('mxc_t', 0.0), ('mxc_c', 0.0),
+                  ('mxc_a', 0.0), ('mxc_r', 0.0)):
+        tp = nb.store(tp, nm, v)
+    pts = nb.index_switch(nb.float_to_int(arr, 'ROUND'), [gp, rp, tp], data_type='GEOMETRY')
+    nb.next_col()
+    # ---- the clone's moment: Delay x d beats ago (and its trail copy's c Trail Steps more)
+    d = nb.named('mxc_d')
+    u = nb.clamp(nb.named('mxc_u'), 0.0, 1.0)
+    k = nb.named('mxc_k')
+    tfr = nb.named('mxc_t')
+    back = nb.add(nb.mul(g.socket('Delay'), d), nb.mul(nb.named('mxc_c'), g.socket('TrailS')))
+    bd = nb.sub(beat_now, back)                                 # (the beats so far at the clone's moment)
+    fd = nb.sub(C.frame, nb.div(back, rate))                    # (the song frame then)
+    band = nb.mixf(u, g.socket('BandLo'), g.socket('BandHi'))
+    f16 = _sixteenth(nb, C, fd)
+    f16p = _sixteenth(nb, C, fd, back=1.0)
+    e16 = _snap(nb, nb.div(nb.math('FRACT', nb.mul(bd, 4.0)), 0.6), 1.0)
+    lv16 = nb.mixf(e16, _level(nb, C, src, f16p, band, g), _level(nb, C, src, f16, band, g))
+    lv = nb.mixf(g.socket('Snap'), _level(nb, C, src, fd, band, g), lv16)
+    bass = nb.clamp(_at_t(nb, C, 'ch_bass', fd), 0.0, 1.5)
+    wave = nb.mul(nb.math('COSINE', nb.mul(nb.mul(bd, g.socket('WaveF')), TAU)),
+                  nb.mixf(g.socket('WaveB'), 1.0, bass))
+    kick = nb.math('MAXIMUM', _at_t(nb, C, 'ch_kick', fd), 0.0)
+    snare = nb.math('MAXIMUM', _at_t(nb, C, 'ch_snare', fd), 0.0)
+    D = nb.add(nb.add(nb.madd(g.socket('SpecK'), lv, g.socket('Base')), nb.mul(g.socket('WaveK'), wave)),
+               nb.add(nb.mul(g.socket('RipK'), kick), nb.mul(g.socket('SnK'), snare)))
+    Dp = nb.math('MAXIMUM', D, 0.001)
+    push = nb.mul(g.socket('Push'), nb.sub(D, g.socket('Base')))
+    # (the turn: Turn x the steps so far, the current step eased in; 'mid' 1 half way through a step)
+    tb = nb.mul(bd, g.socket('TurnN'))
+    tn = nb.math('FLOOR', tb)
+    prog = _snap(nb, nb.div(nb.math('FRACT', tb), nb.math('MAXIMUM', g.socket('TurnE'), 0.01)), g.socket('TurnS'))
+    theta = nb.add(nb.math('FLOORED_MODULO', nb.mul(g.socket('Turn'), tn), TAU), nb.mul(g.socket('Turn'), prog))
+    mid = nb.mul(nb.math('SINE', nb.mul(prog, math.pi)), nb.compare('NOT_EQUAL', g.socket('Turn'), 0.0))
+    wf = nb.sub(1.0, nb.mul(g.socket('Shrink'), mid))
+    # (the phase: ring k (PhA + k PhB) turns a phrase, by the bars so far - smooth, or stepped on the beats)
+    bar_d = _at_t(nb, C, 'ch_bar', fd)
+    bar_step = nb.div(_tick_of(nb, nb.mul(bar_d, 4.0), g.socket('TurnE'), g.socket('TurnS')), 4.0)
+    bars = nb.mixf(g.socket('PhStep'), bar_d, bar_step)
+    turns = nb.div(nb.mul(nb.madd(k, g.socket('PhB'), g.socket('PhA')), bars), nb.math('MAXIMUM', g.socket('PhBars'),
+                                                                                         0.01))
+    ang = nb.add(nb.add(nb.named('mxc_a'), nb.mul(nb.math('FRACT', turns), TAU)), theta)
+    # (the light: rest + band + kick + the beat's flash as it reaches the clone, the downbeat brighter)
+    downb = nb.compare('LESS_THAN', nb.math('FRACT', bar_d), 0.25 - 0.001)
+    flash = nb.mul(nb.mul(g.socket('Flash'), nb.math('EXPONENT', nb.mul(nb.math('FRACT', bd), nb.mul(
+        g.socket('FlashD'), -1.0)))), nb.madd(downb, 0.8, 1.0))
+    tfade = nb.sub(1.0, tfr)
+    lvl = nb.add(nb.add(g.socket('RestL'), nb.mul(g.socket('Light'), lv)), nb.add(nb.mul(g.socket('KickL'), kick),
+                                                                                  flash))
+    nb.next_col()
+    # ---- where each clone goes, how it is turned and sized
+    # grid: on the floor, a tile lifted by its drive, the others by Push; Turn Lift half way through a turn
+    gpos = nb.xyz(nb.sep(nb.position())[0], nb.sep(nb.position())[1], nb.add(nb.add(H0, nb.mul(g.socket('TLift'), mid)),
+                                                                             nb.mixf(s_tile, push, Dp)))
+    # rings: round the middle at the clone's angle, pushed out
+    rr_ = nb.add(nb.named('mxc_r'), push)
+    rpos = nb.xyz(nb.mul(rr_, nb.math('COSINE', ang)), 0.0, nb.add(H0, nb.mul(rr_, nb.math('SINE', ang))))
+    pos = nb.mixv(is_r, nb.mixv(is_t, gpos, nb.xyz(0.0, nb.named('mxc_d'), H0)), rpos)
+    # (Euler XYZ: x then y then z) grid: about z; rings: tiles and frames face you, spun round to their angle; columns
+    # and bars point out; tunnel: frames face along it, turned about it
+    flat = nb.add(nb.add(s_tile, s_frm), s_dot)
+    ex = nb.add(nb.mul(is_r, nb.mul(flat, HALF_PI)), nb.mul(is_t, HALF_PI))
+    ey_r = nb.add(nb.mul(flat, nb.sub(theta, ang)), nb.mul(nb.sub(1.0, flat), nb.sub(HALF_PI, ang)))
+    ey = nb.add(nb.mul(is_r, ey_r), nb.mul(is_t, nb.madd(g.socket('Twist'), k, theta)))
+    ez = nb.mul(is_g, theta)
+    rot = nb.node('FunctionNodeEulerToRotation', {'Euler': nb.xyz(ex, ey, ez)}).outputs[0]
+    # sizes: columns and bars as tall as their drive; tiles their width (by the drive off the grid); dots and frames
+    # all over; a trail copy smaller behind
+    tile_s = nb.mixf(is_g, Dp, 1.0)
+    tall = nb.add(s_col, s_bar)
+    sc_xy = nb.mul(wf, nb.add(nb.add(tall, nb.mul(s_tile, tile_s)), nb.mul(nb.add(s_dot, s_frm), Dp)))
+    sc_z = nb.add(nb.add(nb.mul(tall, Dp), s_tile), nb.mul(nb.add(s_dot, s_frm), nb.mul(wf, Dp)))
+    tsz = nb.math('SQRT', nb.math('MAXIMUM', tfade, 0.0))
+    scale = nb.vmath('SCALE', nb.xyz(sc_xy, sc_xy, sc_z), scale=nb.mixf(is_r, 1.0, tsz))
+    # (the tunnel's ends fading: the near frames and the far ones)
+    endf = nb.mixf(is_t, 1.0, nb.mul(nb.clamp(nb.div(nb.named('mxc_d'), nb.mul(sp, 2.0)), 0.0, 1.0),
+                                     nb.sub(1.0, nb.map_range(u, 0.7, 1.0, 0.0, 1.0))))
+    pts = nb.node('GeometryNodeSetPosition', {'Geometry': pts, 'Position': pos}).outputs[0]
+    pts = _parts(nb, pts, 0, u=u, val=lv, age=tfr, lvl=nb.mul(nb.mul(lvl, tfade), endf),
+                 hit=nb.mul(nb.add(flash, nb.mul(kick, g.socket('KickL'))), nb.mul(tfade, endf)))
+    nb.next_col()
+    # ---- the shapes (made at Size and Thickness; the drive scales them)
+    S_ = g.socket('Size')
+    T_ = g.socket('Thick')
+    col_m = _shape_box(nb, S_, S_, 1.0, 0.5)
+    tile_m = _shape_box(nb, S_, S_, T_, 0.0)
+    dot_m = nb.node('GeometryNodeMeshIcoSphere', {'Radius': nb.mul(S_, 0.5), 'Subdivisions': 2}).outputs['Mesh']
+    dot_m = nb.store(dot_m, 'mxc_q', nb.vmath('SCALE', nb.position(), scale=nb.div(2.0, S_)), data_type='FLOAT_VECTOR')
+    dot_m = nb.node('GeometryNodeSetShadeSmooth', {'Geometry': dot_m, 'Shade Smooth': True}).outputs[0]
+    sq = nb.node('GeometryNodeCurvePrimitiveQuadrilateral', props={'mode': 'RECTANGLE'}, inputs={
+        'Width': S_, 'Height': S_}).outputs['Curve']
+    prof = nb.node('GeometryNodeCurvePrimitiveQuadrilateral', props={'mode': 'RECTANGLE'}, inputs={
+        'Width': T_, 'Height': T_}).outputs['Curve']
+    frm_m = nb.node('GeometryNodeCurveToMesh', {'Curve': sq, 'Profile Curve': prof, 'Fill Caps': False}).outputs[0]
+    frm_m = nb.store(frm_m, 'mxc_q', nb.vmath('SCALE', nb.position(), scale=nb.div(2.0, S_)), data_type='FLOAT_VECTOR')
+    bar_m = _shape_box(nb, T_, T_, 1.0, 0.5)
+    shapes = []
+    for i, m in enumerate((col_m, tile_m, dot_m, frm_m, bar_m)):
+        shapes.append(nb.store(m, 'mxc_s', float(i)))
+    shape = nb.index_switch(nb.float_to_int(shp, 'ROUND'), shapes, data_type='GEOMETRY')
+    clones = nb.node('GeometryNodeInstanceOnPoints', {'Points': pts, 'Instance': shape, 'Rotation': rot,
+                                                      'Scale': scale}).outputs[0]
+    clones = nb.node('GeometryNodeRealizeInstances', {'Geometry': clones}).outputs[0]
+    nb.next_col()
+    # ---- the rings' guide lines: a thin circle at each ring (rings only, Guides above 0)
+    gpts = nb.node('GeometryNodePoints', {'Count': nb.float_to_int(nk, 'ROUND'), 'Radius': 0.01}).outputs[0]
+    gk = nb.index()
+    gpts = nb.store(gpts, 'mxc_gr', nb.madd(gk, sp, g.socket('R0')))
+    gu = nb.div(gk, nb.math('MAXIMUM', nb.sub(nk, 1.0), 1.0))
+    gpts = _parts(nb, gpts, 1, u=gu, val=0.0, age=0.0, lvl=g.socket('Guides'), hit=0.0)
+    circ = nb.node('GeometryNodeCurvePrimitiveCircle', {'Resolution': 160, 'Radius': 1.0}).outputs['Curve']
+    gr = nb.named('mxc_gr')
+    gcur = nb.node('GeometryNodeRealizeInstances', {'Geometry': nb.node('GeometryNodeInstanceOnPoints', {
+        'Points': gpts, 'Instance': circ, 'Scale': nb.xyz(gr, gr, 1.0)}).outputs[0]}).outputs[0]
+    gprof = nb.node('GeometryNodeCurvePrimitiveCircle', {'Resolution': 4, 'Radius': 0.005}).outputs['Curve']
+    guides = nb.node('GeometryNodeCurveToMesh', {'Curve': gcur, 'Profile Curve': gprof, 'Fill Caps': False}
+                     ).outputs[0]
+    guides = nb.store(nb.store(guides, 'mxc_q', nb.xyz(0.0, 0.0, 0.0), data_type='FLOAT_VECTOR'), 'mxc_s', 5.0)
+    guides = _xform(nb, guides, translate=nb.xyz(0.0, 0.0, H0), rot=_euler(nb, HALF_PI, 0.0, 0.0))
+    show_g = nb.mul(is_r, nb.compare('GREATER_THAN', g.socket('Guides'), 0.0))
+    geo = _join(nb, clones, _on(nb, show_g, guides))
+    geo = nb.store(nb.store(geo, 'mx_glow', drop), 'mx_kick', kick_now)
+    geo = _remove(nb, geo, 'mxc_d', 'mxc_u', 'mxc_k', 'mxc_t', 'mxc_c', 'mxc_j', 'mxc_a', 'mxc_r', 'mxc_gr')
+    nb.link(_set_mat(nb, g, geo), g.out_socket('Geometry'))
+    _menu_default(g, 'Source', 'Mix')
+    _menu_default(g, 'Arr', 'Grid')
+    _menu_default(g, 'Shape', 'Column')
+    t['mx_version'] = V50_VERSION
+    return t
+
+
+# ------------------------------------------------------------------------------------ MX Screen
+def build_screen():
+    """v50: a flat screen Width x Height standing in the x-z plane at the origin (facing -y, the camera), Columns x
+    Rows points, that carries the song for a shader: mxs_xy its place in metres from its middle; mxs_b the beats so
+    far, mxs_tk the beats stepped (each step eased over Tick Ease from the beat), mxs_bar the bars so far, mxs_t the
+    seconds; mxs_k, mxs_s, mxs_h the kick's, snare's and hats' envelopes; mxs_bass, mxs_e the bass and the energy;
+    mx_u its place across (0 - 1), mx_val up; mx_lvl the spectrum across it (the lows on the left), each column
+    snapping to its band on every 16th."""
+    t = new_tree('MX Screen')
+    nb, g = NB(t), Iface(t)
+    g.outp('Geometry', 'GEOMETRY')
+    g.panel('Screen')
+    g.inp('Width', 'FLOAT', 16.0, 0.01, 500.0, subtype='DISTANCE')
+    g.inp('Height', 'FLOAT', 9.0, 0.01, 500.0, subtype='DISTANCE', key='Ht')
+    g.inp('Columns', 'INT', 128, 2, 2048, description='Points across (the spectrum\'s resolution)')
+    g.inp('Rows', 'INT', 2, 2, 2048)
+    g.inp('Lift', 'FLOAT', 0.0, -100.0, 100.0, subtype='DISTANCE', description='The screen\'s middle above the floor')
+    g.inp('Tick Ease', 'FLOAT', 0.3, 0.02, 1.0, subtype='FACTOR', key='TickE', description='The share of a beat a '
+          'stepped move takes')
+    g.inp('Tick Snap', 'FLOAT', 1.0, 0.0, 1.0, subtype='FACTOR', key='TickS')
+    g.panel('Spectrum')
+    g.inp('Source', 'MENU', key='Source', description='The spectrum across the screen (the lows on the left)')
+    g.inp('Low Band', 'FLOAT', 1.0, 0.0, 511.0, key='BandLo')
+    g.inp('High Band', 'FLOAT', 56.0, 0.0, 511.0, key='BandHi')
+    g.inp('Curve', 'FLOAT', 1.5, 0.2, 6.0)
+    g.inp('Gain', 'FLOAT', 1.0, 0.0, 20.0)
+    g.inp('Drop Glow', 'FLOAT', 0.8, 0.0, 10.0, key='DropGlow')
+    g.panel('Look')
+    g.inp('Material', 'MATERIAL', description='What the screen shows (the Screen surfaces)')
+    data_inputs(g)
+    g.nodes(nb)
+    C = Ctx(nb, g)
+    src = nb.menu_switch(g.socket('Source'), SPEC_SOURCES)
+    W, Ht = g.socket('Width'), g.socket('Ht')
+    grid = nb.node('GeometryNodeMeshGrid', {'Size X': W, 'Size Y': Ht, 'Vertices X': g.socket('Columns'),
+                                            'Vertices Y': g.socket('Rows')}).outputs['Mesh']
+    beat = _smooth(nb, C, 'ch_beat')
+    bar = _smooth(nb, C, 'ch_bar')
+    tick = _tick_of(nb, beat, g.socket('TickE'), g.socket('TickS'))
+    fps = nb.math('MAXIMUM', g.socket('FPS'), 1.0)
+    kick = nb.math('MAXIMUM', _smooth(nb, C, 'ch_kick'), 0.0)
+    drop = nb.madd(C.chan_at('ch_drop', C.frame), g.socket('DropGlow'), 1.0)
+    f16 = _sixteenth(nb, C, C.frame)
+    f16p = _sixteenth(nb, C, C.frame, back=1.0)
+    e16 = _snap(nb, nb.div(nb.math('FRACT', nb.mul(beat, 4.0)), 0.6), 1.0)
+    nb.next_col()
+    # (what depends on the place: stored in the grid's own plane, before it is stood up)
+    px, py, _pz = nb.sep(nb.position())
+    xu = nb.clamp(nb.add(nb.div(px, W), 0.5), 0.0, 1.0)
+    yu = nb.clamp(nb.add(nb.div(py, Ht), 0.5), 0.0, 1.0)
+    band = nb.mixf(xu, g.socket('BandLo'), g.socket('BandHi'))
+    lv = nb.mixf(e16, _level(nb, C, src, f16p, band, g), _level(nb, C, src, f16, band, g))
+    grid = nb.store(grid, 'mxs_xy', nb.xyz(px, py, 0.0), data_type='FLOAT_VECTOR')
+    grid = _parts(nb, grid, 0, u=xu, val=yu, age=0.0, lvl=lv, hit=kick, glow=drop, kick=kick)
+    grid = _xform(nb, grid, translate=nb.xyz(0.0, 0.0, g.socket('Lift')), rot=_euler(nb, HALF_PI, 0.0, 0.0))
+    nb.next_col()
+    vals = (('mxs_b', beat), ('mxs_tk', tick), ('mxs_bar', bar), ('mxs_t', nb.div(C.frame, fps)),
+            ('mxs_k', kick), ('mxs_s', nb.math('MAXIMUM', _smooth(nb, C, 'ch_snare'), 0.0)),
+            ('mxs_h', nb.math('MAXIMUM', _smooth(nb, C, 'ch_hats'), 0.0)),
+            ('mxs_bass', nb.clamp(_smooth(nb, C, 'ch_bass'), 0.0, 1.5)),
+            ('mxs_e', nb.clamp(_smooth(nb, C, 'ch_energy'), 0.0, 1.5)))
+    for nm, v in vals:
+        grid = nb.store(grid, nm, v)
+    nb.link(_set_mat(nb, g, grid), g.out_socket('Geometry'))
+    _menu_default(g, 'Source', 'Mix')
+    t['mx_version'] = V50_VERSION
+    return t
+
+
+BUILDERS = {'MX Cloner': build_cloner, 'MX Screen': build_screen}
+for _b in BUILDERS.values():
+    _b.version = V50_VERSION

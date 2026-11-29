@@ -1,0 +1,3753 @@
+{
+ "version": 1,
+ "count": 369,
+ "categories": [
+  [
+   "ORBIT",
+   "Orbit",
+   "Circles and arcs round the machine"
+  ],
+  [
+   "PUSH",
+   "Push",
+   "Push in, pull out and punch in"
+  ],
+  [
+   "SLIDE",
+   "Slide",
+   "Tripod, slider, crane and fly-by moves"
+  ],
+  [
+   "WHIP",
+   "Whip",
+   "Fast whips, snaps and slingshots"
+  ],
+  [
+   "DRONE",
+   "Drone",
+   "FPV dives, laps and drone spins"
+  ],
+  [
+   "LENS",
+   "Lens",
+   "Focus pulls, dolly zooms and lens tricks"
+  ],
+  [
+   "LIGHTS",
+   "Lights",
+   "Light reveals and moving lights"
+  ],
+  [
+   "CUTS",
+   "Cuts",
+   "Cut sequences: every cut hides in a whip"
+  ],
+  [
+   "FLAT",
+   "Flat",
+   "Orthographic: no perspective"
+  ],
+  [
+   "MUSIC",
+   "Music",
+   "Cut on the beat at 60, 120 or 240 bpm"
+  ]
+ ],
+ "preview": {
+  "frames": 16,
+  "width": 224,
+  "height": 126
+ },
+ "shots": [
+  {
+   "code": "O1",
+   "title": "Turntable 360",
+   "desc": "Seamless Linear 360 loop at eye level.",
+   "cat": "ORBIT",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "O2",
+   "title": "S-Orbit 180",
+   "desc": "Side to side through the front on Hard S 2: slow ends, fast middle.",
+   "cat": "ORBIT",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "O2b",
+   "title": "S-Orbit 180, Inverse",
+   "desc": "Whips in from the side, almost hovers through the front, whips out (Inverse S 3).",
+   "cat": "ORBIT",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "O2b-1",
+   "title": "S-Orbit 180, Inverse, Sharper Ends",
+   "desc": "Whips in and out at 6x average speed with a steady 0.3x drift through the front.",
+   "cat": "ORBIT",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "O2b-2",
+   "title": "S-Orbit 180, Inverse, Whip Ends",
+   "desc": "An 8.5x whip in that is over in about ten frames, a long steady 0.4x glide, the same whip out.",
+   "cat": "ORBIT",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "O2b-3",
+   "title": "S-Orbit 180, Inverse, Sharper Ends, Push",
+   "desc": "The 6x whip with a slow push in and back out through the front.",
+   "cat": "ORBIT",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "O2b-4",
+   "title": "S-Orbit 180, Inverse, Low and Wide",
+   "desc": "A 7x whip from 1 m up on a 24 mm lens; steady 0.35x through the front.",
+   "cat": "ORBIT",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "O3",
+   "title": "Reveal Orbit",
+   "desc": "Opens mid-move from the rear quarter and slows onto the front three-quarter.",
+   "cat": "ORBIT",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "O4",
+   "title": "Helix Rise",
+   "desc": "Orbits 180 deg while craning up; still moving at 8 % speed on the last frame.",
+   "cat": "ORBIT",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "O5",
+   "title": "Top-Down Push",
+   "desc": "Straight down, spinning and dropping in at an even zoom rate.",
+   "cat": "ORBIT",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "O6",
+   "title": "Spiral In",
+   "desc": "Linear orbit while pushing in at an even rate.",
+   "cat": "ORBIT",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "O7",
+   "title": "High Turntable 360",
+   "desc": "Seamless 360 loop from 30 deg above.",
+   "cat": "ORBIT",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "O8",
+   "title": "Helix Down",
+   "desc": "Spirals 180 deg down from a high rear angle to eye level.",
+   "cat": "ORBIT",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A2",
+   "title": "Stop-Motion Orbit",
+   "desc": "A 100 deg orbit in 8 fps steps.",
+   "cat": "ORBIT",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A8",
+   "title": "Pendulum Loop",
+   "desc": "Swings back and forth round the machine, rising at each end of a swing; loops seamlessly.",
+   "cat": "ORBIT",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A47-1",
+   "title": "Rollercoaster Orbit, Logo Slow-Down",
+   "desc": "180 frames: the rollercoaster orbit easing to a quarter speed each time it swings behind the lift onto the JLG logo.",
+   "cat": "ORBIT",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A47-2",
+   "title": "Rollercoaster Orbit, Logo Dive",
+   "desc": "180 frames: one crest and one dive per lap, every dive landing slow and close on the logo behind the lift.",
+   "cat": "ORBIT",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A48",
+   "title": "Yo-Yo Orbit",
+   "desc": "180 frames: a full turn while blasting out to 13 m and diving back in four times; loops.",
+   "cat": "ORBIT",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A48-6",
+   "title": "Yo-Yo Loop, Smooth",
+   "desc": "180 frames: one smooth orbit of the loader with four yo-yos in and out, no cuts; loops.",
+   "cat": "ORBIT",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "P1",
+   "title": "Push-In",
+   "desc": "Machine to cab on Hard S 2, in ratio space: slow, fast, slow.",
+   "cat": "PUSH",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "P2",
+   "title": "Rack Focus Slide",
+   "desc": "Low past the bucket teeth; focus pulls from the teeth to the cab.",
+   "cat": "PUSH",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "P3",
+   "title": "Pull-Out Reveal",
+   "desc": "Starts on the platform and backs out until the lift fills the frame, settling to 8 %.",
+   "cat": "PUSH",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "P5",
+   "title": "Punch-In",
+   "desc": "Slow creep, fast punch with a small overshoot, then keeps creeping.",
+   "cat": "PUSH",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "P7a",
+   "title": "Detail Creep, front angle",
+   "desc": "85 mm creep on the boom decal from 45 deg off the front.",
+   "cat": "PUSH",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "P7b",
+   "title": "Detail Creep, from behind",
+   "desc": "85 mm creep on the boom decal, looking along the boom from behind.",
+   "cat": "PUSH",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "P7c",
+   "title": "Detail Creep, low angle",
+   "desc": "85 mm creep on the boom decal from below.",
+   "cat": "PUSH",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A1",
+   "title": "Corkscrew Push",
+   "desc": "Pushes in while the frame rolls from a Dutch angle to level.",
+   "cat": "PUSH",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A7",
+   "title": "Pulse Push",
+   "desc": "Pushes in four beats with holds between.",
+   "cat": "PUSH",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A7b",
+   "title": "Pulse Pull",
+   "desc": "A7 in reverse: pulls back from tight in four beats with holds between.",
+   "cat": "PUSH",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A45-1",
+   "title": "Bucket Push Past",
+   "desc": "14 mm skimming past the bucket and turning to look back up the arm to the cab.",
+   "cat": "PUSH",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A45-2",
+   "title": "Bucket Edge Push Past",
+   "desc": "14 mm skimming past the bucket corner and turning to look back along the arms.",
+   "cat": "PUSH",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A45-3",
+   "title": "Push Past, Bucket to Back",
+   "desc": "180 frames, 14 mm: past the bucket corner, down the whole side half a metre off and round the back, looking back along it.",
+   "cat": "PUSH",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A45-4",
+   "title": "Push Past, Arm and Over",
+   "desc": "180 frames, 14 mm: past the bucket, up the arm and boom, over the cab roof and down the other side.",
+   "cat": "PUSH",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A45-5",
+   "title": "Push Past, Platform to Logo",
+   "desc": "180 frames, 14 mm: past the platform rail, along the jib and the JLG logo on the counterweight, round the back.",
+   "cat": "PUSH",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "H1",
+   "title": "Handheld Float",
+   "desc": "Slow push with handheld shake on the camera rotation (Shake 2).",
+   "cat": "PUSH",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "T1",
+   "title": "Slow Pan",
+   "desc": "Tripod pan from the platform to the counterweight.",
+   "cat": "SLIDE",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "T2",
+   "title": "Parallax Slider",
+   "desc": "Long-lens slide with two posts wiping past close to the lens.",
+   "cat": "SLIDE",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "T3",
+   "title": "Tilt-Up Reveal",
+   "desc": "From the tracks up to the boom and cab roof, slowly.",
+   "cat": "SLIDE",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "T4",
+   "title": "Crane Up",
+   "desc": "Starts above the roof, rises and pulls back on one curve.",
+   "cat": "SLIDE",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "T5",
+   "title": "Fly-By",
+   "desc": "Straight-line pass down the side, camera locked on the machine.",
+   "cat": "SLIDE",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "T6",
+   "title": "High Pass",
+   "desc": "Drone pass high and off to the side, looking down.",
+   "cat": "SLIDE",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "T7",
+   "title": "Wipe Reveal",
+   "desc": "Slides out from behind a wall to reveal the machine.",
+   "cat": "SLIDE",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "T8",
+   "title": "Crane Down",
+   "desc": "Comes down from high to a low hero angle on Glide 2.",
+   "cat": "SLIDE",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "T9",
+   "title": "Tilt-Down Reveal",
+   "desc": "Starts in the dark above the machine and tilts down onto it.",
+   "cat": "SLIDE",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A6",
+   "title": "Ground Skim",
+   "desc": "16 mm, 18 cm off the floor, skimming past at speed.",
+   "cat": "SLIDE",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A14",
+   "title": "Boom Ride",
+   "desc": "Rides along the boom from over the cab down to the bucket.",
+   "cat": "SLIDE",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A15",
+   "title": "Doors",
+   "desc": "Pushes through a slit between two dark panels.",
+   "cat": "SLIDE",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A23",
+   "title": "Rise Over Wall",
+   "desc": "Cranes up over a wall to reveal the machine.",
+   "cat": "SLIDE",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A34",
+   "title": "Boom Climb",
+   "desc": "Shoots up beside the arm from floor level, crests the boom and rises to a high three-quarter.",
+   "cat": "SLIDE",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A42-4",
+   "title": "Track Creep, Settle and Look Up",
+   "desc": "A burst and settle along the track, lifting a little and tilting up to the cab as it slows.",
+   "cat": "SLIDE",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "W1",
+   "title": "Whip Orbit, High",
+   "desc": "O2b-4's timing on a high orbit: whips in from the side 40 deg above the lift, drifts over the front, whips out.",
+   "cat": "WHIP",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "W2",
+   "title": "Whip Orbit, Worm's Eye",
+   "desc": "The whip orbit from 30 cm off the floor on a 16 mm lens, looking up at the excavator.",
+   "cat": "WHIP",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "W3",
+   "title": "Whip Orbit, Round the Back",
+   "desc": "The whip orbit round the back of the loader instead of the front.",
+   "cat": "WHIP",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "W4",
+   "title": "Whip Orbit, 270",
+   "desc": "Three quarters of a turn on the whip timing: in at the rear quarter, a long drift through the front, out at the other rear quarter.",
+   "cat": "WHIP",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "W5",
+   "title": "Whip Crane Up",
+   "desc": "The whip timing on a crane: whips up off the floor, slows to a drift rising past the cab, whips up to almost top-down.",
+   "cat": "WHIP",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "W6",
+   "title": "Whip Crane Down",
+   "desc": "The reverse: whips down from above, drifts down the side, whips down to the floor.",
+   "cat": "WHIP",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "W7",
+   "title": "Whip Orbit, Dipping",
+   "desc": "The whip orbit on a tilted path: high at both ends, dipping to 10 deg as it drifts through the front.",
+   "cat": "WHIP",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "W8",
+   "title": "Whip Pedestal",
+   "desc": "A straight rise in front of the excavator on the whip timing: whips up off the floor, drifts, whips up to 7 m.",
+   "cat": "WHIP",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "W9",
+   "title": "Whip Slide, Front",
+   "desc": "A straight slide across the front of the excavator on the whip timing, aim locked on it.",
+   "cat": "WHIP",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "W10",
+   "title": "Whip Truck, Side",
+   "desc": "A truck along the side of the lift on the whip timing, the aim sliding along with it.",
+   "cat": "WHIP",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "W11",
+   "title": "Whip Push-In",
+   "desc": "A push-in on the whip timing: rushes in, creeps through the middle, rushes in again to the bucket.",
+   "cat": "WHIP",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "W12",
+   "title": "Whip Pull-Out",
+   "desc": "The reverse: rushes back from close on the bucket, creeps, rushes out to 15 m.",
+   "cat": "WHIP",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "W13",
+   "title": "Whip Orbit, Rolling",
+   "desc": "The low whip orbit with a roll that whips in and out with it: tilted at the ends, level through the front.",
+   "cat": "WHIP",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "W14",
+   "title": "Whip Orbit, High to Low",
+   "desc": "The whip orbit dropping from 35 deg to the floor as it goes round, the lens tightening a little.",
+   "cat": "WHIP",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "W15",
+   "title": "Whip Spin, Top Down",
+   "desc": "Straight down from 12 m, the frame spinning 180 deg on the whip timing.",
+   "cat": "WHIP",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "W16",
+   "title": "Whip Orbit, Rising Diagonal",
+   "desc": "The whip orbit on a rising diagonal: low at the rear quarter, high at the other front quarter.",
+   "cat": "WHIP",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A3",
+   "title": "Whip-In",
+   "desc": "Whips 110 deg onto the machine, overshoots and settles, with a light handheld float.",
+   "cat": "WHIP",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A24",
+   "title": "Slingshot Orbit",
+   "desc": "Winds up, slingshots 220 deg round the machine and brakes straight into a slow drift.",
+   "cat": "WHIP",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A24-6",
+   "title": "Slingshot Orbit, Harder",
+   "desc": "A quick wind-up, then a 276 deg whip in 26 frames that dips low and banks 28 deg, braking into a drift.",
+   "cat": "WHIP",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A39-1",
+   "title": "Snap Orbit, 360 Loop",
+   "desc": "Four fast snaps with drifting holds make exactly one turn; each snap pushes in and the hold eases out; loops.",
+   "cat": "WHIP",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A39-4",
+   "title": "Snap Orbit, 360 Loop, Long",
+   "desc": "180 frames: six snaps make one seamless turn, alternately pushing in and stepping up, then pulling out.",
+   "cat": "WHIP",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A39-5",
+   "title": "Snap Orbit, Loader Loop",
+   "desc": "Four snaps make one turn round the loader, stepping between low and high on each snap; loops.",
+   "cat": "WHIP",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A39-7",
+   "title": "Snap Orbit, Eight Snaps",
+   "desc": "180 frames: eight 43 deg snaps make one turn round the lift, pushing in and out alternately; loops.",
+   "cat": "WHIP",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A39-8",
+   "title": "Snap Orbit, Crane Steps",
+   "desc": "180 frames: six snaps round the loader that also jump between low and near top-down angles; loops.",
+   "cat": "WHIP",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A50",
+   "title": "Slingshot Loop",
+   "desc": "180 frames: two slingshot whips, each winding up, whipping a full turn and braking into a drift; loops.",
+   "cat": "WHIP",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A50-1",
+   "title": "Slingshot Loop, Loader",
+   "desc": "180 frames: two slingshots round the loader, each winding up to 7 m and whipping a full turn at 3.2 m; loops.",
+   "cat": "WHIP",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A50-2",
+   "title": "Slingshot Loop, Rise and Dive",
+   "desc": "180 frames: the slingshot with height, each wind-up rising to 5.5 m and each whip diving to 1 m; loops.",
+   "cat": "WHIP",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A50-3",
+   "title": "Slingshot Loop, Triple",
+   "desc": "180 frames: three quicker slingshots, wind, whip, drift every 60 frames; loops.",
+   "cat": "WHIP",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A50-4",
+   "title": "Slingshot Loop, Reverse Punch",
+   "desc": "180 frames: the slingshot the other way round, a lens punch as each whip lands; loops.",
+   "cat": "WHIP",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A50-5",
+   "title": "Slingshot Loop, Three Whips",
+   "desc": "180 frames: three slingshot whips round the loader, each with a quick wind-up; loops.",
+   "cat": "WHIP",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A50-6",
+   "title": "Slingshot Loop, Punch",
+   "desc": "180 frames: the slingshot round the excavator, each whip landing on a lens punch; loops.",
+   "cat": "WHIP",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A50-7",
+   "title": "Slingshot Loop, Low, Other Way",
+   "desc": "180 frames: the slingshot round the lift the other way round, whipping 40 cm off the floor; loops.",
+   "cat": "WHIP",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A50-8",
+   "title": "Slingshot Loop, High Throw",
+   "desc": "180 frames: a bigger throw, winding up to 4.5 m high and 9 m out and whipping 30 cm off the floor; loops.",
+   "cat": "WHIP",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A9",
+   "title": "Banked Swoop",
+   "desc": "Swoops 130 deg round the machine, dipping low and banking into the turn.",
+   "cat": "DRONE",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A9b",
+   "title": "Barrel Roll",
+   "desc": "Starts far out and high, dives in close while rolling a full 360 deg, easing into a slow pan.",
+   "cat": "DRONE",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A25-1",
+   "title": "FPV Dive, Keeps Moving",
+   "desc": "Drone dive from 26 m, pulls out low into a banking curve and keeps moving.",
+   "cat": "DRONE",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A25-2",
+   "title": "FPV Dive, Flying Exit",
+   "desc": "The drone dive exiting fast, still banked a little.",
+   "cat": "DRONE",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A25-3",
+   "title": "FPV Dive, Other Side",
+   "desc": "The drone dive onto the other front corner, ending at half speed.",
+   "cat": "DRONE",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A26-1",
+   "title": "Spiral Rush, Early Peak",
+   "desc": "360 deg spiral down and in, fastest early, then a long slow-down.",
+   "cat": "DRONE",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A26-2",
+   "title": "Spiral Rush, Glide",
+   "desc": "The spiral at full speed from frame 1, slowing all the way.",
+   "cat": "DRONE",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A26-3",
+   "title": "Spiral Rush, Burst Reverse",
+   "desc": "The spiral the other way, with the strongest start.",
+   "cat": "DRONE",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A27-1",
+   "title": "Rocket Rise, Faster",
+   "desc": "Rockets straight up in about 30 frames looking down; the machine shrinks to a toy.",
+   "cat": "DRONE",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A27-2",
+   "title": "Rocket Rise, Spin Up",
+   "desc": "Rockets up even faster and higher, the frame spinning up with the rise.",
+   "cat": "DRONE",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A27-3",
+   "title": "Rocket Drop",
+   "desc": "Drops from straight above down to ground level.",
+   "cat": "DRONE",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A29",
+   "title": "Strafe Run",
+   "desc": "Low fast strafe past the machine with pillars whipping past the lens.",
+   "cat": "DRONE",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A30",
+   "title": "Close Pass, Exit",
+   "desc": "FPV pass skimming the side, shooting out past the front and slowing, looking back.",
+   "cat": "DRONE",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A30-3",
+   "title": "Close Pass, Smooth Curl",
+   "desc": "FPV pass skimming the side and curling round the front on a curvature-smooth path.",
+   "cat": "DRONE",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A30-4",
+   "title": "Close Pass, Smooth Curl, Centred",
+   "desc": "The smooth curl, the aim easing back so the loader ends centred.",
+   "cat": "DRONE",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A32-1",
+   "title": "Dive Over, Extended",
+   "desc": "180 frames: the drone dives in from 14 m behind, pulls out low in front and flies a full lap round the machine.",
+   "cat": "DRONE",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A32-5",
+   "title": "Dive and Double Lap",
+   "desc": "180 frames: dives in, two laps spiralling up round the loader at 13-15 m/s, climbs out; natural bank.",
+   "cat": "DRONE",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A32-6",
+   "title": "Dive and Lap, Nose Ahead",
+   "desc": "180 frames: the dive and lap flown like a real FPV quad, looking partly ahead so the loader rides off-centre and the bank reads as a roll.",
+   "cat": "DRONE",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A33",
+   "title": "Carve",
+   "desc": "Racing-drone carve: a hard banked 195 deg turn round the lift, dropping from 7 m to 1.5 m.",
+   "cat": "DRONE",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A35",
+   "title": "Dronie Blast",
+   "desc": "Blasts back and up from close on the bucket to 17 m out and 8.5 m up.",
+   "cat": "DRONE",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A36-1",
+   "title": "Chase Orbit, Loop",
+   "desc": "Low, leaning chase orbit: one full turn at an even speed, bobbing twice; loops.",
+   "cat": "DRONE",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A36-2",
+   "title": "Chase Orbit, Weave Loop",
+   "desc": "The chase loop weaving in close and high, then wide and low, twice per lap; loops.",
+   "cat": "DRONE",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A36-3",
+   "title": "Chase Orbit, Excavator Loop",
+   "desc": "The chase loop round the excavator, low, 5 m out, a full turn in 90 frames.",
+   "cat": "DRONE",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A36-4",
+   "title": "Chase Orbit, Double Lap",
+   "desc": "180 frames: two laps spiralling up from a low close lap into a high wide one and back down; loops.",
+   "cat": "DRONE",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A36-5",
+   "title": "Spin Loop, Excavator Spiral",
+   "desc": "180 frames: two laps round the excavator spiralling from a low close lap to a high wide one and back; loops.",
+   "cat": "DRONE",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A36-6",
+   "title": "Spin Loop, Tilted Lap",
+   "desc": "180 frames: two laps on a tilted circle, dipping low past the platform and rising high over the counterweight; loops.",
+   "cat": "DRONE",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A36-7",
+   "title": "Spin Loop, Triple",
+   "desc": "180 frames: three laps, breathing in close and out wide on every lap; loops.",
+   "cat": "DRONE",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A36-8",
+   "title": "Spin Loop, Swoop",
+   "desc": "180 frames: two laps that swoop to 40 cm off the floor in front of the bucket and climb to 3.5 m behind the cab; loops.",
+   "cat": "DRONE",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A36-9",
+   "title": "Drone Spin Loop, Low and High",
+   "desc": "180 frames: a drone circuit, one low lap on an oval climbing into a high lap and diving back; banks like a real drone; loops.",
+   "cat": "DRONE",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A36-11",
+   "title": "Drone Spin Loop, Figure Eight",
+   "desc": "180 frames: a drone figure eight round the two ends of the excavator, crossing over the middle at 4.5 m; loops.",
+   "cat": "DRONE",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A36-12",
+   "title": "Drone Spin Loop, Nose Ahead",
+   "desc": "180 frames: two fast drone laps looking partly ahead, the loader riding off-centre, the bank a real roll; loops.",
+   "cat": "DRONE",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A37-1",
+   "title": "Sky Drop, Fast Exit",
+   "desc": "Dives from 19 m, skims past the machine and keeps its speed, curving out past the back.",
+   "cat": "DRONE",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A37-2",
+   "title": "Sky Drop, Carve Back",
+   "desc": "The dive and skim, then a hard banked carve round the back and a run down the far side.",
+   "cat": "DRONE",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A37-4",
+   "title": "Sky Drop, Fast Exit, Faster In",
+   "desc": "Drops from 25 m at 21 m/s, skims past the machine and slows steadily to 11 m/s on the way out.",
+   "cat": "DRONE",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A37-5",
+   "title": "Sky Drop, Carve Back, Faster In",
+   "desc": "The fast drop from 23 m/s and a hard banked carve round the back at 13-16 m/s.",
+   "cat": "DRONE",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A37-7",
+   "title": "Sky Drop, Twice",
+   "desc": "180 frames: the fast drop and carve-back, then it climbs out over the lift and drops in again from the other side.",
+   "cat": "DRONE",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A40",
+   "title": "Vortex",
+   "desc": "A 450 deg spiral pushing in from 15 m to 3.9 m, rolling into the spin.",
+   "cat": "DRONE",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A45-7",
+   "title": "Drone Inspection, Loader",
+   "desc": "270 frames: swoops in and inspects the loader at half a metre, over the roof and back round the front, then rises away over the rear three-quarter.",
+   "cat": "DRONE",
+   "frames": 270,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A45-8",
+   "title": "Drone Inspection, Excavator",
+   "desc": "270 frames: up close round the excavator: the bucket, up the arm past the logo, over the top, down the cab, round the counterweight and along the tracks.",
+   "cat": "DRONE",
+   "frames": 270,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A45-9",
+   "title": "Drone Inspection, Lift",
+   "desc": "270 frames: up close round the lift: the platform, along the jib and boom, the hood, round the wheels and back over the platform.",
+   "cat": "DRONE",
+   "frames": 270,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A45-10",
+   "title": "Drone Inspection, Loader, Over and Under",
+   "desc": "270 frames: from high behind the loader down over the roof to the bucket, a slalom round the teeth, low down the side, round the back and up and over again.",
+   "cat": "DRONE",
+   "frames": 270,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A45-11",
+   "title": "Drone Inspection Loop, Excavator",
+   "desc": "270 frames: a drone inspection up close round the excavator, bucket, arm, logo, boom, cab, counterweight and tracks, back into its start; loops.",
+   "cat": "DRONE",
+   "frames": 270,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A45-12",
+   "title": "Drone Inspection Loop, Excavator, From Above",
+   "desc": "270 frames: the excavator inspection the other way round, down the boom to the bucket, low along the tracks and up past the cab; loops.",
+   "cat": "DRONE",
+   "frames": 270,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A45-13",
+   "title": "Drone Inspection Loop, Loader",
+   "desc": "270 frames: across the bucket of the loader, down the left side, round the back, over the roof and down the right front corner; loops.",
+   "cat": "DRONE",
+   "frames": 270,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A45-14",
+   "title": "Drone Inspection Loop, Lift",
+   "desc": "270 frames: past the platform, along the boom, round the hood and the wheels, and up over the boom back to the platform; loops.",
+   "cat": "DRONE",
+   "frames": 270,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A46",
+   "title": "Racetrack Loop",
+   "desc": "180 frames: a drone lap round the machine, close pass, wide banked turn, high run, low hairpin; loops.",
+   "cat": "DRONE",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A49",
+   "title": "Barrel Roll Loop",
+   "desc": "180 frames: two laps weaving up and down with a full barrel roll on each; loops.",
+   "cat": "DRONE",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A54",
+   "title": "Runway Rush",
+   "desc": "180 frames: down a runway of floor lights, over the cab as the top light bangs on, a carve round the front into black; loops.",
+   "cat": "DRONE",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A54-4",
+   "title": "Runway Rush, Glass Pillars, Clean End",
+   "desc": "180 frames: the runway rush between see-through pillars, ending in one smooth carve round the front that pulls away and rises into the black.",
+   "cat": "DRONE",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "P4",
+   "title": "Dolly Zoom",
+   "desc": "The machine holds its size while the background stretches away.",
+   "cat": "LENS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "P6",
+   "title": "Vertigo Push",
+   "desc": "Reverse dolly zoom: pushes in while zooming out.",
+   "cat": "LENS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A10",
+   "title": "Focus Reveal",
+   "desc": "Opens on pure blur and racks into focus while drifting round.",
+   "cat": "LENS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A10b",
+   "title": "Focus Snap, Gentle",
+   "desc": "Low angle: a light blur that clears slowly over 40 frames.",
+   "cat": "LENS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A10d",
+   "title": "Focus Push, Glide",
+   "desc": "Pushes in on the bucket, already moving on frame 1; a light blur clears by about f35.",
+   "cat": "LENS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A11",
+   "title": "Overhead Vertigo",
+   "desc": "Top-down dolly zoom: drops in while the lens widens, turning slowly.",
+   "cat": "LENS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A11b",
+   "title": "Vertigo Swing-Down",
+   "desc": "Dolly zoom that swings from straight down to a low three-quarter.",
+   "cat": "LENS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A11c",
+   "title": "Worm Vertigo",
+   "desc": "From the floor: a 16 mm looming view flattens into a 60 mm profile.",
+   "cat": "LENS",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A21",
+   "title": "Tilt-Shift Orbit",
+   "desc": "High orbit with a wide aperture: a light miniature look.",
+   "cat": "LENS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A28-4",
+   "title": "Crash Zooms, Natural, Loop",
+   "desc": "Crash zooms and pans between parts, operated like a person, handheld; loops seamlessly.",
+   "cat": "LENS",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A28-5",
+   "title": "Crash Zooms, Light Loop",
+   "desc": "The crash-zoom loop with a calmer operator and softer slams.",
+   "cat": "LENS",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A44-1",
+   "title": "Close Dolly Zoom, Orbit",
+   "desc": "Dolly zoom on the cab from 14 mm while the camera swings 55 deg round it.",
+   "cat": "LENS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A44-2",
+   "title": "Close Dolly Zoom, Crane",
+   "desc": "Dolly zoom on the cab while craning from 1.2 m to 4.2 m to look down on it.",
+   "cat": "LENS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A44-3",
+   "title": "Close Dolly Zoom, Platform",
+   "desc": "Dolly zoom on the lift platform from the rail, swinging round as it pulls back.",
+   "cat": "LENS",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "O9",
+   "title": "Dolly Zoom Orbit",
+   "desc": "Dolly zoom while drifting round: the background swings and stretches.",
+   "cat": "LENS",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A5",
+   "title": "Light Sweep",
+   "desc": "A strip light slides across the machine in the dark.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A12",
+   "title": "Rim Light Rise",
+   "desc": "Silhouette against a warm light rising behind the machine.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A12b",
+   "title": "Rim Light Orbit Loop",
+   "desc": "One warm light circles the machine; seamless loop.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A12c",
+   "title": "Rim Light Breathe Loop",
+   "desc": "Rim lights rise and sink with a breathing camera; seamless loop.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A12d-1",
+   "title": "Rim Light Profile, With the Light",
+   "desc": "Side profile; the camera trucks the same way as a white strip light travelling behind the lift.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A12d-3",
+   "title": "Rim Light Profile, Rise",
+   "desc": "Side profile; trucking with the strip light, the camera rises and pushes in.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A12e",
+   "title": "Twin Light Orbit Loop",
+   "desc": "Warm and cool lights circle half a turn apart; seamless loop.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A12f",
+   "title": "Counter-Orbit Loop",
+   "desc": "Camera and light circle in opposite directions; seamless loop.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A12g",
+   "title": "Sundial Loop",
+   "desc": "A high light circles overhead, the shadow swings round; seamless loop.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A13",
+   "title": "Shadow Reveal",
+   "desc": "White soft light: tilts up the long shadow to the machine, focus following.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A13b",
+   "title": "Shadow Reveal, High Light",
+   "desc": "A13 with the light set higher: crisper shadows, nothing behind.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A13c-1",
+   "title": "Shadow Reveal, Spotlight f/2.8",
+   "desc": "A soft white spotlight; dolly zoom up the shadow from the floor with a light blur (f/2.8).",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A13c-2",
+   "title": "Shadow Reveal, Spotlight f/5.6",
+   "desc": "The spotlight shadow reveal with a little blur (f/5.6).",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A13c-3",
+   "title": "Shadow Reveal, Spotlight, No Blur",
+   "desc": "The spotlight shadow reveal with everything sharp.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A17",
+   "title": "Scan Line, Lights Up",
+   "desc": "A line of light scans down the machine in the dark, then hands over to the studio light coming up.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A18",
+   "title": "Lights On",
+   "desc": "Studio lights switch on one by one with a flicker.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A18b-1",
+   "title": "Lights On, Runway, Light Only",
+   "desc": "Pools of warm light pop onto the floor in pairs along the machine, no fixtures; the camera trucks along.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A18b-3",
+   "title": "Lights On, Runway, Crane",
+   "desc": "Square floor panels light up in pairs; the camera cranes up so the runway reads from above.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A18b-13",
+   "title": "Lights On, Ring, Glass Pillars",
+   "desc": "A ring of floor lights comes on round the excavator and see-through pillars of light rise from them; you see the excavator through the glow.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A18b-15",
+   "title": "Lights On, Converge, Glass Pillars",
+   "desc": "See-through pillars of light climb up in four pairs as the camera cranes down onto the excavator.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A18b-19",
+   "title": "Lights On, Ring, Warehouse Light",
+   "desc": "The floor lamps come on round the excavator in turn and stay on, then a big white warehouse light above clunks on with a flash and a flicker.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A18c",
+   "title": "Lights On, Overhead Grid",
+   "desc": "Overhead grid switches on from the centre out while the camera cranes down.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A18d-1",
+   "title": "Lights On, Orbit, Flicker Out",
+   "desc": "Each light switches on as the circling camera passes it; all four flicker out together, ending black.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A18d-2",
+   "title": "Lights On, Orbit, One by One",
+   "desc": "Each light flickers on as the camera passes, then they flicker out one by one.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A18d-3",
+   "title": "Lights On, Orbit, Brownout",
+   "desc": "Circling the other way and higher; the lights come on as it passes, then the power sags, surges and dies.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A18d-4",
+   "title": "Lights On, Orbit, Ring of Six",
+   "desc": "Almost a full circle past six soft lights that come on as it passes, then all flicker out together.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A18d-5",
+   "title": "Lights On, Orbit, Tall Strips",
+   "desc": "Circling the other way, low, past four tall strip lights; they flicker out one by one.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A18d-7",
+   "title": "Lights On, Orbit, Ring of Six, 360",
+   "desc": "A18d-4 as a full turn: six lights come on as it passes and flicker out, black at both ends, so it loops.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A18d-8",
+   "title": "Lights On, Orbit, Tall Strips, 360",
+   "desc": "A18d-5 as a full turn the other way, low past four tall strips, looping through black.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A19c",
+   "title": "Searchlight Hunt",
+   "desc": "The beam circles in over the dark floor, finds the machine, and the camera rushes in.",
+   "cat": "LIGHTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A51-1",
+   "title": "Headlight Lap, Flashlight",
+   "desc": "180 frames: two drone laps in a dark room lit only by a torch on the drone, a soft beam with a dim spill; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A51-10",
+   "title": "Torch Flight, Out and Back",
+   "desc": "270 frames, not a loop: in the dark, the torch lap turns and flies down a hall of pillars, swings round 30 m out and rushes back up the middle and over the excavator.",
+   "cat": "LIGHTS",
+   "frames": 270,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A51-11",
+   "title": "Torch Flight, Pillar Hall",
+   "desc": "270 frames, not a loop: the torch searches a dark hall of pillars, finds the loader, sweeps round its front and backs away into the dark.",
+   "cat": "LIGHTS",
+   "frames": 270,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A51-12",
+   "title": "Torch Lap, Wide Swing",
+   "desc": "180 frames: a torch lap that hugs the loader on one side and swings 12 m out past pillars on the other; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A51-13",
+   "title": "Torch Lap, Lift, Two Rings",
+   "desc": "180 frames: two torch laps round the lift in the dark, one close and low, one wide and high; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A52",
+   "title": "Strobe Pass",
+   "desc": "180 frames: out of black, strobes stutter the machine into view for a fast pass, then strobe out; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A53",
+   "title": "Light Chase Orbit",
+   "desc": "180 frames: two fast laps in the dark with floor lights flaring as the drone passes, a comet chasing round; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A53-1",
+   "title": "Light Chase, Excavator",
+   "desc": "180 frames: two fast laps round the excavator in the dark, a ring of floor lights flaring as the drone passes; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A53-2",
+   "title": "Light Chase, Lift Oval",
+   "desc": "180 frames: the light chase on a drone oval round the lift, the lamps following the drone round; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A53-3",
+   "title": "Light Chase, Head-On",
+   "desc": "180 frames: the comet of floor lights races round against the drone, sweeping past it four times a lap; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A53-4",
+   "title": "Light Chase, Two Rings",
+   "desc": "180 frames: a floor ring and a floating ring of lights, the chase climbing with the drone; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A53-5",
+   "title": "Light Chase, Inverse S",
+   "desc": "180 frames: the light chase on Inverse S quarter turns, the comet speeding up and slowing with the orbit; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A53-6",
+   "title": "Light Chase, Cuts",
+   "desc": "180 frames: four whip set-ups in the dark, lamps flaring with each whip and flashing on at every cut; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A53-8",
+   "title": "Light Chase, Six Cuts",
+   "desc": "180 frames: six whip set-ups round the lift with an oval of lamps and a flash of light at every cut; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A53-9",
+   "title": "Light Chase From Above, Inverse S",
+   "desc": "180 frames: the Inverse S orbit under a ring of lights above the loader, each flaring as the drone whips past; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A53-10",
+   "title": "Light Chase From Above, Excavator",
+   "desc": "180 frames: two fast laps round the excavator under a ring of fourteen lights that flare overhead as the drone passes; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A53-11",
+   "title": "Light Chase From Above, Lift Oval",
+   "desc": "180 frames: the drone oval round the lift under an oval of lights above; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A53-12",
+   "title": "Light Chase From Above, Head-On",
+   "desc": "180 frames: the comet of lights above races against the drone, sweeping past it four times a lap; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A53-14",
+   "title": "Light Chase From Above, Two Heights",
+   "desc": "180 frames: a low inner ring and a high outer ring of lights above the loader; the chase climbs to the high ring when the drone is high; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A53-15",
+   "title": "Light Rain",
+   "desc": "180 frames: thirty-eight narrow shafts of light angled in at the lift from above, each flaring as the drone passes; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A53-16",
+   "title": "Light From Above, Pulse",
+   "desc": "180 frames: one big light above the excavator swells on every whip and dims on the slow corners, with a faint ring chasing round; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A53-17",
+   "title": "Light Chase, Floor to Above",
+   "desc": "180 frames: each floor lamp round the loader flares, then the light above it echoes a few frames later; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A53-19",
+   "title": "Scanning Lights From Above",
+   "desc": "180 frames: four searchlights above sweep circles across the floor, crossing the lift, as the drone laps it twice; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A53-20",
+   "title": "Light From Above, Breathing Ring",
+   "desc": "180 frames: the whole ring above the loader stays on, each light swelling as the drone comes near; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A53-21",
+   "title": "Light Cuts From Above, Lift",
+   "desc": "180 frames: six whip set-ups round the lift, the lights above flaring with each whip and flashing on at every cut; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A53-22",
+   "title": "Light Cuts From Above, Loader",
+   "desc": "180 frames: four whip set-ups round the loader, a burst of light from above at every cut; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A53-25",
+   "title": "Light Cuts, All Flash, Lift",
+   "desc": "180 frames: every light above the lift flashes on together at each cut and fades as the next whip comes in; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A53-26",
+   "title": "Light Cuts, All Flash, Loader",
+   "desc": "180 frames: the loader cuts with the whole ring above flashing at every cut; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A53-32",
+   "title": "Light Cuts, Lift, Cool Light",
+   "desc": "180 frames: the lift cuts lit from above in a cooler white, with a faint light always on above the lift; loops.",
+   "cat": "LIGHTS",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "C4-2",
+   "title": "Whip, Crane Over Lap",
+   "desc": "180 frames, starts and ends on the whip; a full lap at a steady pace, craning up to 5.6 m over the excavator and back down.",
+   "cat": "CUTS",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "C4-3",
+   "title": "Whip, Crane Over Twice",
+   "desc": "180 frames, starts and ends on the whip; two crane-overs on a steady lap round the excavator.",
+   "cat": "CUTS",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "C5-2",
+   "title": "Whip, Dolly Zoom, Even",
+   "desc": "Starts and ends on the whip; the dolly zoom out and back in on the lift as one even move.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "C5-3",
+   "title": "Whip, Dolly Zoom, Orbiting",
+   "desc": "Starts and ends on the whip; out to 50 mm quickly, holds the flat look while it keeps orbiting, then back in slowly.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "C6-2",
+   "title": "Whip, Wide Push, Orbiting",
+   "desc": "Starts and ends on the whip; a 14 mm push in on the lift that starts out of the whip while the orbit keeps going.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "C7-2",
+   "title": "Whip, Long Lens, Orbiting",
+   "desc": "Starts and ends on the whip; the 55 mm look on the platform on a slow, steady orbit.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "C8",
+   "title": "Whip, Crash Zoom",
+   "desc": "Starts and ends on the whip; a crash zoom to 70 mm on the console in four frames, a hold, and a crash back out.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "C9-2",
+   "title": "Whip, Floor Skim, Orbiting",
+   "desc": "Starts and ends on the whip; drops to 18 cm on 18 mm straight out of the whip and keeps orbiting low.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "C10-2",
+   "title": "Whip, Top Down, Spinning",
+   "desc": "Starts and ends on the whip; rises to look straight down on the loader and keeps orbiting, so it spins below.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "C12",
+   "title": "Whip, Spiral Lap",
+   "desc": "Starts and ends on the whip; an extra lap in the middle rising to 2.4 m and closing in.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "C12-2",
+   "title": "Whip, Spiral Lap, Seamless",
+   "desc": "A seamless loop of one turn on the whip, spiralling up to 2.4 m round the loader.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "C12-3",
+   "title": "Whip, Two Spirals, Seamless",
+   "desc": "180 frames: two spiralling turns round the loader, seamless at the loop on the whip.",
+   "cat": "CUTS",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "C12-4",
+   "title": "Whip, Slow Spiral, Seamless",
+   "desc": "180 frames: one slower turn with a single big spiral up to 3.2 m, seamless at the loop.",
+   "cat": "CUTS",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "C13-3",
+   "title": "Whip, Barrel Roll, Seamless",
+   "desc": "A seamless loop of one turn round the excavator with a barrel roll in the middle, the loop point at whip speed.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "C13-4",
+   "title": "Whip, Roll, 270 Orbit",
+   "desc": "Starts and ends on the whip; a slower 270 deg lap round the excavator through a full barrel roll.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "C13-5",
+   "title": "Whip, Roll 270, Out Sideways",
+   "desc": "Starts and ends on the whip; the picture rolls 270 deg and whips out on its side, so the whip streaks up the frame.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "C15",
+   "title": "Whip, Tilt Up the Arm",
+   "desc": "Starts and ends on the whip; drops low and close and tilts up from the tracks to the top of the boom.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "C15-3",
+   "title": "Whip, Low and Close, Lap",
+   "desc": "180 frames: a full low, close lap round the excavator, the aim travelling over the machine; seamless loop.",
+   "cat": "CUTS",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "C15-5",
+   "title": "Whip, Low and Close, Loader",
+   "desc": "Starts and ends on the whip; 30 cm up on 18 mm round the loader, tilting from the tracks up over the hood.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "C15-6",
+   "title": "Whip, Low and Close, Bobbing Through",
+   "desc": "Starts and ends on the whip; low and close round the excavator, the tilt rocking up and down right through both whips.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "C15-8",
+   "title": "Whip, Low and Close, Loader, Beat Snaps",
+   "desc": "96 frames on a 120 bpm beat: low and close round the loader, a 36 deg snap on every beat, the tilt rocking once a bar; starts and ends on the whip.",
+   "cat": "CUTS",
+   "frames": 96,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "C15-9",
+   "title": "Whip, Low and Close, Loader, Half-Bar Whips",
+   "desc": "96 frames on a 120 bpm beat: low and close round the loader, an 80 deg whip on beats 1 and 3, diagonal with the tilt; starts and ends on the whip.",
+   "cat": "CUTS",
+   "frames": 96,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "C15-10",
+   "title": "Whip, Low and Close, Loader, Beat Snaps, Loop",
+   "desc": "192 frames on a 120 bpm beat, a seamless loop: C15-8 low and close round the loader, a 36 deg snap on every beat and the whip at the loop point on the downbeat, the tilt rocking once a bar.",
+   "cat": "CUTS",
+   "frames": 192,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "C15-11",
+   "title": "Whip, Low and Close, Loader, Half-Bar Whips, Loop",
+   "desc": "192 frames on a 120 bpm beat, a seamless loop: C15-9 low and close round the loader, an 80 deg whip on beats 1 and 3 and the loop whip on the downbeat.",
+   "cat": "CUTS",
+   "frames": 192,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "C16",
+   "title": "Whip, Bucket Orbit",
+   "desc": "Starts and ends on the whip; the orbit centre slides onto the bucket and circles it tight.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "C17-3",
+   "title": "Whip, Three Snaps",
+   "desc": "Starts and ends on the whip; three 40 deg snaps round the lift with a steady drift between, never stopping.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "C17-4",
+   "title": "Whip, Two Snaps, Smooth Run Out",
+   "desc": "Starts and ends on the whip; two snaps round the lift, then a steady drift straight into the whip out.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "C20-2",
+   "title": "Whip, Step Up and Fly Out",
+   "desc": "Starts and ends on the whip; two steps up the lift, then it flies out high and wide and whips out from up there.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "C20-3",
+   "title": "Whip, Four Steps and Fly Out",
+   "desc": "180 frames: four steps up the side of the lift, then a long fly-out up to 9 m, whipping out high.",
+   "cat": "CUTS",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "C21-2",
+   "title": "Whip, Push Past, Kept Going",
+   "desc": "Starts and ends on the whip; close and low past the bucket at a steady pace through the whole middle.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "C21-3",
+   "title": "Whip, Close Lap, Seamless",
+   "desc": "180 frames: the close, low pass taken all the way round the loader; seamless loop.",
+   "cat": "CUTS",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "C22-2",
+   "title": "Whip, Low Truck, Kept Going",
+   "desc": "Starts and ends on the whip; the low truck across the front of the loader runs the whole middle while the orbit creeps on.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "C23-2",
+   "title": "Whip, Spiral Climb Away",
+   "desc": "Starts and ends on the whip; climbs away in a spiral that keeps orbiting, then dives back into the whip.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "C23-3",
+   "title": "Whip, Climb Away, Seamless",
+   "desc": "The climb away and dive back in as a seamless loop of one turn round the loader.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "C25",
+   "title": "Whip Cut, Rear High",
+   "desc": "Whips out of the front into a cut, whips in high round the back, whips out into the standard end (cut fixed in round 12).",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "C26-2",
+   "title": "Whip Cut, Floor, Fixed",
+   "desc": "Starts and ends on the whip, cutting on the whip into a set-up down at the floor and back out (cut fixed in round 12).",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "C27",
+   "title": "Whip Cut, Bucket",
+   "desc": "Cuts on the whip to a close set-up on the bucket at 28 mm, then back to the standard end (cut fixed in round 12).",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "C31-2",
+   "title": "Whip, Floor Dolly Zoom, Even",
+   "desc": "Starts and ends on the whip; the floor dolly zoom peaking early and easing back over 30 frames while it orbits.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "C31-3",
+   "title": "Whip, Floor Dolly Zoom, Into the Whip",
+   "desc": "Starts and ends on the whip; the floor dolly zoom held late and released into the whip out.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "C32-2",
+   "title": "Whip, Under the Arm, Kept Going",
+   "desc": "Starts and ends on the whip; low and close under the arm on 16 mm through the whole middle, still orbiting.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "C32-3",
+   "title": "Whip, Under the Arm, Wider Sweep",
+   "desc": "Starts and ends on the whip; under the arm with a wider, faster sweep, the aim sliding from the boom to the cab.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "C33-2",
+   "title": "Whip, Low Lap, Smooth",
+   "desc": "180 frames: the low lap round the excavator, the whip settling straight onto the lap speed and the drop to the floor eased in.",
+   "cat": "CUTS",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "C34-2",
+   "title": "Whip, High Lap, Smooth",
+   "desc": "180 frames: the high lap round the excavator, the whip settling straight onto the lap speed and the climb eased over longer.",
+   "cat": "CUTS",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "C35",
+   "title": "Whip, Rising Arc Lap",
+   "desc": "180 frames, starts and ends on the whip; a lap on an arc, up to 4.5 m and out wide halfway round.",
+   "cat": "CUTS",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "C36-3",
+   "title": "Whip, Barrel Roll Lap, Seamless",
+   "desc": "180 frames: two turns round the excavator with the roll stretched over the middle; a seamless loop on the whip.",
+   "cat": "CUTS",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "C38",
+   "title": "Whip, Three Snap Punches",
+   "desc": "180 frames, starts and ends on the whip; three snaps of about 115 deg round the lift, each landing on a punch.",
+   "cat": "CUTS",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "C39",
+   "title": "Whip, Punch then Dolly Zoom",
+   "desc": "180 frames, starts and ends on the whip; lands on a punch, then a slow dolly zoom out to 48 mm and a rush back in.",
+   "cat": "CUTS",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "C41-2",
+   "title": "Whip Cuts, Six, Fixed",
+   "desc": "180 frames: six whip set-ups cut into each other round the loader, starting and ending on the whip (cuts fixed in round 12).",
+   "cat": "CUTS",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "C42-2",
+   "title": "Whip Cuts, Four, Fixed",
+   "desc": "180 frames: four whip set-ups cut into each other round the loader, starting and ending on the whip (cuts fixed in round 12).",
+   "cat": "CUTS",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "C44-2",
+   "title": "Whip Cuts, Lens Ladder, Fixed",
+   "desc": "180 frames: whip cuts down a ladder of lenses on the loader, starting and ending on the whip (cuts fixed in round 12).",
+   "cat": "CUTS",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "C48",
+   "title": "Whip, Telephoto Lap",
+   "desc": "180 frames, starts and ends on the whip; backs out to 19 m on a 60 mm lens and laps the lift with the floor compressed.",
+   "cat": "CUTS",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A16",
+   "title": "Sizzle Cuts",
+   "desc": "Nine angles, ten frames each, cut from one camera; loops on a hard cut.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A16b",
+   "title": "Rhythm Cuts",
+   "desc": "Twelve angles, each cut shorter than the last.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A16c",
+   "title": "Detail Cuts",
+   "desc": "Long-lens close-ups with very shallow focus, cut on the beat.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A16d",
+   "title": "Whip Cuts",
+   "desc": "Six angles joined by whip pans; every cut hides in the blur.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A38-1",
+   "title": "Hard Cut Rush, Whip Through",
+   "desc": "Four set-ups cut together, each on an Inverse S: whips in, settles, whips out; cuts at full speed.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A38-2",
+   "title": "Hard Cut Rush, Whip Pans",
+   "desc": "The four set-ups on Inverse S 3 with a whip pan into and out of every cut.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A38-3",
+   "title": "Hard Cut Rush, Loop",
+   "desc": "180 frames: six whip-through set-ups sweeping the same way; the last whips into the first, so it loops.",
+   "cat": "CUTS",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A38-6",
+   "title": "Cut Loop, Four Fast",
+   "desc": "Four quick whip-through set-ups (22-23 frames each) round the lift; loops.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A38-7",
+   "title": "Cut Loop, Three, Whip Pans",
+   "desc": "Three whip-through set-ups on harder whips (Inverse S 3) with a whip pan through every cut; loops.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A38-9",
+   "title": "Cut Loop, Six, Lift",
+   "desc": "180 frames: six whip-through set-ups round the lift; loops.",
+   "cat": "CUTS",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "A38-11",
+   "title": "Cut Loop, Six, Whip Pans",
+   "desc": "180 frames: six set-ups on Inverse S 3 with a whip pan through every cut, the loop point too.",
+   "cat": "CUTS",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A38-12",
+   "title": "Cut Loop, Three, No Stall",
+   "desc": "Three set-ups cut whip into whip, each drifting through its middle at 0.45x the average speed so it never stalls; loops.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A38-15",
+   "title": "Cut Loop, Nine, Abstract",
+   "desc": "180 frames: nine abstract set-ups cut on the whips round the excavator: Dutch tilts, a near top-down, a worm's-eye, long-lens sweeps and close passes; loops.",
+   "cat": "CUTS",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A38-16",
+   "title": "Cut Loop, Nine, Abstract, Loader",
+   "desc": "180 frames: the nine abstract set-ups cut on the whips, on the loader; loops.",
+   "cat": "CUTS",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A38-17",
+   "title": "Cut Loop, Three, Loader, Forward Cuts",
+   "desc": "Three whip set-ups round the loader, every cut landing further round the orbit so no cut repeats a view; loops.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A38-18",
+   "title": "Cut Loop, Three, Loader, Harder Whips",
+   "desc": "The forward-cut loop on the loader with harder whips (3.4x the average speed through every cut) and slow glides between; loops.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A38-19",
+   "title": "Cut Loop, Six, Loader, Forward Cuts",
+   "desc": "180 frames: six whip set-ups round the loader, each keeping its height and lens, every cut landing further round; loops.",
+   "cat": "CUTS",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A38-20",
+   "title": "Cut Loop, Six, Loader, Harder Whips",
+   "desc": "180 frames: the six set-up loader loop with harder whips through every cut and slow glides between; loops.",
+   "cat": "CUTS",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A48-4",
+   "title": "Dronie Cuts",
+   "desc": "180 frames: eight dronie blasts from eight sides, each cut at full speed back to close on the next side; loops.",
+   "cat": "CUTS",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A48-5",
+   "title": "Yo-Yo Cuts, Drastic",
+   "desc": "180 frames: eight sides 135 deg apart round the loader, every cut jumping from far and high to close and low.",
+   "cat": "CUTS",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "H2",
+   "title": "Cut Sequence",
+   "desc": "Hard cuts between four set-ups from one camera.",
+   "cat": "CUTS",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "X1",
+   "title": "Iso Turntable, Inverse S",
+   "desc": "Orthographic at the isometric angle: one Inverse S lap round the loader that slows on every three-quarter view; loops.",
+   "cat": "FLAT",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "X2",
+   "title": "Iso Snaps",
+   "desc": "Orthographic: four 90 deg snaps between the isometric views of the excavator, with a gentle zoom in on each; loops.",
+   "cat": "FLAT",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "X3",
+   "title": "Plan View Spin",
+   "desc": "Orthographic, straight down like a blueprint: the lift spins under the camera, slowing and zooming in through the middle; loops.",
+   "cat": "FLAT",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "X4",
+   "title": "Side-Scroller",
+   "desc": "Orthographic side-scroller: a flat side view slides along the loader, turning from the front three-quarter to the rear.",
+   "cat": "FLAT",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "X5",
+   "title": "Iso Detail Punches",
+   "desc": "Orthographic: an isometric drift round the excavator that eases in on the bucket, the logo and the cab.",
+   "cat": "FLAT",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "X6",
+   "title": "Map Pan",
+   "desc": "Orthographic: a strategy-game pan across the lift, corner to corner, turning as it goes.",
+   "cat": "FLAT",
+   "frames": 90,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "X7",
+   "title": "Iso Bank",
+   "desc": "Orthographic: two isometric laps round the loader on Inverse S quarter turns, banking into every whip; loops.",
+   "cat": "FLAT",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "X8-2",
+   "title": "Flat to Deep, Smooth",
+   "desc": "The dolly zoom from a flat 600 mm look to deep 18 mm on the excavator, eased through one smooth move.",
+   "cat": "FLAT",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "X9",
+   "title": "Drawing Views",
+   "desc": "180 frames, orthographic: the views of a technical drawing of the lift, snapping from one to the next; loops.",
+   "cat": "FLAT",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "X10",
+   "title": "Ortho Cut Set",
+   "desc": "180 frames, orthographic: six set-ups cut whip into whip round the loader, from isometric to top-down to close on the bucket; loops.",
+   "cat": "FLAT",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "X11",
+   "title": "Ortho Light Chase",
+   "desc": "180 frames, orthographic: the floor-light chase round the lift in the dark, seen as an isometric view; loops.",
+   "cat": "FLAT",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "X12",
+   "title": "Spiral Up and Over",
+   "desc": "180 frames, orthographic: two laps round the excavator spiralling up from a low side view to straight overhead and back; loops.",
+   "cat": "FLAT",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "X13",
+   "title": "Ortho Cut Loop, Nine, Abstract",
+   "desc": "180 frames, orthographic: the nine set-up abstract cut loop round the excavator, angles, Dutch tilts and whips; loops.",
+   "cat": "FLAT",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "X14",
+   "title": "Ortho Cut Loop, Nine, Abstract, Loader",
+   "desc": "180 frames, orthographic: the nine abstract set-ups round the loader; loops.",
+   "cat": "FLAT",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "X15",
+   "title": "Ortho Cut Loop, Nine, Abstract, Lift",
+   "desc": "180 frames, orthographic: the abstract cut loop built for the lift, plan view, flat elevations and tilted passes; loops.",
+   "cat": "FLAT",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "X16",
+   "title": "Ortho Cut Loop, Nine, Drawing Angles",
+   "desc": "180 frames, orthographic: quarter-turn set-ups on pure drawing angles (isometric, plan, flat elevation), cut on the whips; loops.",
+   "cat": "FLAT",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "X17",
+   "title": "Ortho Slingshot, Three Whips",
+   "desc": "180 frames, orthographic: three slingshots round the loader, winding up high and wide and whipping flat and close, heavy blur on the whips; loops.",
+   "cat": "FLAT",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "X17-2",
+   "title": "Ortho Slingshot, 120 bpm",
+   "desc": "192 frames, orthographic, on a 120 bpm beat: four slingshots round the loader, the fastest point of every whip on the downbeat, heavy blur; loops.",
+   "cat": "FLAT",
+   "frames": 192,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "X17-4",
+   "title": "Ortho Slingshot, Sharp Snaps",
+   "desc": "180 frames, orthographic: X17 with no motion blur, every frame of the whips sharp; loops.",
+   "cat": "FLAT",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "X17-5",
+   "title": "Ortho Slingshot, Clean Snaps, Steady",
+   "desc": "180 frames, orthographic: X17's slingshots round the loader with a short clean blur, the camera keyed 8 times a frame so every whip stays steady; loops.",
+   "cat": "FLAT",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "X19",
+   "title": "Ortho Slingshot, Low, Other Way",
+   "desc": "180 frames, orthographic: the lift slingshot the other way round, whipping through a flat view just above the floor; loops.",
+   "cat": "FLAT",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "X20-3",
+   "title": "Ortho Slingshot, High Throw, Steady",
+   "desc": "180 frames, orthographic: X20's high throw round the loader, steady between the snaps, the dive onto the flat view eased; loops.",
+   "cat": "FLAT",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "X21",
+   "title": "Flat to Deep and Back, Lap",
+   "desc": "270 frames: a full lap that unfolds from flat 600 mm into deep 18 mm on the excavator and folds back to flat; loops.",
+   "cat": "FLAT",
+   "frames": 270,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "X22",
+   "title": "Deep to Flat",
+   "desc": "270 frames: opens deep on 14 mm right behind the loader and pulls all the way back to a flat 800 mm view.",
+   "cat": "FLAT",
+   "frames": 270,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "X23",
+   "title": "Flat to Deep, Spiral Up",
+   "desc": "270 frames: a flat 600 mm side view of the lift that spirals up and in to a steep, deep 16 mm look down the boom.",
+   "cat": "FLAT",
+   "frames": 270,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "X24",
+   "title": "Vertigo Lap, Twice",
+   "desc": "270 frames: the vertigo effect breathing twice on a lap round the excavator, 20 mm to 240 mm, the machine the same size throughout; loops.",
+   "cat": "FLAT",
+   "frames": 270,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "X25",
+   "title": "Flat to Deep, Low",
+   "desc": "270 frames: the flat-to-deep zoom at floor level on the loader, the floor grid fanning out under it.",
+   "cat": "FLAT",
+   "frames": 270,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "X26",
+   "title": "Flat to Deep, Straight Down",
+   "desc": "270 frames: a flat plan view of the lift from high above coming down to 16 mm, the boom rising toward the lens.",
+   "cat": "FLAT",
+   "frames": 270,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": null
+  },
+  {
+   "code": "X28",
+   "title": "Deep on the Bucket to Flat Iso",
+   "desc": "270 frames: deep and close on the bucket of the loader on 14 mm, pulling out to a flat 600 mm isometric view.",
+   "cat": "FLAT",
+   "frames": 270,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "A4",
+   "title": "Isometric Orbit",
+   "desc": "Orthographic, isometric angle, turning slowly.",
+   "cat": "FLAT",
+   "frames": 90,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": null
+  },
+  {
+   "code": "A11d",
+   "title": "Isometric Melt",
+   "desc": "A flat isometric view melts into a 16 mm close-up at the same size.",
+   "cat": "FLAT",
+   "frames": 90,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": null
+  },
+  {
+   "code": "M60-2",
+   "title": "60, Half-Bar Cuts",
+   "desc": "192 frames on a 60 bpm beat: a whip cut on beats 1 and 3 round the loader, four set-ups of two beats.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": 60
+  },
+  {
+   "code": "M60-3",
+   "title": "60, Beat Cuts",
+   "desc": "192 frames on a 60 bpm beat: a whip cut on every beat, eight set-ups of one beat each.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": 60
+  },
+  {
+   "code": "M60-5",
+   "title": "60, Bar Cut",
+   "desc": "192 frames on a 60 bpm beat: one whip cut on the downbeat of bar 2 on the excavator, the second bar settling from high to standard.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": 60
+  },
+  {
+   "code": "M60-6",
+   "title": "60, Whip on the Beat",
+   "desc": "192 frames on a 60 bpm beat: no cuts, an orbit round the loader that whips past on every beat and slows between; loops.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": 60
+  },
+  {
+   "code": "M60-7",
+   "title": "60, Beat Cuts, Excavator",
+   "desc": "192 frames on a 60 bpm beat: a whip cut on every beat round the excavator, eight set-ups of a beat.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": 60
+  },
+  {
+   "code": "M60-8",
+   "title": "60, Bar Cut, Beat Snaps",
+   "desc": "192 frames on a 60 bpm beat: a whip cut on each downbeat and a 70 deg whip round the loader on beats 2, 3 and 4.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": 60
+  },
+  {
+   "code": "M60-9",
+   "title": "60, Half-Bar Cuts, Snap Between",
+   "desc": "192 frames on a 60 bpm beat: a whip cut on beats 1 and 3 round the lift and a snap on beats 2 and 4.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": 60
+  },
+  {
+   "code": "M60-10",
+   "title": "60, Build-Up",
+   "desc": "192 frames on a 60 bpm beat: one set-up for bar 1, a half bar, then a cut on each of the last two beats (lift).",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": 60
+  },
+  {
+   "code": "M60-12",
+   "title": "60, Lamp Chase on the Beat",
+   "desc": "192 frames on a 60 bpm beat: a 70 deg whip round the excavator on every beat and the floor lamp it lands by flickers on and glows for the beat; loops.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": 60
+  },
+  {
+   "code": "M60-13",
+   "title": "60, Flicker From Above",
+   "desc": "192 frames on a 60 bpm beat: a whip cut on every beat round the loader while lights above flicker on with each beat and hang on before they fade.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": 60
+  },
+  {
+   "code": "M60-15",
+   "title": "60, Flash From Above",
+   "desc": "192 frames on a 60 bpm beat: hidden lights above the lift flash on every beat and fade across the second; a whip cut on every beat.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": 60
+  },
+  {
+   "code": "M60-16",
+   "title": "60, Chase From Above",
+   "desc": "192 frames on a 60 bpm beat: a 70 deg whip round the excavator on every beat while a hidden light above swings round the other way; loops.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": 60
+  },
+  {
+   "code": "M60-17",
+   "title": "60, Tubes From Above",
+   "desc": "192 frames on a 60 bpm beat: a whip cut on every beat round the loader under hidden tubes that flicker on and hang on before they fade.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": 60
+  },
+  {
+   "code": "M60-18",
+   "title": "60, Halo Chase",
+   "desc": "192 frames on a 60 bpm beat: a 70 deg whip round the loader on every beat and the hidden backlight opposite the camera glows up; loops.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": 60
+  },
+  {
+   "code": "M60-19",
+   "title": "60, Kick and Snare Lights, Ping-Pong",
+   "desc": "192 frames on a 60 bpm beat: ping-pong cuts a beat long round the excavator, camera-side lights on 1 and 3, behind on 2 and 4, a tick on every 8th.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": 60
+  },
+  {
+   "code": "M60-20",
+   "title": "60, Ping-Pong Lights, Low",
+   "desc": "192 frames on a 60 bpm beat: low ping-pong cuts round the lift, a beat each, the hidden light swapping sides of the frame on every beat.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": 60
+  },
+  {
+   "code": "M120-3",
+   "title": "120, Beat Snaps",
+   "desc": "192 frames on a 120 bpm beat: two set-ups cut on bar 3, the orbit snapping round on every beat between.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": 120
+  },
+  {
+   "code": "M120-5",
+   "title": "120, Bar Cuts",
+   "desc": "192 frames on a 120 bpm beat: a whip cut on every downbeat round the loader, nothing else moving on the beat.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": 120
+  },
+  {
+   "code": "M120-6",
+   "title": "120, Half-Bar Cuts",
+   "desc": "192 frames on a 120 bpm beat: a whip cut on beats 1 and 3 round the excavator, eight set-ups of two beats.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": 120
+  },
+  {
+   "code": "M120-7",
+   "title": "120, Bar Cuts, Close and Wide",
+   "desc": "192 frames on a 120 bpm beat: a whip cut on every downbeat between standard, close and high wide set-ups on the excavator.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": 120
+  },
+  {
+   "code": "M120-8",
+   "title": "120, Beat Cuts",
+   "desc": "192 frames on a 120 bpm beat: a whip cut on every beat round the excavator, sixteen set-ups of 12 frames.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": 120
+  },
+  {
+   "code": "M120-9",
+   "title": "120, Build-Up",
+   "desc": "192 frames on a 120 bpm beat: one set-up for bar 1, two for bar 2, a cut on every beat in bar 3, one long set-up to land on (loader).",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": 120
+  },
+  {
+   "code": "M120-10",
+   "title": "120, Bar Cuts, Beat Snaps",
+   "desc": "192 frames on a 120 bpm beat: a whip cut on each downbeat round the lift and a 40 deg snap on beats 2, 3 and 4.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": 120
+  },
+  {
+   "code": "M120-11",
+   "title": "120, Snap Orbit",
+   "desc": "192 frames on a 120 bpm beat: no cuts, a 40 deg snap round the loader on every beat, two laps; loops.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": 120
+  },
+  {
+   "code": "M120-13",
+   "title": "120, Lamp Chase on the Beat",
+   "desc": "192 frames on a 120 bpm beat: a 40 deg snap round the loader on every beat and the floor lamp it lands by flickers on, a chase of lamps following it round; loops.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": 120
+  },
+  {
+   "code": "M120-14",
+   "title": "120, Flicker From Above",
+   "desc": "192 frames on a 120 bpm beat: a whip cut on every beat round the lift while white lights above flicker on like fluorescent tubes, a third at a time, all of them on the downbeat.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": 120
+  },
+  {
+   "code": "M120-16",
+   "title": "120, Flash From Above",
+   "desc": "192 frames on a 120 bpm beat: hidden soft lights high above the excavator flash on every beat, brightest on the downbeat; a cut every bar.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": 120
+  },
+  {
+   "code": "M120-17",
+   "title": "120, Chase From Above",
+   "desc": "192 frames on a 120 bpm beat: a 40 deg snap round the loader on every beat while hidden lights above flicker on one a beat, stepping round the other way; loops.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": 120
+  },
+  {
+   "code": "M120-18",
+   "title": "120, Tubes From Above",
+   "desc": "192 frames on a 120 bpm beat: a whip cut on every beat round the lift under hidden tubes flickering on, a third at a time, all of them on the downbeat.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": 120
+  },
+  {
+   "code": "M120-19",
+   "title": "120, Halo Chase",
+   "desc": "192 frames on a 120 bpm beat: a 40 deg snap round the excavator on every beat and the hidden light opposite the camera fires, outlining it; loops.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": 120
+  },
+  {
+   "code": "M120-20",
+   "title": "120, Kick and Snare Lights, Loop",
+   "desc": "192 frames on a 120 bpm beat: C15-10's loop with hidden lights on the camera's side on 1 and 3, behind the loader on 2 and 4, and a tick on every 8th; loops.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": 120
+  },
+  {
+   "code": "M120-21",
+   "title": "120, Ping-Pong Lights",
+   "desc": "192 frames on a 120 bpm beat: ping-pong cuts every half bar round the lift while hidden lights swap from the left of the frame to the right on every beat.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": 120
+  },
+  {
+   "code": "M240-3",
+   "title": "240, Half-Bar Cuts",
+   "desc": "192 frames on a 240 bpm beat: a whip cut on beats 1 and 3 of every bar, sixteen set-ups of 12 frames.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": 240
+  },
+  {
+   "code": "M240-4",
+   "title": "240, Whip on the Half Bar",
+   "desc": "192 frames on a 240 bpm beat: no cuts, three laps that whip past every two beats and slow between; loops.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": 240
+  },
+  {
+   "code": "M240-5",
+   "title": "240, Bar Cuts",
+   "desc": "192 frames on a 240 bpm beat: a whip cut on every downbeat round the excavator, eight set-ups of a bar.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": 240
+  },
+  {
+   "code": "M240-6",
+   "title": "240, Two-Bar Cuts",
+   "desc": "192 frames on a 240 bpm beat: a whip cut every two bars round the loader.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": 240
+  },
+  {
+   "code": "M240-7",
+   "title": "240, Half-Bar Cuts, Loader",
+   "desc": "192 frames on a 240 bpm beat: a whip cut on beats 1 and 3 round the loader, sixteen set-ups of 12 frames.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": 240
+  },
+  {
+   "code": "M240-8",
+   "title": "240, Build and Drop",
+   "desc": "192 frames on a 240 bpm beat: cuts on the bar, then the half bar, then two bars on every beat, dropping into one long set-up (excavator).",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": 240
+  },
+  {
+   "code": "M240-9",
+   "title": "240, Ping-Pong Cuts",
+   "desc": "192 frames on a 240 bpm beat: a whip cut on beats 1 and 3 round the lift, every set-up whipping the other way round from the last.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": 240
+  },
+  {
+   "code": "M240-10",
+   "title": "240, Ping-Pong, Excavator",
+   "desc": "180 frames on a 240 bpm beat: ping-pong cuts round the excavator, fifteen half-bar set-ups, each whipping the other way round from the last.",
+   "cat": "MUSIC",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": 240
+  },
+  {
+   "code": "M240-11",
+   "title": "240, Ping-Pong, Loader",
+   "desc": "180 frames on a 240 bpm beat: the ping-pong round the loader, a whip cut every half bar, the direction flipping at every cut.",
+   "cat": "MUSIC",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": 240
+  },
+  {
+   "code": "M240-12",
+   "title": "240, Ping-Pong, Low, Lift",
+   "desc": "180 frames on a 240 bpm beat: the ping-pong round the lift kept low (floor, low hero, close and Dutch set-ups).",
+   "cat": "MUSIC",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": 240
+  },
+  {
+   "code": "M240-14",
+   "title": "240, Ping-Pong, Bars to Half Bars",
+   "desc": "180 frames on a 240 bpm beat: four bars cut on the bar, then the ping-pong doubles to the half bar (loader).",
+   "cat": "MUSIC",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": 240
+  },
+  {
+   "code": "M240-16",
+   "title": "240, Ping-Pong, Pairs",
+   "desc": "180 frames on a 240 bpm beat: ping-pong in pairs round the lift, two set-ups one way, then two the other.",
+   "cat": "MUSIC",
+   "frames": 180,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": 240
+  },
+  {
+   "code": "M240-17",
+   "title": "240, Ping-Pong, Pendulum",
+   "desc": "180 frames on a 240 bpm beat: the ping-pong round the loader with the picture tilting 16 deg the way each set-up whips, like a pendulum.",
+   "cat": "MUSIC",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": 240
+  },
+  {
+   "code": "M240-18",
+   "title": "240, Ping-Pong, See-Saw",
+   "desc": "180 frames on a 240 bpm beat: the see-saw ping-pong round the excavator, high whipping one way, down at the floor whipping back.",
+   "cat": "MUSIC",
+   "frames": 180,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": 240
+  },
+  {
+   "code": "M240-19",
+   "title": "240, Ping-Pong, Close and Wide",
+   "desc": "180 frames on a 240 bpm beat: the ping-pong round the loader, close one way and far out the other.",
+   "cat": "MUSIC",
+   "frames": 180,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": 240
+  },
+  {
+   "code": "M240-23",
+   "title": "240, Ping-Pong 270, Loader",
+   "desc": "270 frames on a 240 bpm beat: a bar, then twenty half-bar ping-pong set-ups round the loader, three beats to finish.",
+   "cat": "MUSIC",
+   "frames": 270,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": 240
+  },
+  {
+   "code": "M240-24",
+   "title": "240, Ping-Pong 270, Lift",
+   "desc": "270 frames on a 240 bpm beat: the long ping-pong round the lift, low and high views in turn.",
+   "cat": "MUSIC",
+   "frames": 270,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": 240
+  },
+  {
+   "code": "M240-27",
+   "title": "240, Ping-Pong 270, Pendulum",
+   "desc": "270 frames on a 240 bpm beat: the pendulum ping-pong round the lift, each whip tilting the picture its way.",
+   "cat": "MUSIC",
+   "frames": 270,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": 240
+  },
+  {
+   "code": "M240-28",
+   "title": "240, Ping-Pong 270, See-Saw",
+   "desc": "270 frames on a 240 bpm beat: the see-saw ping-pong round the excavator, high one way, at the floor the other.",
+   "cat": "MUSIC",
+   "frames": 270,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": 240
+  },
+  {
+   "code": "M240-30",
+   "title": "240, Beat Flash",
+   "desc": "192 frames on a 240 bpm beat: a ring of floor lamps round the loader strobing on every beat, brightest on each downbeat, with a cut every bar.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": 240
+  },
+  {
+   "code": "M240-31",
+   "title": "240, Lamp Chase on the Beat",
+   "desc": "192 frames on a 240 bpm beat: a 30 deg snap round the lift on every beat and the floor lamp it lands by flickers on, three laps; loops.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": 240
+  },
+  {
+   "code": "M240-32",
+   "title": "240, Flicker From Above, Ping-Pong",
+   "desc": "192 frames on a 240 bpm beat: ping-pong cuts round the excavator under lights above flickering on every beat, all of them on the downbeat.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": 240
+  },
+  {
+   "code": "M240-34",
+   "title": "240, Flash From Above",
+   "desc": "192 frames on a 240 bpm beat: hidden lights above the loader strobing on every beat, brightest on each downbeat; a cut every bar.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": 240
+  },
+  {
+   "code": "M240-35",
+   "title": "240, Chase From Above",
+   "desc": "192 frames on a 240 bpm beat: a 30 deg snap round the lift on every beat while hidden lights above step round the other way; loops.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": 240
+  },
+  {
+   "code": "M240-36",
+   "title": "240, Tubes From Above, Ping-Pong",
+   "desc": "192 frames on a 240 bpm beat: ping-pong cuts round the excavator under hidden tubes flickering on every beat, all of them on the downbeat.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": 240
+  },
+  {
+   "code": "M240-37",
+   "title": "240, Halo, Pendulum",
+   "desc": "192 frames on a 240 bpm beat: the pendulum ping-pong round the loader with a hidden backlight firing on every beat.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "SCL1000",
+   "kind": "S",
+   "tempo": 240
+  },
+  {
+   "code": "M240-38",
+   "title": "240, Kick and Snare Lights, See-Saw",
+   "desc": "192 frames on a 240 bpm beat: the see-saw ping-pong round the excavator, hidden lights on the camera's side on 1 and 3 and behind it on 2 and 4.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "KX033",
+   "kind": "K",
+   "tempo": 240
+  },
+  {
+   "code": "M240-39",
+   "title": "240, Ping-Pong Lights, Low",
+   "desc": "192 frames on a 240 bpm beat: the low ping-pong round the lift, hidden lights swapping from the left of the frame to the right on every beat.",
+   "cat": "MUSIC",
+   "frames": 192,
+   "machine": "JLG450AJ",
+   "kind": "J",
+   "tempo": 240
+  }
+ ]
+}

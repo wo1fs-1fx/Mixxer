@@ -1,0 +1,1043 @@
+{
+ "version": "1.3",
+ "how": "Every shot is built from the beats, and every change in motion lands on one: hits (snaps, whips, cuts) come on every beat up to about 200 bpm (every second beat only above that), and the continuous shots move in lunges that leave on their beat at full speed and settle before the next, so they freeze, then move on the beat. Cut shots cut on every beat up to about 143 bpm (M240-3 up to 200) and keep cutting on every beat as a song speeds up; a song that starts quicker gets a cut every second beat with a snap on the beat between. Snaps grow with the time between them, orbits make whole laps per loop, and every cut lands on the frame nearest its beat. Energy 0..1.5 (1 by default) makes a shot calmer or busier. Every shot loops. The fisheye shots (MF) need Cycles. No beat lights: those belong to a separate tool.",
+ "steps": [
+  1,
+  2,
+  4
+ ],
+ "snap_deg": [
+  [
+   0.25,
+   30.0
+  ],
+  [
+   0.5,
+   40.0
+  ],
+  [
+   1.0,
+   70.0
+  ],
+  [
+   2.0,
+   90.0
+  ]
+ ],
+ "shots": [
+  {
+   "code": "M240-3",
+   "name": "Half-Bar Cuts",
+   "machine": "E400AJPN",
+   "bpm": 240,
+   "frames": 192,
+   "kind": "cuts",
+   "what": "A whip cut every half second through sixteen views: floor, high, close, long lens, top and Dutch. High energy.",
+   "group": "best",
+   "feel": "best",
+   "recipe": {
+    "pattern": "beat_cuts",
+    "whips": "scaled",
+    "cut_gap": 0.3,
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: a cut every beat (0.71 s)",
+    "128 bpm: a cut every beat (0.47 s)",
+    "174 bpm: a cut every beat (0.34 s)"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "M240-4",
+   "name": "Whip Orbit",
+   "machine": "KX033",
+   "bpm": 240,
+   "frames": 192,
+   "kind": "orbit",
+   "what": "No cuts: laps that whip past every half second and slow between. Loops.",
+   "group": "best",
+   "feel": "best",
+   "recipe": {
+    "pattern": "whip_orbit",
+    "loop_bars": 8,
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: a hit every beat (0.71 s)",
+    "128 bpm: a hit every beat (0.47 s)",
+    "174 bpm: a hit every beat (0.34 s)"
+   ],
+   "loop_bars": {
+    "85": 8.0,
+    "128": 8.0,
+    "174": 8.0
+   }
+  },
+  {
+   "code": "M60-3",
+   "name": "Beat Cuts, Slow",
+   "machine": "E400AJPN",
+   "bpm": 60,
+   "frames": 192,
+   "kind": "cuts",
+   "what": "A whip cut every second (every beat at 60) through eight views.",
+   "group": "best",
+   "feel": "best",
+   "recipe": {
+    "pattern": "beat_cuts",
+    "pace": 1.0
+   },
+   "at": [
+    "85 bpm: a cut every 2 beats (1.41 s)",
+    "128 bpm: a cut every 2 beats (0.94 s)",
+    "174 bpm: a cut every bar (1.38 s)"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "M60-2",
+   "name": "Long Cuts",
+   "machine": "SCL1000",
+   "bpm": 60,
+   "frames": 192,
+   "kind": "cuts",
+   "what": "A whip cut every two seconds: standard, floor, high Dutch, standard. Calm.",
+   "group": "best",
+   "feel": "best",
+   "recipe": {
+    "pattern": "beat_cuts",
+    "pace": 2.0,
+    "wmid": 24.0
+   },
+   "at": [
+    "85 bpm: a cut every bar (2.82 s)",
+    "128 bpm: a cut every bar (1.88 s)",
+    "174 bpm: a cut every bar (1.38 s)"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "M240-9",
+   "name": "Ping-Pong Cuts",
+   "machine": "E400AJPN",
+   "bpm": 240,
+   "frames": 192,
+   "kind": "ping-pong",
+   "drop": [
+    "174"
+   ],
+   "what": "A whip cut every half second, every view whipping the other way round from the last.",
+   "group": "best",
+   "feel": "best",
+   "recipe": {
+    "pattern": "ping_pong",
+    "whips": "scaled",
+    "fill": false,
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: a cut every beat (0.71 s)",
+    "128 bpm: a cut every beat (0.47 s)",
+    "174 bpm: a cut every 2 beats (0.69 s), nothing between"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "C15-10",
+   "name": "Low and Close Loop",
+   "machine": "SCL1000",
+   "bpm": 120,
+   "frames": 192,
+   "kind": "loop",
+   "what": "Low and close round the loader, a snap on every beat, the loop whip on the downbeat and the tilt rocking once a bar (on quick songs a hop up and back down on every beat 4). Seamless.",
+   "group": "best",
+   "feel": "best",
+   "recipe": {
+    "pattern": "low_close",
+    "fast_rock": "hop",
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: a snap every beat (0.71 s), the tilt rocking once a bar",
+    "128 bpm: a snap every beat (0.47 s), the tilt rocking once a bar",
+    "174 bpm: a snap every beat (0.34 s), a hop on every beat 4"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "MB2",
+   "name": "Snap Orbit, Low and High",
+   "machine": "E400AJPN",
+   "kind": "orbit",
+   "feel": "beat",
+   "what": "Snaps round the lift on every step, and every downbeat's snap also cranes the camera from down low to up high, or back down.",
+   "group": "new",
+   "recipe": {
+    "pattern": "snap_orbit",
+    "height": [
+     "steps",
+     0.35,
+     3.0
+    ],
+    "lens": 20.0,
+    "d": 0.95,
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: a hit every beat (0.71 s)",
+    "128 bpm: a hit every beat (0.47 s)",
+    "174 bpm: a hit every beat (0.34 s)"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "MB3",
+   "name": "Whip Orbit, Weave",
+   "machine": "SCL1000",
+   "kind": "orbit",
+   "feel": "beat",
+   "what": "One orbit, no cuts, whipping past on every step and slowing between, weaving in close and high, then back out and low, every two bars.",
+   "group": "new",
+   "recipe": {
+    "pattern": "whip_orbit",
+    "weave": [
+     0.72,
+     2.0,
+     1.0,
+     0.5
+    ],
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: a hit every beat (0.71 s)",
+    "128 bpm: a hit every beat (0.47 s)",
+    "174 bpm: a hit every beat (0.34 s)"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "MB6",
+   "name": "Low and Close Loop, Excavator",
+   "machine": "KX033",
+   "kind": "loop",
+   "feel": "beat",
+   "drop": [
+    "174"
+   ],
+   "what": "C15-10 on the excavator: low and close, a snap on every step, the loop whip on the downbeat and the tilt rocking once a bar.",
+   "group": "new",
+   "recipe": {
+    "pattern": "low_close",
+    "h": 0.5,
+    "d": 0.62,
+    "lens": 20.0,
+    "tilt": 1.1,
+    "bob": 0.22,
+    "fast_rock": "hop",
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: a snap every beat (0.71 s), the tilt rocking once a bar",
+    "128 bpm: a snap every beat (0.47 s), the tilt rocking once a bar",
+    "174 bpm: a snap every beat (0.34 s), a hop on every beat 4"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "MB7",
+   "name": "1, 2, 3, Cut",
+   "machine": "KX033",
+   "kind": "cuts",
+   "feel": "beat",
+   "drop": [
+    "128",
+    "174"
+   ],
+   "what": "Every bar: on beats 1, 2 and 3 the camera kicks round the excavator and up a little, each kick bigger than the last, holds, then a big jump cut on beat 4 to a new view that whips off on the beat.",
+   "group": "new",
+   "recipe": {
+    "pattern": "bar_cut",
+    "out_whip": false,
+    "wmid": 6.0,
+    "settle": 0.7,
+    "p": 2.5,
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: a kick on beats 1, 2 and 3, a cut on beat 4, every bar",
+    "128 bpm: a kick on beats 1, 2 and 3, a cut on beat 4, every bar",
+    "174 bpm: a kick on beats 1, 2 and 3, a cut on beat 4, every bar"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "MB8",
+   "name": "Ping-Pong See-Saw",
+   "machine": "E400AJPN",
+   "kind": "ping-pong",
+   "feel": "beat",
+   "what": "Ping-pong cuts round the lift on every beat: high every time it whips forward, low every time it whips back, the see-saw carrying on through the loop.",
+   "group": "new",
+   "recipe": {
+    "pattern": "ping_pong",
+    "cyclic": true,
+    "cut_gap": 0.3,
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: a cut every beat (0.71 s)",
+    "128 bpm: a cut every beat (0.47 s)",
+    "174 bpm: a cut every beat (0.34 s)"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "MB8h",
+   "name": "Ping-Pong See-Saw, Half Time",
+   "machine": "E400AJPN",
+   "kind": "ping-pong",
+   "feel": "beat",
+   "what": "MB8 in half time on fast songs: over about 143 bpm a cut every second beat with nothing between; slower songs cut on every beat, as MB8 does.",
+   "group": "new",
+   "recipe": {
+    "pattern": "ping_pong",
+    "cyclic": true,
+    "cut_gap": 0.42,
+    "fill": false,
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: a cut every beat (0.71 s)",
+    "128 bpm: a cut every beat (0.47 s)",
+    "174 bpm: a cut every 2 beats (0.69 s), nothing between"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "MB9",
+   "name": "Handheld Float",
+   "machine": "KX033",
+   "kind": "still",
+   "feel": "calm",
+   "what": "A long lens from the front three-quarter riding the beat like a camera on someone's shoulder: on every beat it bobs to a new spot, a little pan, tilt and roll, and holds there; every downbeat it nods down and pushes in a touch.",
+   "group": "new",
+   "recipe": {
+    "pattern": "float_lens",
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: bobs every beat (0.71 s), nods every bar",
+    "128 bpm: bobs every beat (0.47 s), nods every bar",
+    "174 bpm: bobs every beat (0.34 s), nods every bar"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "MB10",
+   "name": "Tick Orbit",
+   "machine": "E400AJPN",
+   "kind": "still",
+   "feel": "calm",
+   "what": "Holds still and ticks a few degrees round the lift on every beat, like a clock, one way for a phrase and back the other way for the next.",
+   "group": "new",
+   "recipe": {
+    "pattern": "tick_orbit",
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: ticks every beat (0.71 s), turning back every 2 bars (5.6 s)",
+    "128 bpm: ticks every beat (0.47 s), turning back every 4 bars (7.5 s)",
+    "174 bpm: ticks every beat (0.34 s), turning back every 4 bars (5.5 s)"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 8.0,
+    "174": 8.0
+   }
+  },
+  {
+   "code": "MB21",
+   "name": "Tick Orbit, Full Circle",
+   "machine": "E400AJPN",
+   "kind": "still",
+   "feel": "calm",
+   "what": "MB10's ticks all the way round the lift: still between beats, a tick round on every beat like a clock's second hand, a full circle every eight bars.",
+   "group": "new",
+   "recipe": {
+    "pattern": "tick_circle",
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: ticks every beat (0.71 s), a full circle every 8 bars",
+    "128 bpm: ticks every beat (0.47 s), a full circle every 8 bars",
+    "174 bpm: ticks every beat (0.34 s), a full circle every 8 bars"
+   ],
+   "loop_bars": {
+    "85": 8.0,
+    "128": 8.0,
+    "174": 8.0
+   }
+  },
+  {
+   "code": "MB15",
+   "name": "Slingshot",
+   "machine": "KX033",
+   "kind": "orbit",
+   "feel": "crazy",
+   "what": "Once a bar: winds back on the last beat, lets go on the downbeat, whipping three-quarters of the way round the excavator at full speed, banking and dipping low, and brakes to a stop on the third beat.",
+   "group": "new",
+   "recipe": {
+    "pattern": "slingshot",
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: a slingshot every bar",
+    "128 bpm: a slingshot every bar",
+    "174 bpm: a slingshot every bar"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "MB16b",
+   "name": "Barrel Roll, Every Beat",
+   "machine": "E400AJPN",
+   "kind": "orbit",
+   "feel": "crazy",
+   "what": "A fast orbit round the lift that lunges round on every beat, and every beat also pushes the camera an eighth of the way round a barrel roll: a full roll every two bars, never level.",
+   "group": "new",
+   "recipe": {
+    "pattern": "barrel_orbit",
+    "roll_steps": 8,
+    "roll_every": 2,
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: lunges every beat (0.71 s), a roll in 8 hits on the beat, always rolling",
+    "128 bpm: lunges every beat (0.47 s), a roll in 8 hits on the beat, always rolling",
+    "174 bpm: lunges every beat (0.34 s), a roll in 8 hits on the beat, always rolling"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "MB17",
+   "name": "Spiral Dive",
+   "machine": "SCL1000",
+   "kind": "orbit",
+   "feel": "crazy",
+   "what": "Spirals down from high over the loader to skim the floor and back up every loop in lunges on the beat: freeze, then move on the beat, the downbeat's lunge the biggest, rolling into the spin as it gets low.",
+   "group": "new",
+   "recipe": {
+    "pattern": "spiral_dive",
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: lunges every beat (0.71 s), down and up every 4 bars",
+    "128 bpm: lunges every beat (0.47 s), down and up every 4 bars",
+    "174 bpm: lunges every beat (0.34 s), down and up every 4 bars"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "MB18",
+   "name": "Yo-Yo Blast",
+   "machine": "KX033",
+   "kind": "orbit",
+   "feel": "crazy",
+   "drop": [
+    "085"
+   ],
+   "what": "Orbits the excavator with a lunge on every beat, blasting out and up on the downbeat, holding out wide, and swinging back in on the last beat to be close again right on the next downbeat.",
+   "group": "new",
+   "recipe": {
+    "pattern": "yoyo",
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: lunges every beat (0.71 s), out and back every bar",
+    "128 bpm: lunges every beat (0.47 s), out and back every bar",
+    "174 bpm: lunges every beat (0.34 s), out and back every bar"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "MB19",
+   "name": "Sky Drop",
+   "machine": "E400AJPN",
+   "kind": "orbit",
+   "feel": "crazy",
+   "what": "A whole lap round the lift every bar or two in moves on the beat: skims past low and close at full speed off the downbeat, climbs high and wide on the beats after and drops back down into the next downbeat.",
+   "group": "new",
+   "recipe": {
+    "pattern": "sky_drop",
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: moves every beat (0.71 s), a dive every bar (2.8 s)",
+    "128 bpm: moves every beat (0.47 s), a dive every 2 bars (3.8 s)",
+    "174 bpm: moves every beat (0.34 s), a dive every 2 bars (2.8 s)"
+   ],
+   "loop_bars": {
+    "85": 1.0,
+    "128": 2.0,
+    "174": 2.0
+   }
+  },
+  {
+   "code": "MB20",
+   "name": "Pendulum, Wild",
+   "machine": "SCL1000",
+   "kind": "swing",
+   "feel": "crazy",
+   "what": "Holds high at one side of the loader, and on every beat throws itself across the front, low and banked through the middle, easing up into the other side and holding there for the next beat.",
+   "group": "new",
+   "recipe": {
+    "pattern": "pendulum",
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: side to side every beat (0.71 s)",
+    "128 bpm: side to side every beat (0.47 s)",
+    "174 bpm: side to side every beat (0.34 s)"
+   ],
+   "loop_bars": {
+    "85": 1.0,
+    "128": 1.0,
+    "174": 1.0
+   }
+  },
+  {
+   "code": "MF1",
+   "name": "Fisheye Skate Orbit",
+   "machine": "SCL1000",
+   "kind": "orbit",
+   "feel": "fisheye",
+   "what": "Low and close round the loader with a fisheye, keeping the same small gap all the way round, lunging on every beat and leaning into each lunge like a skater.",
+   "group": "new",
+   "recipe": {
+    "pattern": "fisheye_orbit",
+    "camera": {
+     "type": "FISHEYE",
+     "lens": 14.6,
+     "fov": 180.0
+    },
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: lunges every beat (0.71 s)",
+    "128 bpm: lunges every beat (0.47 s)",
+    "174 bpm: lunges every beat (0.34 s)"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "MF2",
+   "name": "Fisheye Cuts",
+   "machine": "KX033",
+   "kind": "cuts",
+   "feel": "fisheye",
+   "what": "Whip cuts on the beat between close fisheye views of the excavator: low, straight down from the top, up from the floor, high, the front corner, Dutch and side.",
+   "group": "new",
+   "recipe": {
+    "pattern": "beat_cuts",
+    "cut_gap": 0.3,
+    "camera": {
+     "type": "FISHEYE",
+     "lens": 14.6,
+     "fov": 180.0
+    },
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: a cut every beat (0.71 s)",
+    "128 bpm: a cut every beat (0.47 s)",
+    "174 bpm: a cut every beat (0.34 s)"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "MF3",
+   "name": "Fisheye See-Saw",
+   "machine": "E400AJPN",
+   "kind": "ping-pong",
+   "feel": "fisheye",
+   "what": "Ping-pong cuts close round the lift with a fisheye: high and over every time it whips forward, down at the floor every time it whips back.",
+   "group": "new",
+   "recipe": {
+    "pattern": "ping_pong",
+    "cyclic": true,
+    "cut_gap": 0.3,
+    "camera": {
+     "type": "FISHEYE",
+     "lens": 14.6,
+     "fov": 180.0
+    },
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: a cut every beat (0.71 s)",
+    "128 bpm: a cut every beat (0.47 s)",
+    "174 bpm: a cut every beat (0.34 s)"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "MF4",
+   "name": "Top-Down Spin",
+   "machine": "KX033",
+   "kind": "spin",
+   "feel": "fisheye",
+   "what": "Straight down over the excavator with a fisheye, the picture turning a step on every beat, a full turn every four bars, dropping closer on each downbeat and lifting back on beat 3.",
+   "group": "new",
+   "recipe": {
+    "pattern": "top_spin",
+    "camera": {
+     "type": "FISHEYE",
+     "lens": 14.6,
+     "fov": 180.0
+    },
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: turns a step every beat (0.71 s), a full turn every 4 bars",
+    "128 bpm: turns a step every beat (0.47 s), a full turn every 4 bars",
+    "174 bpm: turns a step every beat (0.34 s), a full turn every 4 bars"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "MF5",
+   "name": "Floor Sweep",
+   "machine": "SCL1000",
+   "kind": "swing",
+   "feel": "fisheye",
+   "what": "Just off the floor in front of the loader, looking up with a fisheye, swinging from one side to the other on every beat and holding there.",
+   "group": "new",
+   "recipe": {
+    "pattern": "pendulum",
+    "az": 0.0,
+    "amp": 60.0,
+    "low": 0.2,
+    "high": 0.6,
+    "near": 0.22,
+    "far": 0.3,
+    "bank": 10.0,
+    "hug": true,
+    "aim": 1.2,
+    "lens": 24.0,
+    "camera": {
+     "type": "FISHEYE",
+     "lens": 14.6,
+     "fov": 180.0
+    },
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: side to side every beat (0.71 s)",
+    "128 bpm: side to side every beat (0.47 s)",
+    "174 bpm: side to side every beat (0.34 s)"
+   ],
+   "loop_bars": {
+    "85": 1.0,
+    "128": 1.0,
+    "174": 1.0
+   }
+  },
+  {
+   "code": "MF6",
+   "name": "Fisheye Drop",
+   "machine": "E400AJPN",
+   "kind": "orbit",
+   "feel": "fisheye",
+   "what": "A lap round the lift every two bars with a fisheye, the big moves on the 4s: low and close through one bar, a big jump up on its beat 4, high and wide through the next, and a big drop back down on its beat 4.",
+   "group": "new",
+   "recipe": {
+    "pattern": "sky_drop",
+    "low": 0.3,
+    "high_d": 0.42,
+    "near": 0.18,
+    "far": 0.32,
+    "bank": 18.0,
+    "hug": true,
+    "lens": 24.0,
+    "jumps": "4s",
+    "camera": {
+     "type": "FISHEYE",
+     "lens": 14.6,
+     "fov": 180.0
+    },
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: moves every beat (0.71 s), a jump up or down on every beat 4",
+    "128 bpm: moves every beat (0.47 s), a jump up or down on every beat 4",
+    "174 bpm: moves every beat (0.34 s), a jump up or down on every beat 4"
+   ],
+   "loop_bars": {
+    "85": 2.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "MF7b",
+   "name": "Fisheye Barrel Roll, Every Beat",
+   "machine": "E400AJPN",
+   "kind": "orbit",
+   "feel": "fisheye",
+   "what": "MB16b with a fisheye: close round the lift, a lunge and an eighth of a barrel roll on every beat, a full roll every two bars.",
+   "group": "new",
+   "recipe": {
+    "pattern": "barrel_orbit",
+    "roll_steps": 8,
+    "roll_every": 2,
+    "hug": 0.26,
+    "h": 0.9,
+    "speed": 110.0,
+    "lens": 24.0,
+    "camera": {
+     "type": "FISHEYE",
+     "lens": 14.6,
+     "fov": 180.0
+    },
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: lunges every beat (0.71 s), a roll in 8 hits on the beat, always rolling",
+    "128 bpm: lunges every beat (0.47 s), a roll in 8 hits on the beat, always rolling",
+    "174 bpm: lunges every beat (0.34 s), a roll in 8 hits on the beat, always rolling"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "MF8",
+   "name": "Fisheye Ollie",
+   "machine": "SCL1000",
+   "kind": "orbit",
+   "feel": "fisheye",
+   "what": "MF1 with a jump on the 4s: low and close round the loader on beats 1, 2 and 3, and on beat 4 it jumps up over the loader and lands back down on the downbeat.",
+   "group": "new",
+   "recipe": {
+    "pattern": "fisheye_orbit",
+    "ollie": 1.1,
+    "ollie_gap": 0.35,
+    "accent": 1.8,
+    "accent_pos": 3,
+    "camera": {
+     "type": "FISHEYE",
+     "lens": 14.6,
+     "fov": 180.0
+    },
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: lunges every beat (0.71 s), a jump on every beat 4",
+    "128 bpm: lunges every beat (0.47 s), a jump on every beat 4",
+    "174 bpm: lunges every beat (0.34 s), a jump on every beat 4"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "MF9",
+   "name": "Fisheye Low and Close",
+   "machine": "KX033",
+   "kind": "loop",
+   "feel": "fisheye",
+   "what": "C15-10 with a fisheye on the excavator: low and close, a snap on every beat, the loop whip on the downbeat, and the up-down on the 4s: up on beat 4 of one bar, down on beat 4 of the next.",
+   "group": "new",
+   "recipe": {
+    "pattern": "low_close",
+    "rock": "4s",
+    "hug": 0.12,
+    "h": 0.25,
+    "tilt": 1.0,
+    "bob": 0.1,
+    "lens": 24.0,
+    "camera": {
+     "type": "FISHEYE",
+     "lens": 14.6,
+     "fov": 180.0
+    },
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: a snap every beat (0.71 s), up or down on every beat 4",
+    "128 bpm: a snap every beat (0.47 s), up or down on every beat 4",
+    "174 bpm: a snap every beat (0.34 s), up or down on every beat 4"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "MF10",
+   "name": "Fisheye Spiral Dive",
+   "machine": "E400AJPN",
+   "kind": "orbit",
+   "feel": "fisheye",
+   "what": "Spirals down from high over the lift to skim the floor and back up every four bars with a fisheye, lunging on every beat, the biggest lunge on beat 4.",
+   "group": "new",
+   "recipe": {
+    "pattern": "spiral_dive",
+    "hug": 0.14,
+    "low": 0.3,
+    "over": 0.3,
+    "tilt": 25.0,
+    "accent": 1.6,
+    "accent_pos": 3,
+    "bank": 20.0,
+    "lens": 24.0,
+    "camera": {
+     "type": "FISHEYE",
+     "lens": 14.6,
+     "fov": 180.0
+    },
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: lunges every beat (0.71 s), the biggest on beat 4, down and up every 4 bars",
+    "128 bpm: lunges every beat (0.47 s), the biggest on beat 4, down and up every 4 bars",
+    "174 bpm: lunges every beat (0.34 s), the biggest on beat 4, down and up every 4 bars"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "MF11",
+   "name": "Fisheye Slingshot",
+   "machine": "KX033",
+   "kind": "orbit",
+   "feel": "fisheye",
+   "what": "MB15 with a fisheye: winds back on beat 4, lets go on the downbeat, whipping three-quarters of the way round the excavator close up, banking and dipping low.",
+   "group": "new",
+   "recipe": {
+    "pattern": "slingshot",
+    "hug": [
+     0.25,
+     0.14
+    ],
+    "h": 1.0,
+    "dip": 0.6,
+    "bank": 24.0,
+    "lens": 24.0,
+    "camera": {
+     "type": "FISHEYE",
+     "lens": 14.6,
+     "fov": 180.0
+    },
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: a slingshot every bar",
+    "128 bpm: a slingshot every bar",
+    "174 bpm: a slingshot every bar"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "MF12",
+   "name": "Fisheye Yo-Yo",
+   "machine": "SCL1000",
+   "kind": "orbit",
+   "feel": "fisheye",
+   "what": "Lunges round the loader on every beat with a fisheye, blasting out and up on the downbeat and swinging back in on beat 4 to be right up close on the next downbeat.",
+   "group": "new",
+   "recipe": {
+    "pattern": "yoyo",
+    "hug": [
+     0.08,
+     0.28
+    ],
+    "h_near": 0.5,
+    "h_far_d": 0.38,
+    "lens": 24.0,
+    "camera": {
+     "type": "FISHEYE",
+     "lens": 14.6,
+     "fov": 180.0
+    },
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: lunges every beat (0.71 s), out and back every bar",
+    "128 bpm: lunges every beat (0.47 s), out and back every bar",
+    "174 bpm: lunges every beat (0.34 s), out and back every bar"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "MF13",
+   "name": "Fisheye Tick Circle",
+   "machine": "E400AJPN",
+   "kind": "still",
+   "feel": "fisheye",
+   "what": "Holds still and ticks round the lift on every beat like a clock, with a fisheye, a bigger tick on beat 4, a full circle every four bars.",
+   "group": "new",
+   "recipe": {
+    "pattern": "tick_circle",
+    "hug": 0.22,
+    "h": 0.9,
+    "accent": 2.0,
+    "accent_pos": 3,
+    "loop_bars": 4,
+    "lens": 24.0,
+    "camera": {
+     "type": "FISHEYE",
+     "lens": 14.6,
+     "fov": 180.0
+    },
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: ticks every beat (0.71 s), a bigger tick on beat 4, a full circle every 4 bars",
+    "128 bpm: ticks every beat (0.47 s), a bigger tick on beat 4, a full circle every 4 bars",
+    "174 bpm: ticks every beat (0.34 s), a bigger tick on beat 4, a full circle every 4 bars"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  },
+  {
+   "code": "MF14",
+   "name": "Fisheye Crane Snaps",
+   "machine": "SCL1000",
+   "kind": "orbit",
+   "feel": "fisheye",
+   "what": "Snaps round the loader on every beat with a fisheye; beat 4 gets a bigger snap that also cranes the camera from the floor to high over the loader, or back down.",
+   "group": "new",
+   "recipe": {
+    "pattern": "snap_orbit",
+    "hug": [
+     0.24,
+     0.12
+    ],
+    "height": [
+     "steps4",
+     0.3,
+     1.9
+    ],
+    "accent": 1.6,
+    "lens": 24.0,
+    "camera": {
+     "type": "FISHEYE",
+     "lens": 14.6,
+     "fov": 180.0
+    },
+    "pace": 0.5
+   },
+   "at": [
+    "85 bpm: snaps every beat (0.71 s), a crane up or down on every beat 4",
+    "128 bpm: snaps every beat (0.47 s), a crane up or down on every beat 4",
+    "174 bpm: snaps every beat (0.34 s), a crane up or down on every beat 4"
+   ],
+   "loop_bars": {
+    "85": 4.0,
+    "128": 4.0,
+    "174": 4.0
+   }
+  }
+ ]
+}

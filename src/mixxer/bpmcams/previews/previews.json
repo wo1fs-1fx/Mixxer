@@ -1,0 +1,183 @@
+{
+ "frames": 16,
+ "width": 224,
+ "height": 126,
+ "fps": 6,
+ "shots": {
+  "M240-3": {
+   "clip": "../hq/renders/M240-3.mp4",
+   "what": "kept, 240 bpm",
+   "frames": 192
+  },
+  "M240-4": {
+   "clip": "../hq/renders/M240-4.mp4",
+   "what": "kept, 240 bpm",
+   "frames": 192
+  },
+  "M60-3": {
+   "clip": "../hq/renders/M60-3.mp4",
+   "what": "kept, 60 bpm",
+   "frames": 192
+  },
+  "M60-2": {
+   "clip": "../hq/renders/M60-2.mp4",
+   "what": "kept, 60 bpm",
+   "frames": 192
+  },
+  "M240-9": {
+   "clip": "../hq/renders/M240-9.mp4",
+   "what": "kept, 240 bpm",
+   "frames": 192
+  },
+  "C15-10": {
+   "clip": "../hq/renders/C15-10.mp4",
+   "what": "kept, 120 bpm",
+   "frames": 192
+  },
+  "MB2": {
+   "clip": "../r17/renders/MB2_128.mp4",
+   "what": "r17 128 bpm",
+   "frames": 180
+  },
+  "MB3": {
+   "clip": "../r17/renders/MB3_128.mp4",
+   "what": "r17 128 bpm",
+   "frames": 180
+  },
+  "MB6": {
+   "clip": "../r17/renders/MB6_128.mp4",
+   "what": "r17 128 bpm",
+   "frames": 180
+  },
+  "MB7": {
+   "clip": "../r20/renders/MB7_085.mp4",
+   "what": "r20 085 bpm",
+   "frames": 271
+  },
+  "MB8": {
+   "clip": "../r19/renders/MB8_128.mp4",
+   "what": "r19 128 bpm",
+   "frames": 180
+  },
+  "MB8h": {
+   "clip": "../r20/renders/MB8h_174.mp4",
+   "what": "r20 174 bpm",
+   "frames": 265
+  },
+  "MB9": {
+   "clip": "../r18/renders/MB9_128.mp4",
+   "what": "r18 128 bpm",
+   "frames": 180
+  },
+  "MB10": {
+   "clip": "../r17/renders/MB10_128.mp4",
+   "what": "r17 128 bpm",
+   "frames": 360
+  },
+  "MB21": {
+   "clip": "../r18/renders/MB21_128.mp4",
+   "what": "r18 128 bpm",
+   "frames": 360
+  },
+  "MB15": {
+   "clip": "../r18/renders/MB15_128.mp4",
+   "what": "r18 128 bpm",
+   "frames": 180
+  },
+  "MB16b": {
+   "clip": "../r19/renders/MB16b_128.mp4",
+   "what": "r19 128 bpm",
+   "frames": 180
+  },
+  "MB17": {
+   "clip": "../r18/renders/MB17_128.mp4",
+   "what": "r18 128 bpm",
+   "frames": 180
+  },
+  "MB18": {
+   "clip": "../r18/renders/MB18_128.mp4",
+   "what": "r18 128 bpm",
+   "frames": 180
+  },
+  "MB19": {
+   "clip": "../r18/renders/MB19_128.mp4",
+   "what": "r18 128 bpm",
+   "frames": 180
+  },
+  "MB20": {
+   "clip": "../r18/renders/MB20_128.mp4",
+   "what": "r18 128 bpm",
+   "frames": 180
+  },
+  "MF1": {
+   "clip": "../r19/renders/MF1_128.mp4",
+   "what": "r19 128 bpm",
+   "frames": 180
+  },
+  "MF2": {
+   "clip": "../r19/renders/MF2_128.mp4",
+   "what": "r19 128 bpm",
+   "frames": 180
+  },
+  "MF3": {
+   "clip": "../r19/renders/MF3_128.mp4",
+   "what": "r19 128 bpm",
+   "frames": 180
+  },
+  "MF4": {
+   "clip": "../r19/renders/MF4_128.mp4",
+   "what": "r19 128 bpm",
+   "frames": 180
+  },
+  "MF5": {
+   "clip": "../r19/renders/MF5_128.mp4",
+   "what": "r19 128 bpm",
+   "frames": 180
+  },
+  "MF6": {
+   "clip": "../r20/renders/MF6_128.mp4",
+   "what": "r20 128 bpm",
+   "frames": 180
+  },
+  "MF7b": {
+   "clip": "../r20/renders/MF7b_128.mp4",
+   "what": "r20 128 bpm",
+   "frames": 180
+  },
+  "MF8": {
+   "clip": "../r20/renders/MF8_128.mp4",
+   "what": "r20 128 bpm",
+   "frames": 180
+  },
+  "MF9": {
+   "clip": "../r20/renders/MF9_128.mp4",
+   "what": "r20 128 bpm",
+   "frames": 180
+  },
+  "MF10": {
+   "clip": "../r20/renders/MF10_128.mp4",
+   "what": "r20 128 bpm",
+   "frames": 180
+  },
+  "MF11": {
+   "clip": "../r20/renders/MF11_128.mp4",
+   "what": "r20 128 bpm",
+   "frames": 180
+  },
+  "MF12": {
+   "clip": "../r20/renders/MF12_128.mp4",
+   "what": "r20 128 bpm",
+   "frames": 180
+  },
+  "MF13": {
+   "clip": "../r20/renders/MF13_128.mp4",
+   "what": "r20 128 bpm",
+   "frames": 180
+  },
+  "MF14": {
+   "clip": "../r20/renders/MF14_128.mp4",
+   "what": "r20 128 bpm",
+   "frames": 180
+  }
+ }
+}

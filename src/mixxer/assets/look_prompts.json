@@ -1,0 +1,150 @@
+{
+ "version": 1,
+ "about": "Suggest Look (CLAP): every prompt describes a kind of music; the song and each section are scored against all of them, and the best matches suggest their look, set and accent. Edit freely: change the words, add prompts, point them at other Looks (keys: RIBBONS TUNNEL SCOPE LINES CITY ORB STEMS SPIRAL WALL PULSE TERRAIN HALO STEREO DUO EQ TOWER SPEC_TUNNEL PLANET EKG LISSAJOUS STEM_RINGS CURTAIN CROSS HOLO_STACK COMETS ASCII NUMBERS SIGIL THORN_HALO CANDLES STIPPLE PHOSPHOR), sets (VOID TRANSPARENT MONOLITH BLOCKS FRACTAL BLACKSUN CRYPT TUBES; the sets before v23 are read as the nearest of these) and accents (BLOOD EMBER SICK STEEL MOON TOXIC CANDY AQUA GOLD HOLO). Mixxer reads this file each time it scores; Score Again after editing.",
+ "prompts": [
+  {
+   "text": "aggressive death metal with blast beats and growled vocals",
+   "look": "CITY",
+   "env": "CRYPT",
+   "accent": "BLOOD"
+  },
+  {
+   "text": "heavy metal breakdown with chugging palm-muted guitars",
+   "look": "SPEC_TUNNEL",
+   "env": "MONOLITH",
+   "accent": "BLOOD"
+  },
+  {
+   "text": "slow doomy sludge metal, heavy and dark",
+   "look": "TERRAIN",
+   "env": "CRYPT",
+   "accent": "EMBER"
+  },
+  {
+   "text": "technical progressive metal with fast odd-time riffs",
+   "look": "HALO",
+   "env": "MONOLITH",
+   "accent": "STEEL"
+  },
+  {
+   "text": "hard rock band with live drums and distorted guitars",
+   "look": "STEMS",
+   "env": "TUBES",
+   "accent": "EMBER"
+  },
+  {
+   "text": "punk rock, fast and loud",
+   "look": "EQ",
+   "env": "TUBES",
+   "accent": "BLOOD"
+  },
+  {
+   "text": "brostep with heavy wobble bass and aggressive drops",
+   "look": "SPEC_TUNNEL",
+   "env": "BLACKSUN",
+   "accent": "TOXIC"
+  },
+  {
+   "text": "dubstep with deep sub bass and half-time drums",
+   "look": "HALO",
+   "env": "FRACTAL",
+   "accent": "SICK"
+  },
+  {
+   "text": "fast drum and bass with rolling breakbeats",
+   "look": "TUNNEL",
+   "env": "MONOLITH",
+   "accent": "STEEL"
+  },
+  {
+   "text": "bright electronic dance music with a big euphoric drop",
+   "look": "SPIRAL",
+   "env": "BLOCKS",
+   "accent": "TOXIC"
+  },
+  {
+   "text": "hard techno, industrial and pounding",
+   "look": "TOWER",
+   "env": "MONOLITH",
+   "accent": "STEEL"
+  },
+  {
+   "text": "hardstyle rave with distorted kicks",
+   "look": "HALO",
+   "env": "BLACKSUN",
+   "accent": "BLOOD"
+  },
+  {
+   "text": "retro synthwave with arpeggiated synthesizers",
+   "look": "LINES",
+   "env": "BLOCKS",
+   "accent": "TOXIC"
+  },
+  {
+   "text": "hip hop beat with heavy 808 bass and rap vocals",
+   "look": "PULSE",
+   "env": "BLACKSUN",
+   "accent": "GOLD"
+  },
+  {
+   "text": "trap music with rolling hi-hats and booming 808s",
+   "look": "ORB",
+   "env": "BLACKSUN",
+   "accent": "TOXIC"
+  },
+  {
+   "text": "calm ambient music with soft pads",
+   "look": "STEM_RINGS",
+   "env": "VOID",
+   "accent": "MOON"
+  },
+  {
+   "text": "chill lo-fi beat, relaxed and warm",
+   "look": "RIBBONS",
+   "env": "TUBES",
+   "accent": "AQUA"
+  },
+  {
+   "text": "happy upbeat pop song with catchy vocals",
+   "look": "PLANET",
+   "env": "BLOCKS",
+   "accent": "CANDY"
+  },
+  {
+   "text": "emotional ballad with a solo singer",
+   "look": "EKG",
+   "env": "CRYPT",
+   "accent": "MOON"
+  },
+  {
+   "text": "epic orchestral cinematic music",
+   "look": "WALL",
+   "env": "MONOLITH",
+   "accent": "GOLD"
+  },
+  {
+   "text": "acoustic jazz with piano and upright bass",
+   "look": "LISSAJOUS",
+   "env": "VOID",
+   "accent": "GOLD"
+  },
+  {
+   "text": "funky disco groove with bass guitar",
+   "look": "CROSS",
+   "env": "BLOCKS",
+   "accent": "HOLO"
+  },
+  {
+   "text": "dark atmospheric soundscape, eerie and cold",
+   "look": "CURTAIN",
+   "env": "FRACTAL",
+   "accent": "STEEL"
+  },
+  {
+   "text": "glitchy experimental electronic music",
+   "look": "SCOPE",
+   "env": "FRACTAL",
+   "accent": "HOLO"
+  }
+ ]
+}

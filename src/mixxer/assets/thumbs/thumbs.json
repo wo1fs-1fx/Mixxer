@@ -1,0 +1,5340 @@
+{
+ "presets": {
+  "BN_MIRROR": {
+   "label": "Mirror Dimension",
+   "made": "2026-11-07 22:48",
+   "apply_s": 0.1,
+   "secs": 2.2,
+   "mean": 0.1519
+  },
+  "BN_STORM": {
+   "label": "Leaky Storm",
+   "made": "2026-11-07 22:48",
+   "apply_s": 0.08,
+   "secs": 3.8,
+   "mean": 0.0717
+  },
+  "CGM_ASCII": {
+   "label": "ASCII Tunnel",
+   "made": "2026-11-07 22:48",
+   "apply_s": 0.02,
+   "secs": 1.2,
+   "mean": 0.0361
+  },
+  "CGM_LANTERN": {
+   "label": "Shell Lantern",
+   "made": "2026-11-07 22:48",
+   "apply_s": 0.01,
+   "secs": 1.8,
+   "mean": 0.0658
+  },
+  "CGM_MENGER": {
+   "label": "Menger Lantern",
+   "made": "2026-11-07 22:48",
+   "apply_s": 0.05,
+   "secs": 2.1,
+   "mean": 0.1435
+  },
+  "CGM_MENGERDRIFT": {
+   "label": "Menger Drift",
+   "made": "2026-11-07 22:48",
+   "apply_s": 0.05,
+   "secs": 2.2,
+   "mean": 0.1434
+  },
+  "CGM_GYROID": {
+   "label": "Gyroid Core",
+   "made": "2026-11-07 22:48",
+   "apply_s": 0.04,
+   "secs": 2.2,
+   "mean": 0.1421
+  },
+  "CGM_GYROIDDRIFT": {
+   "label": "Gyroid Drift",
+   "made": "2026-11-07 22:48",
+   "apply_s": 0.04,
+   "secs": 2.1,
+   "mean": 0.1097
+  },
+  "CGM_MANDALA": {
+   "label": "Spiral Mandala",
+   "made": "2026-11-07 22:48",
+   "apply_s": 0.03,
+   "secs": 1.7,
+   "mean": 0.0292
+  },
+  "DK_SPIKY": {
+   "label": "Spiky Ball",
+   "made": "2026-11-07 22:48",
+   "apply_s": 0.02,
+   "secs": 1.5,
+   "mean": 0.1376
+  },
+  "DK_CIRCUIT": {
+   "label": "Circuit Board",
+   "made": "2026-11-07 22:48",
+   "apply_s": 0.03,
+   "secs": 2.2,
+   "mean": 0.2096
+  },
+  "DK_CORERING": {
+   "label": "Core Ring",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.03,
+   "secs": 2.2,
+   "mean": 0.1149
+  },
+  "DK_GLITCH": {
+   "label": "Glitch Panels",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.02,
+   "secs": 1.5,
+   "mean": 0.2496
+  },
+  "DK_GLITCHGRID": {
+   "label": "Glitch Grid",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.02,
+   "secs": 1.5,
+   "mean": 0.173
+  },
+  "DK_GLITCHFISH": {
+   "label": "Glitch Fisheye",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.02,
+   "secs": 1.9,
+   "mean": 0.1801
+  },
+  "DK_GLITCHLENS": {
+   "label": "Glitch Lens",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.02,
+   "secs": 1.9,
+   "mean": 0.1427
+  },
+  "DK_GLITCHWALL": {
+   "label": "Glitch Wall",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.02,
+   "secs": 1.4,
+   "mean": 0.1662
+  },
+  "DK_GLITCHTUNNEL": {
+   "label": "Glitch Tunnel",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.02,
+   "secs": 1.5,
+   "mean": 0.254
+  },
+  "DK_GLITCHCYL": {
+   "label": "Glitch Cylinder",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.02,
+   "secs": 2.0,
+   "mean": 0.2466
+  },
+  "DK_GLITCHPULSE": {
+   "label": "Glitch Pulse",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.02,
+   "secs": 1.6,
+   "mean": 0.3677
+  },
+  "DK_STRANDS": {
+   "label": "Vortex Strands",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.02,
+   "secs": 1.4,
+   "mean": 0.1307
+  },
+  "DK_PLASMA": {
+   "label": "Plasma Orb",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.02,
+   "secs": 3.4,
+   "mean": 0.1058
+  },
+  "DK_NETWORK": {
+   "label": "Network Sphere",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.05,
+   "secs": 1.7,
+   "mean": 0.0706
+  },
+  "DK_CASCADE": {
+   "label": "Ring Cascade",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.03,
+   "secs": 1.6,
+   "mean": 0.0542
+  },
+  "DK_BLOOM": {
+   "label": "Core Bloom",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.03,
+   "secs": 5.8,
+   "mean": 0.1087
+  },
+  "DK_DATABLOOM": {
+   "label": "Data Bloom",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.05,
+   "secs": 2.6,
+   "mean": 0.1223
+  },
+  "DK_DATADRIFT": {
+   "label": "Data Drift",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.05,
+   "secs": 2.6,
+   "mean": 0.1246
+  },
+  "DK_DATAWISP": {
+   "label": "Data Wisp",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.05,
+   "secs": 2.6,
+   "mean": 0.1357
+  },
+  "DK_CRACKLE": {
+   "label": "Crackle Ring",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.03,
+   "secs": 1.1,
+   "mean": 0.0845
+  },
+  "DK_OPART": {
+   "label": "Op-Art Ring",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.01,
+   "secs": 1.1,
+   "mean": 0.1224
+  },
+  "DK_RIPPLE": {
+   "label": "Ripple Cells",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.01,
+   "secs": 1.6,
+   "mean": 0.1192
+  },
+  "DK_THROAT": {
+   "label": "Cable Throat",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.19,
+   "secs": 3.5,
+   "mean": 0.1172
+  },
+  "DK_LATTICE": {
+   "label": "Lattice Tunnel",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.04,
+   "secs": 1.9,
+   "mean": 0.0786
+  },
+  "DK_LATTICEICE": {
+   "label": "Lattice Ice",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.03,
+   "secs": 1.9,
+   "mean": 0.0439
+  },
+  "DK_LATTICETWIST": {
+   "label": "Lattice Twist",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.03,
+   "secs": 2.1,
+   "mean": 0.1232
+  },
+  "DK_STREAK": {
+   "label": "Streak Tunnel",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.04,
+   "secs": 1.9,
+   "mean": 0.0908
+  },
+  "DK_HYPER": {
+   "label": "Hyperspace",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.02,
+   "secs": 1.7,
+   "mean": 0.1042
+  },
+  "DK_HYPERCLOUD": {
+   "label": "Hyperspace Clouds",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.02,
+   "secs": 1.7,
+   "mean": 0.2154
+  },
+  "DK_HYPERSTORM": {
+   "label": "Hyperspace Storm",
+   "made": "2026-11-08 01:08",
+   "apply_s": 0.5,
+   "secs": 2.4,
+   "mean": 0.125
+  },
+  "DK_HYPERRUSH": {
+   "label": "Hyperspace Rush",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.04,
+   "secs": 1.8,
+   "mean": 0.171
+  },
+  "DK_GREEBLE": {
+   "label": "Greeble Tube",
+   "made": "2026-11-07 22:49",
+   "apply_s": 0.03,
+   "secs": 1.9,
+   "mean": 0.1667
+  },
+  "DK_GREEBLEPULSE": {
+   "label": "Greeble Pulse",
+   "made": "2026-11-08 03:49",
+   "apply_s": 1.77,
+   "secs": 4.3,
+   "mean": 0.1594
+  },
+  "DK_RINGTUNNEL": {
+   "label": "Ring Tunnel",
+   "made": "2026-11-07 22:50",
+   "apply_s": 0.02,
+   "secs": 1.8,
+   "mean": 0.0964
+  },
+  "DK_RINGRUSH": {
+   "label": "Ring Rush",
+   "made": "2026-11-07 22:50",
+   "apply_s": 0.01,
+   "secs": 2.0,
+   "mean": 0.0881
+  },
+  "DK_RINGSURGE": {
+   "label": "Ring Surge",
+   "made": "2026-11-07 22:50",
+   "apply_s": 0.01,
+   "secs": 1.9,
+   "mean": 0.0971
+  },
+  "DK_RINGCORNERS": {
+   "label": "Ring Corners",
+   "made": "2026-11-08 01:08",
+   "apply_s": 0.89,
+   "secs": 2.6,
+   "mean": 0.1006
+  },
+  "DK_RINGLOOP": {
+   "label": "Ring Loop",
+   "made": "2026-11-08 01:08",
+   "apply_s": 0.01,
+   "secs": 1.8,
+   "mean": 0.103
+  },
+  "DK_RINGFOG": {
+   "label": "Ring Fog",
+   "made": "2026-11-07 22:50",
+   "apply_s": 0.01,
+   "secs": 2.5,
+   "mean": 0.1706
+  },
+  "DK_HEX": {
+   "label": "Hex Tunnel",
+   "made": "2026-11-07 22:50",
+   "apply_s": 0.02,
+   "secs": 2.1,
+   "mean": 0.1311
+  },
+  "DK_HUDTUNNEL": {
+   "label": "HUD Tunnel",
+   "made": "2026-11-07 22:50",
+   "apply_s": 0.06,
+   "secs": 2.6,
+   "mean": 0.0998
+  },
+  "DK_HUDOPEN": {
+   "label": "HUD Tunnel Open",
+   "made": "2026-11-07 22:50",
+   "apply_s": 0.05,
+   "secs": 3.0,
+   "mean": 0.0428
+  },
+  "DK_HUDTHROUGH": {
+   "label": "HUD Fly-Through",
+   "made": "2026-11-07 22:50",
+   "apply_s": 0.06,
+   "secs": 2.8,
+   "mean": 0.1923
+  },
+  "DK_CABLES": {
+   "label": "Cable Bundle",
+   "made": "2026-11-07 22:50",
+   "apply_s": 0.02,
+   "secs": 3.0,
+   "mean": 0.168
+  },
+  "DK_CABLEWAVE": {
+   "label": "Cable Wave",
+   "made": "2026-11-07 22:50",
+   "apply_s": 0.02,
+   "secs": 3.0,
+   "mean": 0.2105
+  },
+  "DK_ISOLINES": {
+   "label": "Isoline Terrain",
+   "made": "2026-11-07 22:50",
+   "apply_s": 0.04,
+   "secs": 2.0,
+   "mean": 0.2247
+  },
+  "DK_ISOTUNNEL": {
+   "label": "Isoline Tunnel",
+   "made": "2026-11-07 22:50",
+   "apply_s": 0.04,
+   "secs": 3.0,
+   "mean": 0.2849
+  },
+  "DK_ISOCANYON": {
+   "label": "Isoline Canyon",
+   "made": "2026-11-08 01:08",
+   "apply_s": 0.03,
+   "secs": 2.0,
+   "mean": 0.2261
+  },
+  "DK_WAVYTILES": {
+   "label": "Wavy Tiles",
+   "made": "2026-11-08 01:08",
+   "apply_s": 0.39,
+   "secs": 2.0,
+   "mean": 0.0614
+  },
+  "DK_TILESURGE": {
+   "label": "Tile Surge",
+   "made": "2026-11-08 01:08",
+   "apply_s": 0.06,
+   "secs": 1.4,
+   "mean": 0.1
+  },
+  "ED_RAZOR": {
+   "label": "Razor Tunnel",
+   "made": "2026-11-07 22:50",
+   "apply_s": 0.02,
+   "secs": 1.1,
+   "mean": 0.058
+  },
+  "ED_LASER": {
+   "label": "Laser Corridor",
+   "made": "2026-11-07 22:50",
+   "apply_s": 0.05,
+   "secs": 1.7,
+   "mean": 0.073
+  },
+  "IM_CORONA": {
+   "label": "Shock Corona",
+   "made": "2026-11-07 22:50",
+   "apply_s": 0.04,
+   "secs": 1.5,
+   "mean": 0.2043
+  },
+  "IM_VORTEX": {
+   "label": "Vortex Ring",
+   "made": "2026-11-07 22:50",
+   "apply_s": 0.01,
+   "secs": 1.5,
+   "mean": 0.131
+  },
+  "MF_MANGA": {
+   "label": "Warp Manga",
+   "made": "2026-11-07 22:50",
+   "apply_s": 0.06,
+   "secs": 1.9,
+   "mean": 0.1737
+  },
+  "MF_PRINT": {
+   "label": "Speed Print",
+   "made": "2026-11-07 22:50",
+   "apply_s": 0.06,
+   "secs": 1.7,
+   "mean": 0.2148
+  },
+  "MH_MONITORS": {
+   "label": "Kaleidoscope Cube",
+   "made": "2026-11-07 22:50",
+   "apply_s": 0.26,
+   "secs": 2.3,
+   "mean": 0.1508
+  },
+  "MH_TEMPLE": {
+   "label": "Temple Floor",
+   "made": "2026-11-07 22:50",
+   "apply_s": 0.18,
+   "secs": 2.2,
+   "mean": 0.0756
+  },
+  "MH_DATA": {
+   "label": "Data Corridor",
+   "made": "2026-11-07 22:50",
+   "apply_s": 0.09,
+   "secs": 2.7,
+   "mean": 0.101
+  },
+  "MTR_RINGS": {
+   "label": "Music Rings",
+   "made": "2026-11-07 22:50",
+   "apply_s": 0.36,
+   "secs": 2.4,
+   "mean": 0.129
+  },
+  "MTR_BLOOM": {
+   "label": "Spectrum Bloom",
+   "made": "2026-11-07 22:51",
+   "apply_s": 0.05,
+   "secs": 2.3,
+   "mean": 0.0254
+  },
+  "XV_GRAVES": {
+   "label": "Grave Rows",
+   "made": "2026-11-07 22:51",
+   "apply_s": 0.06,
+   "secs": 5.7,
+   "mean": 0.3654
+  },
+  "XV_BLOODMOON": {
+   "label": "Blood Moon",
+   "made": "2026-11-07 22:51",
+   "apply_s": 0.07,
+   "secs": 2.5,
+   "mean": 0.1534
+  },
+  "XV_SKYLINE": {
+   "label": "Paleblood Skyline",
+   "made": "2026-11-07 22:51",
+   "apply_s": 0.25,
+   "secs": 3.2,
+   "mean": 0.1486
+  },
+  "DK_WISPVIOLET": {
+   "label": "Violet Wisp",
+   "made": "2026-11-08 01:08",
+   "apply_s": 0.03,
+   "secs": 2.5,
+   "mean": 0.1183
+  },
+  "DK_WISPCLOUD": {
+   "label": "Wisp Cloud",
+   "made": "2026-11-08 01:08",
+   "apply_s": 0.03,
+   "secs": 2.6,
+   "mean": 0.3053
+  },
+  "DK_LATTICECOIL": {
+   "label": "Lattice Coil",
+   "made": "2026-11-08 01:08",
+   "apply_s": 0.01,
+   "secs": 2.0,
+   "mean": 0.1122
+  },
+  "DK_LATTICEEMBER": {
+   "label": "Lattice Ember",
+   "made": "2026-11-08 03:49",
+   "apply_s": 0.54,
+   "secs": 2.5,
+   "mean": 0.0521
+  },
+  "DK_LATTICEISO": {
+   "label": "Lattice Isolines",
+   "made": "2026-11-08 01:08",
+   "apply_s": 0.03,
+   "secs": 3.3,
+   "mean": 0.1095
+  },
+  "DK_STORMDATA": {
+   "label": "Storm Data",
+   "made": "2026-11-08 03:49",
+   "apply_s": 0.02,
+   "secs": 1.7,
+   "mean": 0.2205
+  },
+  "DK_STORMBOLTS": {
+   "label": "Storm Bolts",
+   "made": "2026-11-08 03:49",
+   "apply_s": 0.02,
+   "secs": 1.7,
+   "mean": 0.247
+  },
+  "DK_HUDCLOUDS": {
+   "label": "HUD Clouds",
+   "made": "2026-11-08 03:49",
+   "apply_s": 0.52,
+   "secs": 3.1,
+   "mean": 0.1836
+  },
+  "DK_FIBERHUD": {
+   "label": "Fibre HUD",
+   "made": "2026-11-08 03:49",
+   "apply_s": 0.59,
+   "secs": 4.5,
+   "mean": 0.1863
+  },
+  "DK_ISODUNES": {
+   "label": "Isoline Dunes",
+   "made": "2026-11-08 01:08",
+   "apply_s": 0.03,
+   "secs": 1.8,
+   "mean": 0.0635
+  },
+  "DK_ISOPEAKS": {
+   "label": "Isoline Peaks",
+   "made": "2026-11-08 03:49",
+   "apply_s": 0.05,
+   "secs": 1.9,
+   "mean": 0.0966
+  },
+  "DK_ISOEMBER": {
+   "label": "Isoline Ember",
+   "made": "2026-11-08 03:49",
+   "apply_s": 0.05,
+   "secs": 1.9,
+   "mean": 0.1679
+  },
+  "DK_ISOVORTEX": {
+   "label": "Isoline Vortex",
+   "made": "2026-11-08 01:08",
+   "apply_s": 0.03,
+   "secs": 3.0,
+   "mean": 0.3196
+  },
+  "DK_ISOGATES": {
+   "label": "Isoline Gates",
+   "made": "2026-11-08 03:49",
+   "apply_s": 0.07,
+   "secs": 3.1,
+   "mean": 0.2046
+  },
+  "DK_TILEHAZE": {
+   "label": "Tile Haze",
+   "made": "2026-11-08 03:50",
+   "apply_s": 0.39,
+   "secs": 1.8,
+   "mean": 0.2372
+  },
+  "DK_TILEFOG": {
+   "label": "Tile Fog",
+   "made": "2026-11-08 03:50",
+   "apply_s": 0.07,
+   "secs": 1.4,
+   "mean": 0.1921
+  },
+  "DK_TILECLOUDS": {
+   "label": "Tile Clouds",
+   "made": "2026-11-08 01:09",
+   "apply_s": 0.06,
+   "secs": 1.5,
+   "mean": 0.0935
+  },
+  "DK_PLATES": {
+   "label": "Crackle Plates",
+   "made": "2026-11-08 03:50",
+   "apply_s": 0.2,
+   "secs": 2.7,
+   "mean": 0.1214
+  },
+  "DK_SHARDCLOUD": {
+   "label": "Shard Clouds",
+   "made": "2026-11-08 03:50",
+   "apply_s": 0.09,
+   "secs": 2.5,
+   "mean": 0.1558
+  },
+  "BN_SHOCKDOMES": {
+   "label": "Shock Domes",
+   "made": "2026-11-08 03:49",
+   "apply_s": 0.02,
+   "secs": 2.4,
+   "mean": 0.3317
+  },
+  "BN_SHOCKSPHERE": {
+   "label": "Shock Sphere",
+   "made": "2026-11-08 03:49",
+   "apply_s": 0.02,
+   "secs": 2.5,
+   "mean": 0.5007
+  },
+  "DK_LATTICEGUT": {
+   "label": "Alien Body",
+   "made": "2026-11-08 03:49",
+   "apply_s": 0.62,
+   "secs": 4.3,
+   "mean": 0.2052
+  },
+  "DK_STORMHUD": {
+   "label": "Storm HUD",
+   "made": "2026-11-08 03:49",
+   "apply_s": 0.06,
+   "secs": 3.5,
+   "mean": 0.2606
+  },
+  "DK_STORMGLITCH": {
+   "label": "Storm Glitch",
+   "made": "2026-11-08 03:49",
+   "apply_s": 0.04,
+   "secs": 1.8,
+   "mean": 0.2662
+  },
+  "DK_STORMIMPACT": {
+   "label": "Storm Impact",
+   "made": "2026-11-08 03:49",
+   "apply_s": 0.04,
+   "secs": 1.8,
+   "mean": 0.1153
+  },
+  "DK_STORMKALEIDO": {
+   "label": "Storm Kaleido",
+   "made": "2026-11-08 03:49",
+   "apply_s": 0.03,
+   "secs": 1.8,
+   "mean": 0.2542
+  },
+  "DK_BONETUNNEL": {
+   "label": "Bone Tunnel",
+   "made": "2026-11-08 14:50",
+   "apply_s": 0.03,
+   "secs": 2.6,
+   "mean": 0.0993
+  },
+  "DK_CLOUDTUNNEL": {
+   "label": "Cloud Tunnel",
+   "made": "2026-11-08 03:49",
+   "apply_s": 0.02,
+   "secs": 3.2,
+   "mean": 0.2094
+  },
+  "DK_HUDCYL": {
+   "label": "HUD Cylinder",
+   "made": "2026-11-08 03:49",
+   "apply_s": 0.06,
+   "secs": 2.8,
+   "mean": 0.1016
+  },
+  "DK_ISOSHARDS": {
+   "label": "Contour Shards",
+   "made": "2026-11-08 03:49",
+   "apply_s": 0.02,
+   "secs": 2.5,
+   "mean": 0.0929
+  },
+  "DK_ISOCITY": {
+   "label": "Contour City",
+   "made": "2026-11-08 17:17",
+   "apply_s": 1.88,
+   "secs": 4.1,
+   "mean": 0.0376
+  },
+  "DK_ISORINGS": {
+   "label": "Contour Rings",
+   "made": "2026-11-08 14:50",
+   "apply_s": 0.35,
+   "secs": 2.6,
+   "mean": 0.036
+  },
+  "DK_ISOLATTICE": {
+   "label": "Contour Lattice",
+   "made": "2026-11-08 03:49",
+   "apply_s": 0.02,
+   "secs": 1.5,
+   "mean": 0.0482
+  },
+  "DK_ISOHEX": {
+   "label": "Contour Hex",
+   "made": "2026-11-08 03:50",
+   "apply_s": 0.54,
+   "secs": 2.4,
+   "mean": 0.056
+  },
+  "DK_ISOBOLTS": {
+   "label": "Contour Bolts",
+   "made": "2026-11-08 03:50",
+   "apply_s": 0.02,
+   "secs": 1.7,
+   "mean": 0.0889
+  },
+  "IM_PLASMA": {
+   "label": "Plasma Bridge",
+   "made": "2026-11-08 14:50",
+   "apply_s": 0.32,
+   "secs": 2.3,
+   "mean": 0.1064
+  },
+  "IM_PLASMAEMBER": {
+   "label": "Ember Arc",
+   "made": "2026-11-08 03:50",
+   "apply_s": 0.01,
+   "secs": 1.9,
+   "mean": 0.169
+  },
+  "IM_CORONABURST": {
+   "label": "Corona Burst",
+   "made": "2026-11-08 03:50",
+   "apply_s": 0.08,
+   "secs": 1.4,
+   "mean": 0.3706
+  },
+  "IM_CORONAEMBER": {
+   "label": "Ember Corona",
+   "made": "2026-11-08 03:50",
+   "apply_s": 0.01,
+   "secs": 1.4,
+   "mean": 0.2422
+  },
+  "IM_VORTEXICE": {
+   "label": "Ice Vortex",
+   "made": "2026-11-08 03:50",
+   "apply_s": 0.29,
+   "secs": 1.9,
+   "mean": 0.1811
+  },
+  "MF_IMPACT": {
+   "label": "Impact Burst",
+   "made": "2026-11-08 03:50",
+   "apply_s": 0.05,
+   "secs": 1.7,
+   "mean": 0.1346
+  },
+  "MF_IMPACTCYAN": {
+   "label": "Impact Cyan",
+   "made": "2026-11-08 03:50",
+   "apply_s": 0.04,
+   "secs": 1.6,
+   "mean": 0.0791
+  },
+  "MF_WARPIMPACT": {
+   "label": "Warp Impact",
+   "made": "2026-11-08 03:50",
+   "apply_s": 0.23,
+   "secs": 1.9,
+   "mean": 0.0753
+  },
+  "MTR_LIGHTNING": {
+   "label": "Lightning in the Clouds",
+   "made": "2026-11-09 00:52",
+   "apply_s": 0.01,
+   "secs": 2.9,
+   "mean": 0.1515
+  },
+  "MTR_STORMTREE": {
+   "label": "Storm Tree",
+   "made": "2026-11-08 03:50",
+   "apply_s": 0.02,
+   "secs": 3.0,
+   "mean": 0.0783
+  },
+  "MTR_BLOOMICE": {
+   "label": "Ice Bloom",
+   "made": "2026-11-08 03:50",
+   "apply_s": 0.3,
+   "secs": 2.6,
+   "mean": 0.0654
+  },
+  "WF_FIELDCAGE": {
+   "label": "Field Cage",
+   "made": "2026-11-08 03:50",
+   "apply_s": 0.04,
+   "secs": 1.8,
+   "mean": 0.1077
+  },
+  "WF_STEELSTORM": {
+   "label": "Steel Storm",
+   "made": "2026-11-08 03:50",
+   "apply_s": 0.06,
+   "secs": 1.9,
+   "mean": 0.1185
+  },
+  "WF_CYANIDE": {
+   "label": "Cyanide Coil",
+   "made": "2026-11-08 03:50",
+   "apply_s": 0.05,
+   "secs": 2.0,
+   "mean": 0.13
+  },
+  "WF_REDCUT": {
+   "label": "Red Cut",
+   "made": "2026-11-08 17:17",
+   "apply_s": 2.95,
+   "secs": 5.4,
+   "mean": 0.0512
+  },
+  "WF_DEADCHANNEL": {
+   "label": "Dead Channel",
+   "made": "2026-11-08 03:50",
+   "apply_s": 2.81,
+   "secs": 4.3,
+   "mean": 0.1097
+  },
+  "WF_KALEIDO": {
+   "label": "Steel Kaleido",
+   "made": "2026-11-08 03:50",
+   "apply_s": 0.07,
+   "secs": 3.1,
+   "mean": 0.1993
+  },
+  "WF_DOORHALL": {
+   "label": "Door Hall",
+   "made": "2026-11-08 17:17",
+   "apply_s": 2.76,
+   "secs": 4.6,
+   "mean": 0.1924
+  },
+  "BN_MELTDOWN": {
+   "label": "Melt Down",
+   "made": "2026-11-08 04:49",
+   "apply_s": 0.01,
+   "secs": 1.6,
+   "mean": 0.1249
+  },
+  "BN_RISINGHEAT": {
+   "label": "Rising Heat",
+   "made": "2026-11-08 04:58",
+   "apply_s": 0.27,
+   "secs": 2.0,
+   "mean": 0.1492
+  },
+  "BN_SIDEWAYS": {
+   "label": "Sideways Glitch",
+   "made": "2026-11-08 04:58",
+   "apply_s": 0.01,
+   "secs": 1.6,
+   "mean": 0.1401
+  },
+  "IM_BLASTERGOLD": {
+   "label": "Gold Beam",
+   "made": "2026-11-08 04:49",
+   "apply_s": 0.01,
+   "secs": 2.0,
+   "mean": 0.0938
+  },
+  "IM_BLASTERBLUE": {
+   "label": "Blue Wisps",
+   "made": "2026-11-08 04:49",
+   "apply_s": 0.01,
+   "secs": 2.4,
+   "mean": 0.1165
+  },
+  "IM_BLASTERRED": {
+   "label": "Red Pulse",
+   "made": "2026-11-08 04:49",
+   "apply_s": 0.01,
+   "secs": 2.1,
+   "mean": 0.0952
+  },
+  "MF_REDROOM": {
+   "label": "Red Room",
+   "made": "2026-11-08 04:49",
+   "apply_s": 0.16,
+   "secs": 1.7,
+   "mean": 0.0915
+  },
+  "MF_BROADCAST": {
+   "label": "Broadcast Warp",
+   "made": "2026-11-08 04:49",
+   "apply_s": 0.23,
+   "secs": 1.9,
+   "mean": 0.0971
+  },
+  "MTR_FIBREEYE": {
+   "label": "Fibre Eye",
+   "made": "2026-11-08 04:49",
+   "apply_s": 0.04,
+   "secs": 1.9,
+   "mean": 0.1672
+  },
+  "MTR_EMBEREYE": {
+   "label": "Ember Eye",
+   "made": "2026-11-08 04:49",
+   "apply_s": 0.03,
+   "secs": 1.8,
+   "mean": 0.1724
+  },
+  "WF_GLYPHSTREET": {
+   "label": "Glyph Street",
+   "made": "2026-11-08 04:49",
+   "apply_s": 0.06,
+   "secs": 1.8,
+   "mean": 0.1436
+  },
+  "WF_GLYPHCANYON": {
+   "label": "Glyph Canyon",
+   "made": "2026-11-08 04:49",
+   "apply_s": 0.05,
+   "secs": 1.9,
+   "mean": 0.0773
+  },
+  "WF_TVWALL": {
+   "label": "TV Wall",
+   "made": "2026-11-08 14:50",
+   "apply_s": 0.77,
+   "secs": 2.5,
+   "mean": 0.1239
+  },
+  "WF_SCOPEWALL": {
+   "label": "Scope Wall",
+   "made": "2026-11-08 17:17",
+   "apply_s": 3.1,
+   "secs": 5.0,
+   "mean": 0.3004
+  },
+  "WF_FOUNDTAPE": {
+   "label": "Found Tape",
+   "made": "2026-11-08 17:17",
+   "apply_s": 0.06,
+   "secs": 1.9,
+   "mean": 0.229
+  },
+  "WF_CCTV": {
+   "label": "Surveillance",
+   "made": "2026-11-08 14:51",
+   "apply_s": 0.05,
+   "secs": 1.9,
+   "mean": 0.1631
+  },
+  "WF_VISUALMIX": {
+   "label": "Visual Mix",
+   "made": "2026-11-08 04:58",
+   "apply_s": 1.81,
+   "secs": 4.3,
+   "mean": 0.0831
+  },
+  "WF_EYE": {
+   "label": "The Eye",
+   "made": "2026-11-08 04:49",
+   "apply_s": 0.06,
+   "secs": 1.9,
+   "mean": 0.1232
+  },
+  "WF_BLOODSORT": {
+   "label": "Blood Signal",
+   "made": "2026-11-08 04:49",
+   "apply_s": 0.03,
+   "secs": 1.7,
+   "mean": 0.0971
+  },
+  "BN_MELTHUD": {
+   "label": "Melt Down HUD",
+   "made": "2026-11-08 14:49",
+   "apply_s": 0.31,
+   "secs": 2.0,
+   "mean": 0.3173
+  },
+  "BN_MELTSCOPE": {
+   "label": "Melt Down Scope",
+   "made": "2026-11-08 14:49",
+   "apply_s": 0.04,
+   "secs": 1.7,
+   "mean": 0.4104
+  },
+  "BN_DOMESRADAR": {
+   "label": "Domes Radar",
+   "made": "2026-11-08 14:49",
+   "apply_s": 0.3,
+   "secs": 2.9,
+   "mean": 0.3723
+  },
+  "BN_SPHEREHUD": {
+   "label": "Sphere HUD",
+   "made": "2026-11-08 14:49",
+   "apply_s": 0.06,
+   "secs": 3.5,
+   "mean": 0.3281
+  },
+  "BN_KALEIDO": {
+   "label": "Shock Kaleido",
+   "made": "2026-11-08 14:50",
+   "apply_s": 0.04,
+   "secs": 3.4,
+   "mean": 0.2981
+  },
+  "DK_KALEIDOHEX": {
+   "label": "Hex Kaleido",
+   "made": "2026-11-08 14:50",
+   "apply_s": 0.56,
+   "secs": 2.6,
+   "mean": 0.0894
+  },
+  "IM_CORONATUNNEL": {
+   "label": "Corona Tunnel",
+   "made": "2026-11-08 14:50",
+   "apply_s": 0.04,
+   "secs": 3.6,
+   "mean": 0.1669
+  },
+  "IM_CORONAWARP": {
+   "label": "Corona Warp",
+   "made": "2026-11-08 14:50",
+   "apply_s": 0.04,
+   "secs": 3.8,
+   "mean": 0.2224
+  },
+  "IM_CORONASPIRAL": {
+   "label": "Corona Spiral",
+   "made": "2026-11-08 14:50",
+   "apply_s": 0.04,
+   "secs": 3.8,
+   "mean": 0.2463
+  },
+  "IM_CORONASMOKE": {
+   "label": "Ember Smoke",
+   "made": "2026-11-08 14:50",
+   "apply_s": 0.09,
+   "secs": 2.2,
+   "mean": 0.4835
+  },
+  "IM_BLASTERHUD": {
+   "label": "Blaster HUD",
+   "made": "2026-11-08 14:50",
+   "apply_s": 0.98,
+   "secs": 3.2,
+   "mean": 0.1874
+  },
+  "IM_BLASTERAMBER": {
+   "label": "Blaster Amber",
+   "made": "2026-11-08 14:50",
+   "apply_s": 0.04,
+   "secs": 2.2,
+   "mean": 0.1608
+  },
+  "IM_KALEIDO": {
+   "label": "Corona Kaleido",
+   "made": "2026-11-08 14:50",
+   "apply_s": 0.03,
+   "secs": 1.5,
+   "mean": 0.474
+  },
+  "MF_CLASHGREEBLE": {
+   "label": "Impact Greeble",
+   "made": "2026-11-08 14:50",
+   "apply_s": 0.18,
+   "secs": 2.5,
+   "mean": 0.2984
+  },
+  "MF_CLASHHEX": {
+   "label": "Impact Hex",
+   "made": "2026-11-08 14:50",
+   "apply_s": 0.05,
+   "secs": 2.4,
+   "mean": 0.1494
+  },
+  "MF_CLASHHUD": {
+   "label": "Impact HUD",
+   "made": "2026-11-08 14:50",
+   "apply_s": 0.11,
+   "secs": 3.1,
+   "mean": 0.2799
+  },
+  "MTR_KALEIDO": {
+   "label": "Lightning Kaleido",
+   "made": "2026-11-08 14:50",
+   "apply_s": 0.03,
+   "secs": 3.2,
+   "mean": 0.0672
+  },
+  "WF_EYEREAL": {
+   "label": "Real Eye",
+   "made": "2026-11-08 15:06",
+   "apply_s": 0.44,
+   "secs": 3.3,
+   "mean": 0.0942
+  },
+  "WF_EYEBLUE": {
+   "label": "Blue Eye",
+   "made": "2026-11-08 15:06",
+   "apply_s": 0.11,
+   "secs": 1.9,
+   "mean": 0.1052
+  },
+  "WF_EYEBLOOD": {
+   "label": "Bloodshot",
+   "made": "2026-11-08 20:45",
+   "apply_s": 0.48,
+   "secs": 2.2,
+   "mean": 0.0462
+  },
+  "WF_GLYPHCORNERS": {
+   "label": "Glyph Corners",
+   "made": "2026-11-08 15:06",
+   "apply_s": 1.31,
+   "secs": 3.1,
+   "mean": 0.1852
+  },
+  "WF_RADAR": {
+   "label": "Radar",
+   "made": "2026-11-08 14:51",
+   "apply_s": 0.06,
+   "secs": 1.6,
+   "mean": 0.1584
+  },
+  "WF_RADARAMBER": {
+   "label": "Amber Radar",
+   "made": "2026-11-08 14:51",
+   "apply_s": 0.05,
+   "secs": 1.6,
+   "mean": 0.1401
+  },
+  "WF_MIXRINGS": {
+   "label": "Mix Rings",
+   "made": "2026-11-08 14:51",
+   "apply_s": 0.05,
+   "secs": 2.0,
+   "mean": 0.2328
+  },
+  "WF_MIXHEX": {
+   "label": "Mix Hex",
+   "made": "2026-11-08 14:51",
+   "apply_s": 0.05,
+   "secs": 2.1,
+   "mean": 0.107
+  },
+  "WF_MIXLATTICE": {
+   "label": "Mix Lattice",
+   "made": "2026-11-08 14:51",
+   "apply_s": 0.6,
+   "secs": 2.6,
+   "mean": 0.1123
+  },
+  "MF_CLASHLATTICE": {
+   "label": "Impact Lattice",
+   "made": "2026-11-08 17:17",
+   "apply_s": 0.72,
+   "secs": 2.9,
+   "mean": 0.3134
+  },
+  "MTR_STORMCLOUDS": {
+   "label": "Lightning Clouds",
+   "made": "2026-11-08 20:45",
+   "apply_s": 0.03,
+   "secs": 6.0,
+   "mean": 0.1485
+  },
+  "WF_FOURDOORS": {
+   "label": "Four Doors",
+   "made": "2026-11-09 00:52",
+   "apply_s": 0.06,
+   "secs": 2.0,
+   "mean": 0.2122
+  },
+  "WF_TAPECORNERS": {
+   "label": "Tape Corners",
+   "made": "2026-11-08 20:45",
+   "apply_s": 0.05,
+   "secs": 2.0,
+   "mean": 0.2231
+  },
+  "CGM_HOLOGLOBE": {
+   "label": "Hologram Globe",
+   "made": "2026-11-08 17:17",
+   "apply_s": 0.02,
+   "secs": 2.5,
+   "mean": 0.0862
+  },
+  "CGM_HOLOGLOBERED": {
+   "label": "Alert Globe",
+   "made": "2026-11-08 17:17",
+   "apply_s": 0.03,
+   "secs": 1.6,
+   "mean": 0.0715
+  },
+  "CC_LIGHTTUNNEL": {
+   "label": "Light Tunnel",
+   "made": "2026-11-08 20:45",
+   "apply_s": 0.02,
+   "secs": 3.0,
+   "mean": 0.1229
+  },
+  "CC_AMBERTUNNEL": {
+   "label": "Amber Tunnel",
+   "made": "2026-11-08 17:17",
+   "apply_s": 0.02,
+   "secs": 2.6,
+   "mean": 0.0858
+  },
+  "CC_WIRES": {
+   "label": "Wire Abstract",
+   "made": "2026-11-08 17:17",
+   "apply_s": 0.02,
+   "secs": 2.7,
+   "mean": 0.1497
+  },
+  "ED_G6": {
+   "label": "G6 Cathedral",
+   "made": "2026-11-08 17:17",
+   "apply_s": 0.03,
+   "secs": 1.7,
+   "mean": 0.0928
+  },
+  "ED_G6GOLD": {
+   "label": "Gold Cathedral",
+   "made": "2026-11-08 17:17",
+   "apply_s": 0.03,
+   "secs": 1.7,
+   "mean": 0.1311
+  },
+  "MH_SHAFT": {
+   "label": "Industrial Shaft",
+   "made": "2026-11-08 17:17",
+   "apply_s": 0.05,
+   "secs": 1.8,
+   "mean": 0.1664
+  },
+  "MH_SHAFTRED": {
+   "label": "Emergency Shaft",
+   "made": "2026-11-08 17:18",
+   "apply_s": 0.05,
+   "secs": 1.8,
+   "mean": 0.0668
+  },
+  "NB_TESSERACT": {
+   "label": "Wire Tesseract",
+   "made": "2026-11-08 20:46",
+   "apply_s": 0.01,
+   "secs": 1.4,
+   "mean": 0.1189
+  },
+  "NB_TESSERACT3": {
+   "label": "Nested Tesseracts",
+   "made": "2026-11-08 17:18",
+   "apply_s": 0.01,
+   "secs": 1.5,
+   "mean": 0.1176
+  },
+  "NB_FUSIONCORE": {
+   "label": "Fusion Core",
+   "made": "2026-11-08 17:18",
+   "apply_s": 0.03,
+   "secs": 1.6,
+   "mean": 0.2226
+  },
+  "NB_FUSIONICE": {
+   "label": "Ice Core",
+   "made": "2026-11-08 17:18",
+   "apply_s": 0.03,
+   "secs": 1.6,
+   "mean": 0.2603
+  },
+  "XV_DUNGEON": {
+   "label": "Dungeon Walk",
+   "made": "2026-11-08 17:18",
+   "apply_s": 0.06,
+   "secs": 1.9,
+   "mean": 0.1001
+  },
+  "XV_DUNGEONTEAL": {
+   "label": "Spirit Torches",
+   "made": "2026-11-08 17:18",
+   "apply_s": 0.06,
+   "secs": 1.9,
+   "mean": 0.1095
+  },
+  "WF_EYEBLOODRAW": {
+   "label": "Bloodshot Raw",
+   "made": "2026-11-09 00:52",
+   "apply_s": 0.63,
+   "secs": 2.8,
+   "mean": 0.0414
+  },
+  "CC_LIGHTWIND": {
+   "label": "Winding Tunnel",
+   "made": "2026-11-09 00:52",
+   "apply_s": 0.03,
+   "secs": 3.1,
+   "mean": 0.0434
+  },
+  "CC_HYPERTUNNEL": {
+   "label": "Hyperspace Tunnel",
+   "made": "2026-11-08 20:45",
+   "apply_s": 0.01,
+   "secs": 3.0,
+   "mean": 0.3509
+  },
+  "NB_TESSGREEN": {
+   "label": "Tesseract Green CRT",
+   "made": "2026-11-08 20:46",
+   "apply_s": 0.04,
+   "secs": 1.6,
+   "mean": 0.2363
+  },
+  "NB_TESSBLUE": {
+   "label": "Tesseract Blue CRT",
+   "made": "2026-11-08 21:15",
+   "apply_s": 0.52,
+   "secs": 2.0,
+   "mean": 0.0972
+  },
+  "NB_TESSTUNNEL": {
+   "label": "Tesseract HUD Tunnel",
+   "made": "2026-11-09 00:52",
+   "apply_s": 0.6,
+   "secs": 6.2,
+   "mean": 0.65
+  },
+  "CC_MEMORYSMEAR": {
+   "label": "Memory Smear",
+   "made": "2026-11-08 20:46",
+   "apply_s": 0.03,
+   "secs": 1.6,
+   "mean": 0.2412
+  },
+  "CC_MEMORYCRUMBLE": {
+   "label": "Crumbling Memory",
+   "made": "2026-11-08 20:46",
+   "apply_s": 0.01,
+   "secs": 1.6,
+   "mean": 0.2214
+  },
+  "CC_MEMORYSEA": {
+   "label": "Memory Sea",
+   "made": "2026-11-08 20:46",
+   "apply_s": 0.01,
+   "secs": 1.8,
+   "mean": 0.281
+  },
+  "CC_MEMORYSEALOW": {
+   "label": "Low Pass",
+   "made": "2026-11-08 20:46",
+   "apply_s": 0.02,
+   "secs": 1.7,
+   "mean": 0.3748
+  },
+  "CC_MEMORYSEACOLD": {
+   "label": "Cold Rooms",
+   "made": "2026-11-08 20:46",
+   "apply_s": 0.02,
+   "secs": 1.8,
+   "mean": 0.251
+  },
+  "CC_MEMORYSCATTER": {
+   "label": "Memory Scatter",
+   "made": "2026-11-09 05:28",
+   "apply_s": 0.59,
+   "secs": 2.2,
+   "mean": 0.0694
+  },
+  "CC_LIGHTRAYS": {
+   "label": "Light Rays",
+   "made": "2026-11-08 20:46",
+   "apply_s": 0.03,
+   "secs": 1.7,
+   "mean": 0.2716
+  },
+  "CC_LIGHTBURST": {
+   "label": "Light Burst",
+   "made": "2026-11-08 20:46",
+   "apply_s": 0.04,
+   "secs": 1.6,
+   "mean": 0.3003
+  },
+  "CC_GOLDENBURST": {
+   "label": "Golden Burst",
+   "made": "2026-11-08 20:46",
+   "apply_s": 0.04,
+   "secs": 1.6,
+   "mean": 0.2983
+  },
+  "CC_LINEWORLD": {
+   "label": "Line World",
+   "made": "2026-11-09 00:53",
+   "apply_s": 0.02,
+   "secs": 2.2,
+   "mean": 0.2212
+  },
+  "CC_LINEROOM": {
+   "label": "Twisted Room",
+   "made": "2026-11-09 05:28",
+   "apply_s": 0.87,
+   "secs": 3.0,
+   "mean": 0.2641
+  },
+  "CC_LINENEON": {
+   "label": "Wireframe Neon",
+   "made": "2026-11-09 05:28",
+   "apply_s": 0.04,
+   "secs": 2.0,
+   "mean": 0.4642
+  },
+  "CC_POINTSCAN": {
+   "label": "Point Cloud Scan",
+   "made": "2026-11-09 00:53",
+   "apply_s": 0.03,
+   "secs": 2.1,
+   "mean": 0.1886
+  },
+  "CC_POINTEMBERS": {
+   "label": "Rising Scan",
+   "made": "2026-11-08 20:46",
+   "apply_s": 0.01,
+   "secs": 1.9,
+   "mean": 0.218
+  },
+  "CC_WIREPANO": {
+   "label": "Wire Panorama",
+   "made": "2026-11-09 00:53",
+   "apply_s": 0.02,
+   "secs": 3.6,
+   "mean": 0.1227
+  },
+  "CC_LENSWIRES": {
+   "label": "Lens Wires",
+   "made": "2026-11-09 05:28",
+   "apply_s": 0.96,
+   "secs": 2.7,
+   "mean": 0.0871
+  },
+  "CC_FISHWIRES": {
+   "label": "Fisheye Wires",
+   "made": "2026-11-08 20:46",
+   "apply_s": 0.01,
+   "secs": 1.7,
+   "mean": 0.0638
+  },
+  "CC_STREAKWIRES": {
+   "label": "Streak Lens",
+   "made": "2026-11-08 20:46",
+   "apply_s": 0.01,
+   "secs": 1.8,
+   "mean": 0.0898
+  },
+  "CC_MOONSURFACE": {
+   "label": "Moon Surface",
+   "made": "2026-11-09 05:28",
+   "apply_s": 9.65,
+   "secs": 12.4,
+   "mean": 0.1014
+  },
+  "CC_MOONEARTH": {
+   "label": "Earthrise",
+   "made": "2026-11-09 05:28",
+   "apply_s": 0.02,
+   "secs": 2.7,
+   "mean": 0.0445
+  },
+  "CC_MOONRED": {
+   "label": "Red Dust",
+   "made": "2026-11-08 20:46",
+   "apply_s": 0.02,
+   "secs": 2.3,
+   "mean": 0.1293
+  },
+  "CC_CLOUDSKY": {
+   "label": "Volumetric Sky",
+   "made": "2026-11-08 20:46",
+   "apply_s": 0.03,
+   "secs": 1.3,
+   "mean": 0.5653
+  },
+  "CC_SKYRAISED": {
+   "label": "Sun Raised",
+   "made": "2026-11-08 20:46",
+   "apply_s": 0.02,
+   "secs": 1.2,
+   "mean": 0.6419
+  },
+  "CC_NIGHTSKY": {
+   "label": "Night Sky",
+   "made": "2026-11-08 20:46",
+   "apply_s": 0.02,
+   "secs": 1.2,
+   "mean": 0.1752
+  },
+  "CC_PAINTTOWN": {
+   "label": "Projection Paint",
+   "made": "2026-11-08 20:46",
+   "apply_s": 0.03,
+   "secs": 1.6,
+   "mean": 0.3498
+  },
+  "CC_PAINTNIGHT": {
+   "label": "Painted Night",
+   "made": "2026-11-08 20:46",
+   "apply_s": 0.03,
+   "secs": 1.6,
+   "mean": 0.29
+  },
+  "CC_VORTEX": {
+   "label": "Particle Vortex",
+   "made": "2026-11-08 20:46",
+   "apply_s": 0.03,
+   "secs": 1.3,
+   "mean": 0.0741
+  },
+  "CC_VORTEXCYAN": {
+   "label": "Cyan Galaxy",
+   "made": "2026-11-08 20:46",
+   "apply_s": 0.03,
+   "secs": 1.3,
+   "mean": 0.0907
+  },
+  "BN_HEXCITY": {
+   "label": "Hex City",
+   "made": "2026-11-09 00:51",
+   "apply_s": 0.04,
+   "secs": 1.8,
+   "mean": 0.2989
+  },
+  "BN_FOLDCROWN": {
+   "label": "Folded Crown",
+   "made": "2026-11-09 00:51",
+   "apply_s": 0.05,
+   "secs": 1.9,
+   "mean": 0.3198
+  },
+  "BN_FLATMANDALA": {
+   "label": "Flat Mandala",
+   "made": "2026-11-09 00:51",
+   "apply_s": 0.05,
+   "secs": 2.3,
+   "mean": 0.2259
+  },
+  "BN_STONEHEX": {
+   "label": "Stone Hexagon",
+   "made": "2026-11-09 00:51",
+   "apply_s": 0.05,
+   "secs": 1.7,
+   "mean": 0.2129
+  },
+  "BN_PENTAGON": {
+   "label": "Monkey Pentagon",
+   "made": "2026-11-09 05:28",
+   "apply_s": 0.04,
+   "secs": 2.8,
+   "mean": 0.353
+  },
+  "BN_OCTAGON": {
+   "label": "Monkey Octagon",
+   "made": "2026-11-09 05:28",
+   "apply_s": 0.04,
+   "secs": 2.1,
+   "mean": 0.4816
+  },
+  "BN_JULIA": {
+   "label": "4D Julia",
+   "made": "2026-11-09 05:28",
+   "apply_s": 0.01,
+   "secs": 4.4,
+   "mean": 0.2689
+  },
+  "BN_MORPH": {
+   "label": "Morph Anything",
+   "made": "2026-11-09 00:51",
+   "apply_s": 0.02,
+   "secs": 3.8,
+   "mean": 0.2156
+  },
+  "BN_LAYERS": {
+   "label": "Layered Type",
+   "made": "2026-11-09 05:28",
+   "apply_s": 0.01,
+   "secs": 1.6,
+   "mean": 0.3721
+  },
+  "BN_TEXTTRAIL": {
+   "label": "Text Trails",
+   "made": "2026-11-09 00:52",
+   "apply_s": 0.01,
+   "secs": 1.2,
+   "mean": 0.1774
+  },
+  "BN_GRADIENT": {
+   "label": "Gradient Capsules",
+   "made": "2026-11-09 05:28",
+   "apply_s": 0.01,
+   "secs": 1.5,
+   "mean": 0.478
+  },
+  "BN_GLASSFLOWER": {
+   "label": "Glass Flower",
+   "made": "2026-11-09 00:52",
+   "apply_s": 0.01,
+   "secs": 2.4,
+   "mean": 0.0533
+  },
+  "BN_HOLOGRAM": {
+   "label": "Projector Hologram",
+   "made": "2026-11-09 05:28",
+   "apply_s": 0.01,
+   "secs": 2.0,
+   "mean": 0.0666
+  },
+  "BN_SHOCKWAVE": {
+   "label": "Volumetric Shockwave",
+   "made": "2026-11-09 05:28",
+   "apply_s": 0.01,
+   "secs": 1.5,
+   "mean": 0.277
+  },
+  "BN_SYMBIOTE": {
+   "label": "Symbiote",
+   "made": "2026-11-09 05:28",
+   "apply_s": 0.01,
+   "secs": 1.6,
+   "mean": 0.2987
+  },
+  "BN_PARTICLEORB": {
+   "label": "Particle Orb",
+   "made": "2026-11-09 00:52",
+   "apply_s": 0.5,
+   "secs": 4.0,
+   "mean": 0.1559
+  },
+  "BN_FRACTALBALL": {
+   "label": "Fractal Ball",
+   "made": "2026-11-09 00:52",
+   "apply_s": 0.01,
+   "secs": 1.6,
+   "mean": 0.2732
+  },
+  "BN_ONIONDOME": {
+   "label": "Onion Dome",
+   "made": "2026-11-09 01:36",
+   "apply_s": 0.19,
+   "secs": 1.7,
+   "mean": 0.0594
+  },
+  "BN_PIXELHAND": {
+   "label": "Pixel Sort Hand",
+   "made": "2026-11-09 05:28",
+   "apply_s": 0.02,
+   "secs": 2.0,
+   "mean": 0.2002
+  },
+  "MTR_STORMFLASH": {
+   "label": "Flash Flight",
+   "made": "2026-11-09 00:52",
+   "apply_s": 0.03,
+   "secs": 3.4,
+   "mean": 0.1599
+  },
+  "MTR_CLOUDDAY": {
+   "label": "Day Clouds",
+   "made": "2026-11-09 00:52",
+   "apply_s": 0.03,
+   "secs": 3.5,
+   "mean": 0.501
+  },
+  "MTR_CLOUDGOLD": {
+   "label": "Golden Hour Clouds",
+   "made": "2026-11-09 00:52",
+   "apply_s": 0.03,
+   "secs": 3.4,
+   "mean": 0.2362
+  },
+  "MTR_CLOUDDAWN": {
+   "label": "Dawn Clouds",
+   "made": "2026-11-09 00:52",
+   "apply_s": 0.03,
+   "secs": 3.5,
+   "mean": 0.3037
+  },
+  "MTR_CLOUDGREY": {
+   "label": "Overcast Clouds",
+   "made": "2026-11-09 00:52",
+   "apply_s": 0.03,
+   "secs": 3.4,
+   "mean": 0.1966
+  },
+  "MTR_CLOUDMOON": {
+   "label": "Moonlit Clouds",
+   "made": "2026-11-09 00:52",
+   "apply_s": 0.03,
+   "secs": 3.5,
+   "mean": 0.0604
+  },
+  "MTR_CLOUDSEA": {
+   "label": "Above the Clouds",
+   "made": "2026-11-09 00:52",
+   "apply_s": 0.02,
+   "secs": 2.5,
+   "mean": 0.5833
+  },
+  "CC_SMEARTAPE": {
+   "label": "Taped Memory",
+   "made": "2026-11-09 00:52",
+   "apply_s": 0.06,
+   "secs": 1.8,
+   "mean": 0.2005
+  },
+  "CC_SMEARCRT": {
+   "label": "Memory on CRT",
+   "made": "2026-11-09 00:53",
+   "apply_s": 0.06,
+   "secs": 1.8,
+   "mean": 0.111
+  },
+  "CC_SMEARRAYS": {
+   "label": "Memory Rays",
+   "made": "2026-11-09 00:53",
+   "apply_s": 0.04,
+   "secs": 1.7,
+   "mean": 0.2408
+  },
+  "CC_SMEARKALEIDO": {
+   "label": "Memory Kaleidoscope",
+   "made": "2026-11-09 05:28",
+   "apply_s": 1.2,
+   "secs": 2.8,
+   "mean": 0.2208
+  },
+  "CC_SKYFAST": {
+   "label": "Fast Sky",
+   "made": "2026-11-09 00:53",
+   "apply_s": 0.03,
+   "secs": 1.6,
+   "mean": 0.3772
+  },
+  "CC_CONTRAILS": {
+   "label": "Contrails",
+   "made": "2026-11-09 00:53",
+   "apply_s": 0.03,
+   "secs": 1.2,
+   "mean": 0.5865
+  },
+  "CC_SKYOVERCAST": {
+   "label": "Overcast Sky",
+   "made": "2026-11-09 00:53",
+   "apply_s": 0.02,
+   "secs": 1.5,
+   "mean": 0.3289
+  },
+  "CC_SKYDAWN": {
+   "label": "Dawn Sky",
+   "made": "2026-11-09 00:53",
+   "apply_s": 0.02,
+   "secs": 1.3,
+   "mean": 0.5639
+  },
+  "BN_FRACTALTUNNEL": {
+   "label": "Fractal Tunnel",
+   "made": "2026-11-09 05:28",
+   "apply_s": 0.01,
+   "secs": 2.1,
+   "mean": 0.181
+  },
+  "BN_FRACTALCORNERS": {
+   "label": "Fractal Corners",
+   "made": "2026-11-09 05:28",
+   "apply_s": 0.01,
+   "secs": 2.0,
+   "mean": 0.1331
+  },
+  "BN_FRACTALSPHERE": {
+   "label": "Fractal Sphere",
+   "made": "2026-11-09 05:28",
+   "apply_s": 0.01,
+   "secs": 2.1,
+   "mean": 0.4047
+  },
+  "BN_FRACTALFIELD": {
+   "label": "Fractal Field",
+   "made": "2026-11-09 05:28",
+   "apply_s": 0.01,
+   "secs": 1.8,
+   "mean": 0.0636
+  },
+  "BN_FRACTALNEON": {
+   "label": "Neon Fractal Tunnel",
+   "made": "2026-11-09 05:28",
+   "apply_s": 0.02,
+   "secs": 2.0,
+   "mean": 0.2184
+  },
+  "BN_ONIONLOOP": {
+   "label": "Onion Loop",
+   "made": "2026-11-09 05:28",
+   "apply_s": 0.01,
+   "secs": 1.8,
+   "mean": 0.0704
+  },
+  "BN_HOLOCORNERS": {
+   "label": "Hologram Corners",
+   "made": "2026-11-09 05:29",
+   "apply_s": 0.01,
+   "secs": 3.6,
+   "mean": 0.2579
+  },
+  "BN_HOLOLOOP": {
+   "label": "Hologram Loop",
+   "made": "2026-11-09 05:29",
+   "apply_s": 0.01,
+   "secs": 1.8,
+   "mean": 0.269
+  },
+  "MTR_STORMTUNNEL": {
+   "label": "Storm Tunnel",
+   "made": "2026-11-09 05:29",
+   "apply_s": 8.94,
+   "secs": 11.8,
+   "mean": 0.3041
+  },
+  "MTR_TORNADO": {
+   "label": "Tornado",
+   "made": "2026-11-09 05:29",
+   "apply_s": 0.03,
+   "secs": 4.0,
+   "mean": 0.0604
+  },
+  "MTR_STORMEYE": {
+   "label": "Eye of the Storm",
+   "made": "2026-11-09 05:29",
+   "apply_s": 0.03,
+   "secs": 4.2,
+   "mean": 0.2009
+  },
+  "MTR_CLOUDMOONCRT": {
+   "label": "Moonlit Clouds CRT",
+   "made": "2026-11-09 05:29",
+   "apply_s": 0.06,
+   "secs": 3.4,
+   "mean": 0.0488
+  },
+  "MTR_STORMCRT": {
+   "label": "Flash Flight CRT",
+   "made": "2026-11-09 05:29",
+   "apply_s": 0.07,
+   "secs": 3.4,
+   "mean": 0.1129
+  },
+  "CC_WIREPANOCRT": {
+   "label": "Wire Panorama CRT",
+   "made": "2026-11-09 05:29",
+   "apply_s": 0.07,
+   "secs": 3.6,
+   "mean": 0.0935
+  },
+  "CC_MEMORYSCAN": {
+   "label": "Memory Scan",
+   "made": "2026-11-09 05:29",
+   "apply_s": 0.4,
+   "secs": 3.0,
+   "mean": 0.2566
+  },
+  "WF_EYEPAIR": {
+   "label": "Bloodshot Pair",
+   "made": "2026-11-09 05:29",
+   "apply_s": 0.65,
+   "secs": 2.7,
+   "mean": 0.0326
+  },
+  "MTR_STORMDITHER": {
+   "label": "Flash Flight Dither",
+   "made": "2026-11-09 05:29",
+   "apply_s": 0.06,
+   "secs": 3.6,
+   "mean": 0.1294
+  },
+  "MTR_CLOUDMOONDITHER": {
+   "label": "Moonlit Dither",
+   "made": "2026-11-09 05:29",
+   "apply_s": 0.06,
+   "secs": 3.5,
+   "mean": 0.0554
+  },
+  "CC_WIREPANODITHER": {
+   "label": "Wire Panorama Dither",
+   "made": "2026-11-09 05:29",
+   "apply_s": 0.05,
+   "secs": 3.5,
+   "mean": 0.096
+  },
+  "CC_SMEARDITHER": {
+   "label": "Dithered Memory",
+   "made": "2026-11-09 05:29",
+   "apply_s": 0.07,
+   "secs": 1.8,
+   "mean": 0.1911
+  },
+  "WF_EYEDITHER": {
+   "label": "Bloodshot Dither",
+   "made": "2026-11-09 05:29",
+   "apply_s": 0.27,
+   "secs": 2.1,
+   "mean": 0.0222
+  },
+  "DK_ISOTUNNELDITHER": {
+   "label": "Isoline Tunnel Dither",
+   "made": "2026-11-09 05:29",
+   "apply_s": 0.69,
+   "secs": 3.7,
+   "mean": 0.2968
+  },
+  "DK_HYPERSTORMDITHER": {
+   "label": "Hyperspace Dither",
+   "made": "2026-11-09 05:29",
+   "apply_s": 0.55,
+   "secs": 2.4,
+   "mean": 0.1343
+  },
+  "DK_ISOCANYONDITHER": {
+   "label": "Isoline Canyon Dither",
+   "made": "2026-11-09 05:30",
+   "apply_s": 0.08,
+   "secs": 1.9,
+   "mean": 0.2073
+  },
+  "DK_RINGCORNERSDITHER": {
+   "label": "Ring Corners Dither",
+   "made": "2026-11-09 05:30",
+   "apply_s": 3.35,
+   "secs": 5.2,
+   "mean": 0.1477
+  },
+  "DK_LATTICEDITHER": {
+   "label": "Lattice Twist Dither",
+   "made": "2026-11-09 05:30",
+   "apply_s": 0.59,
+   "secs": 2.5,
+   "mean": 0.1237
+  },
+  "DK_BLOOMDITHER": {
+   "label": "Core Bloom Dither",
+   "made": "2026-11-09 05:30",
+   "apply_s": 0.21,
+   "secs": 5.4,
+   "mean": 0.1515
+  },
+  "IM_CORONABURSTDITHER": {
+   "label": "Corona Burst Dither",
+   "made": "2026-11-09 05:30",
+   "apply_s": 0.13,
+   "secs": 1.5,
+   "mean": 0.2263
+  },
+  "FXP_PLEXUS": {
+   "label": "Plexus Pulse",
+   "made": "2026-11-12 07:46",
+   "apply_s": 0.57,
+   "secs": 2.0,
+   "mean": 0.1116
+  },
+  "FXP_VOXEL": {
+   "label": "Voxel Equalizer",
+   "made": "2026-11-12 07:46",
+   "apply_s": 0.17,
+   "secs": 1.2,
+   "mean": 0.0883
+  },
+  "FXP_HEX": {
+   "label": "Hex Pulse",
+   "made": "2026-11-12 07:46",
+   "apply_s": 0.17,
+   "secs": 1.4,
+   "mean": 0.2392
+  },
+  "FXP_ORB": {
+   "label": "Reactive Orb",
+   "made": "2026-11-12 07:46",
+   "apply_s": 0.17,
+   "secs": 1.6,
+   "mean": 0.212
+  },
+  "FXP_RIPPLE": {
+   "label": "Ripple Pool",
+   "made": "2026-11-12 07:46",
+   "apply_s": 0.17,
+   "secs": 1.9,
+   "mean": 0.2076
+  },
+  "FXP_NEBULA": {
+   "label": "Particle Nebula",
+   "made": "2026-11-12 07:46",
+   "apply_s": 0.17,
+   "secs": 1.7,
+   "mean": 0.1471
+  },
+  "FXP_TENDRILS": {
+   "label": "Curl Tendrils",
+   "made": "2026-11-12 07:46",
+   "apply_s": 0.17,
+   "secs": 2.3,
+   "mean": 0.1741
+  },
+  "FXP_SLICES": {
+   "label": "Glitch Slices",
+   "made": "2026-11-12 07:46",
+   "apply_s": 0.17,
+   "secs": 2.3,
+   "mean": 0.0707
+  },
+  "FXP_MATERIALS": {
+   "label": "Pulse Materials x3",
+   "made": "2026-11-12 07:46",
+   "apply_s": 0.17,
+   "secs": 5.2,
+   "mean": 0.2089
+  },
+  "FXP_TUNNEL": {
+   "label": "Mirror Tunnel",
+   "made": "2026-11-12 07:46",
+   "apply_s": 0.17,
+   "secs": 1.3,
+   "mean": 0.2927
+  },
+  "FXP_BURST": {
+   "label": "Beat Burst",
+   "made": "2026-11-12 07:46",
+   "apply_s": 0.17,
+   "secs": 3.1,
+   "mean": 0.0369
+  },
+  "FXP_BLOB": {
+   "label": "Bass Blob",
+   "made": "2026-11-12 07:46",
+   "apply_s": 0.16,
+   "secs": 2.2,
+   "mean": 0.0953
+  },
+  "FXP_SPARKS": {
+   "label": "Spark Ring",
+   "made": "2026-11-12 07:46",
+   "apply_s": 0.17,
+   "secs": 3.2,
+   "mean": 0.1794
+  },
+  "FXP_HUD": {
+   "label": "Signal HUD",
+   "made": "2026-11-12 07:46",
+   "apply_s": 0.25,
+   "secs": 1.8,
+   "mean": 0.1625
+  },
+  "FXP_SPECTRUM": {
+   "label": "Spectrum Ring",
+   "made": "2026-11-12 07:46",
+   "apply_s": 0.17,
+   "secs": 1.2,
+   "mean": 0.0565
+  },
+  "FXP_RINGS": {
+   "label": "Band Rings",
+   "made": "2026-11-12 07:46",
+   "apply_s": 0.17,
+   "secs": 1.5,
+   "mean": 0.155
+  },
+  "FXP_FLIP": {
+   "label": "Flip Wall",
+   "made": "2026-11-13 02:43",
+   "apply_s": 0.67,
+   "secs": 2.1,
+   "mean": 0.3532
+  },
+  "FXP_COMETS": {
+   "label": "Comet Trails",
+   "made": "2026-11-12 07:46",
+   "apply_s": 0.17,
+   "secs": 1.5,
+   "mean": 0.0518
+  },
+  "FXP_NET": {
+   "label": "Net Wave",
+   "made": "2026-11-13 02:43",
+   "apply_s": 0.22,
+   "secs": 2.1,
+   "mean": 0.0533
+  },
+  "FXP_CRYSTAL": {
+   "label": "Crystal Core",
+   "made": "2026-11-12 07:46",
+   "apply_s": 0.17,
+   "secs": 1.8,
+   "mean": 0.1401
+  },
+  "FXP_CELLS": {
+   "label": "Cell Merge",
+   "made": "2026-11-12 07:46",
+   "apply_s": 0.17,
+   "secs": 1.8,
+   "mean": 0.1587
+  },
+  "FXP_TITLE": {
+   "label": "Rolling Title",
+   "made": "2026-11-12 07:46",
+   "apply_s": 0.17,
+   "secs": 1.2,
+   "mean": 0.1202
+  },
+  "FXP_GLASS": {
+   "label": "Crystal Glass",
+   "made": "2026-11-12 07:46",
+   "apply_s": 0.17,
+   "secs": 3.8,
+   "mean": 0.0999
+  },
+  "FXP_HORIZON": {
+   "label": "Event Horizon",
+   "made": "2026-11-12 07:46",
+   "apply_s": 0.17,
+   "secs": 1.2,
+   "mean": 0.1177
+  },
+  "FXP_VOLUME": {
+   "label": "Volume Bands",
+   "made": "2026-11-12 07:46",
+   "apply_s": 0.17,
+   "secs": 3.3,
+   "mean": 0.0653
+  },
+  "FXP_GLOBE": {
+   "label": "Signal Globe",
+   "made": "2026-11-12 07:46",
+   "apply_s": 0.18,
+   "secs": 1.8,
+   "mean": 0.1572
+  },
+  "FXP_FLOW": {
+   "label": "Flow Lines",
+   "made": "2026-11-12 07:47",
+   "apply_s": 0.17,
+   "secs": 3.4,
+   "mean": 0.0495
+  },
+  "FXP_FORMATION": {
+   "label": "Formation Pulse",
+   "made": "2026-11-13 02:43",
+   "apply_s": 0.24,
+   "secs": 3.9,
+   "mean": 0.0745
+  },
+  "FXP_LATTICE": {
+   "label": "Lattice Core",
+   "made": "2026-11-12 07:47",
+   "apply_s": 0.17,
+   "secs": 3.0,
+   "mean": 0.0806
+  },
+  "FXP_PORTAL": {
+   "label": "Portal Cube",
+   "made": "2026-11-12 07:47",
+   "apply_s": 0.17,
+   "secs": 1.2,
+   "mean": 0.0932
+  },
+  "FXP_WRAP": {
+   "label": "Shrink Wrap",
+   "made": "2026-11-12 07:47",
+   "apply_s": 0.17,
+   "secs": 2.6,
+   "mean": 0.0502
+  },
+  "FXP_CRUSH": {
+   "label": "Bit Crush",
+   "made": "2026-11-12 07:47",
+   "apply_s": 0.17,
+   "secs": 2.9,
+   "mean": 0.1576
+  },
+  "FXP_BLOOM": {
+   "label": "Glass Bloom",
+   "made": "2026-11-12 07:47",
+   "apply_s": 0.17,
+   "secs": 5.1,
+   "mean": 0.0955
+  },
+  "FXP_SWARM": {
+   "label": "Swarm Morph",
+   "made": "2026-11-12 07:47",
+   "apply_s": 0.18,
+   "secs": 1.3,
+   "mean": 0.0756
+  },
+  "FXP_ROOM": {
+   "label": "Infinity Room",
+   "made": "2026-11-12 07:47",
+   "apply_s": 0.17,
+   "secs": 1.6,
+   "mean": 0.0848
+  },
+  "FXP_MISPRINT": {
+   "label": "Misprint",
+   "made": "2026-11-12 07:47",
+   "apply_s": 0.18,
+   "secs": 2.2,
+   "mean": 0.1015
+  },
+  "FXP_DOMINO": {
+   "label": "Domino Run",
+   "made": "2026-11-12 07:47",
+   "apply_s": 0.17,
+   "secs": 1.8,
+   "mean": 0.0781
+  },
+  "FXP_SHOAL": {
+   "label": "Holo Shoal",
+   "made": "2026-11-12 07:47",
+   "apply_s": 0.17,
+   "secs": 1.5,
+   "mean": 0.0807
+  },
+  "FXP_SILK": {
+   "label": "Silk Veil",
+   "made": "2026-11-12 07:47",
+   "apply_s": 0.17,
+   "secs": 2.0,
+   "mean": 0.0747
+  },
+  "FXP_BURN": {
+   "label": "Pixel Burn",
+   "made": "2026-11-12 07:47",
+   "apply_s": 0.18,
+   "secs": 2.0,
+   "mean": 0.1039
+  },
+  "FXP_ROLLS": {
+   "label": "Roll Out",
+   "made": "2026-11-12 07:47",
+   "apply_s": 0.18,
+   "secs": 2.1,
+   "mean": 0.1257
+  },
+  "FXP_CIRCUIT": {
+   "label": "Circuit Pulse",
+   "made": "2026-11-13 02:44",
+   "apply_s": 0.22,
+   "secs": 2.8,
+   "mean": 0.0562
+  },
+  "FXP_SPEAKER": {
+   "label": "Speaker Build",
+   "made": "2026-11-13 02:44",
+   "apply_s": 0.19,
+   "secs": 2.6,
+   "mean": 0.0607
+  },
+  "FXP_NIXIE": {
+   "label": "Nixie Spectrum",
+   "made": "2026-11-12 07:47",
+   "apply_s": 0.17,
+   "secs": 2.6,
+   "mean": 0.066
+  },
+  "FXP_SCAN": {
+   "label": "Scan Hall",
+   "made": "2026-11-12 07:47",
+   "apply_s": 0.17,
+   "secs": 2.0,
+   "mean": 0.1127
+  },
+  "FXP_GEODE": {
+   "label": "Geode Slices",
+   "made": "2026-11-12 07:47",
+   "apply_s": 0.17,
+   "secs": 1.7,
+   "mean": 0.0598
+  },
+  "FXP_SEEDS": {
+   "label": "Seed Drift",
+   "made": "2026-11-12 07:47",
+   "apply_s": 0.17,
+   "secs": 2.1,
+   "mean": 0.0337
+  },
+  "FXP_TAPE": {
+   "label": "Tape Deck",
+   "made": "2026-11-12 07:47",
+   "apply_s": 0.18,
+   "secs": 2.4,
+   "mean": 0.1889
+  },
+  "FXP_SCOPE": {
+   "label": "Scope",
+   "made": "2026-11-12 07:47",
+   "apply_s": 0.17,
+   "secs": 4.1,
+   "mean": 0.1218
+  },
+  "FXP_NEON": {
+   "label": "Neon Sign",
+   "made": "2026-11-12 07:47",
+   "apply_s": 0.18,
+   "secs": 2.7,
+   "mean": 0.2627
+  },
+  "FXP_KALEIDO": {
+   "label": "Kaleidoscope",
+   "made": "2026-11-12 07:47",
+   "apply_s": 0.17,
+   "secs": 1.3,
+   "mean": 0.2092
+  },
+  "FXP_CORE": {
+   "label": "Core Memory",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.17,
+   "secs": 3.5,
+   "mean": 0.2193
+  },
+  "FXP_CYMATICS": {
+   "label": "Cymatics",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.18,
+   "secs": 1.9,
+   "mean": 0.1231
+  },
+  "FXP_RIDGES": {
+   "label": "Ridgelines",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.17,
+   "secs": 1.3,
+   "mean": 0.0966
+  },
+  "FXP_HARMO": {
+   "label": "Harmonograph",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.17,
+   "secs": 1.2,
+   "mean": 0.1082
+  },
+  "FXP_FIELD": {
+   "label": "Sound Field",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.18,
+   "secs": 1.3,
+   "mean": 0.1962
+  },
+  "FXP_STAIR": {
+   "label": "Spiral Stair",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.17,
+   "secs": 1.8,
+   "mean": 0.118
+  },
+  "FXP_STRINGS": {
+   "label": "String Art",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.17,
+   "secs": 1.6,
+   "mean": 0.086
+  },
+  "FXP_RESONANCE": {
+   "label": "Resonance",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.17,
+   "secs": 3.1,
+   "mean": 0.1423
+  },
+  "FXP_HIGHWAY": {
+   "label": "Beat Highway",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.18,
+   "secs": 1.3,
+   "mean": 0.0556
+  },
+  "FXP_HILBERT": {
+   "label": "Hilbert",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.17,
+   "secs": 1.3,
+   "mean": 0.0569
+  },
+  "FXP_TESSERACT": {
+   "label": "Tesseract",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.18,
+   "secs": 1.2,
+   "mean": 0.0679
+  },
+  "FXP_EPICYCLES": {
+   "label": "Epicycles",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.18,
+   "secs": 1.2,
+   "mean": 0.0245
+  },
+  "FXP_SIERPINSKI": {
+   "label": "Sierpinski",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.17,
+   "secs": 1.6,
+   "mean": 0.1102
+  },
+  "FXP_JULIA": {
+   "label": "Julia",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.17,
+   "secs": 1.3,
+   "mean": 0.1955
+  },
+  "FXP_HOPF": {
+   "label": "Hopf",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.17,
+   "secs": 1.6,
+   "mean": 0.163
+  },
+  "FXP_ATTRACTOR": {
+   "label": "Attractor",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.17,
+   "secs": 1.7,
+   "mean": 0.0824
+  },
+  "FXP_AUTOMATON": {
+   "label": "Automaton",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.17,
+   "secs": 1.7,
+   "mean": 0.1402
+  },
+  "FXP_TWIST": {
+   "label": "Twist",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.18,
+   "secs": 2.1,
+   "mean": 0.1421
+  },
+  "FXP_GASKET": {
+   "label": "Gasket",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.17,
+   "secs": 1.7,
+   "mean": 0.1297
+  },
+  "FXP_HIVE": {
+   "label": "Hive",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.18,
+   "secs": 1.8,
+   "mean": 0.0691
+  },
+  "FXP_PENTAGONS": {
+   "label": "Pentagons",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.18,
+   "secs": 2.1,
+   "mean": 0.1421
+  },
+  "FXP_STEPWELL": {
+   "label": "Stepwell",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.18,
+   "secs": 3.1,
+   "mean": 0.193
+  },
+  "FXP_SHAFT": {
+   "label": "Shaft",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.17,
+   "secs": 1.5,
+   "mean": 0.1003
+  },
+  "FXP_HYPERBOLIC": {
+   "label": "Hyperbolic",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.18,
+   "secs": 1.4,
+   "mean": 0.226
+  },
+  "FXP_WHORL": {
+   "label": "Whorl",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.18,
+   "secs": 1.3,
+   "mean": 0.1862
+  },
+  "FXP_NEWTON": {
+   "label": "Newton",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.18,
+   "secs": 1.3,
+   "mean": 0.2361
+  },
+  "FXP_APOLLONIAN": {
+   "label": "Apollonian",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.18,
+   "secs": 1.3,
+   "mean": 0.1001
+  },
+  "FXP_QUADTREE": {
+   "label": "Quadtree",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.18,
+   "secs": 1.8,
+   "mean": 0.1744
+  },
+  "FXP_SNOWFLAKE": {
+   "label": "Snowflake",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.18,
+   "secs": 1.5,
+   "mean": 0.1719
+  },
+  "FXP_TRUCHET": {
+   "label": "Truchet",
+   "made": "2026-11-13 02:44",
+   "apply_s": 0.18,
+   "secs": 1.8,
+   "mean": 0.1748
+  },
+  "FXP_MENGER": {
+   "label": "Menger",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.17,
+   "secs": 1.7,
+   "mean": 0.1434
+  },
+  "FXP_PYRAMID": {
+   "label": "Pyramid",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.17,
+   "secs": 1.6,
+   "mean": 0.1686
+  },
+  "FXP_GYROID": {
+   "label": "Gyroid",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.17,
+   "secs": 1.4,
+   "mean": 0.2148
+  },
+  "FXP_LOOM": {
+   "label": "Loom",
+   "made": "2026-11-12 07:48",
+   "apply_s": 0.17,
+   "secs": 1.7,
+   "mean": 0.0733
+  },
+  "FXP_X_ROOMS": {
+   "label": "Fractal Rooms",
+   "made": "2026-11-13 02:44",
+   "apply_s": 0.57,
+   "secs": 2.3,
+   "mean": 0.0621
+  },
+  "FXP_X_PORTAL": {
+   "label": "Gyroid Portal",
+   "made": "2026-11-13 02:44",
+   "apply_s": 0.46,
+   "secs": 2.5,
+   "mean": 0.275
+  },
+  "FXP_X_WINDOW": {
+   "label": "Julia Window",
+   "made": "2026-11-13 02:44",
+   "apply_s": 0.45,
+   "secs": 2.3,
+   "mean": 0.264
+  },
+  "FXP_X_CRYSTAL": {
+   "label": "Crystal Whorl",
+   "made": "2026-11-13 02:44",
+   "apply_s": 0.42,
+   "secs": 4.6,
+   "mean": 0.2333
+  },
+  "FXP_X_HOLE": {
+   "label": "Black Hole Hall",
+   "made": "2026-11-13 02:44",
+   "apply_s": 0.39,
+   "secs": 2.2,
+   "mean": 0.226
+  },
+  "FXP_SIM_CRYO_TUBE": {
+   "label": "Cryo Tube",
+   "made": "2026-11-13 02:45",
+   "apply_s": 33.47,
+   "secs": 65.0,
+   "mean": 0.1471
+  },
+  "FXP_SIM_DRY_ICE": {
+   "label": "Dry Ice / Mist",
+   "made": "2026-11-13 02:45",
+   "apply_s": 21.5,
+   "secs": 24.9,
+   "mean": 0.1222
+  },
+  "FXP_SIM_MELT": {
+   "label": "Melt",
+   "made": "2026-11-13 02:46",
+   "apply_s": 55.44,
+   "secs": 68.4,
+   "mean": 0.491
+  },
+  "FXP_SIM_SMOKE_FILL": {
+   "label": "Fill a Shape with Smoke",
+   "made": "2026-11-13 02:47",
+   "apply_s": 18.98,
+   "secs": 47.9,
+   "mean": 0.1278
+  },
+  "FXP_SIM_SPOOKY_SMOKE": {
+   "label": "Spooky Smoke",
+   "made": "2026-11-13 02:49",
+   "apply_s": 73.11,
+   "secs": 93.2,
+   "mean": 0.0453
+  },
+  "FXP_SIM_STEAM": {
+   "label": "Coffee Steam",
+   "made": "2026-11-13 02:50",
+   "apply_s": 53.39,
+   "secs": 71.4,
+   "mean": 0.1235
+  },
+  "FXP_FU_VEIL": {
+   "label": "Veil",
+   "made": "2026-11-17 18:46",
+   "apply_s": 0.5,
+   "secs": 2.1,
+   "mean": 0.0883
+  },
+  "FXP_FU_HALO": {
+   "label": "Halo",
+   "made": "2026-11-17 18:46",
+   "apply_s": 0.07,
+   "secs": 1.5,
+   "mean": 0.1024
+  },
+  "FXP_FU_BLOCKS": {
+   "label": "Blocks",
+   "made": "2026-11-17 18:46",
+   "apply_s": 0.07,
+   "secs": 1.6,
+   "mean": 0.1981
+  },
+  "FXP_FU_PRISM": {
+   "label": "Prism",
+   "made": "2026-11-17 18:46",
+   "apply_s": 0.07,
+   "secs": 1.7,
+   "mean": 0.1973
+  },
+  "FXP_FU_TRAPS": {
+   "label": "Traps",
+   "made": "2026-11-17 18:46",
+   "apply_s": 0.07,
+   "secs": 1.7,
+   "mean": 0.1105
+  },
+  "FXP_FU_PAPERCUT": {
+   "label": "Papercut",
+   "made": "2026-11-17 18:46",
+   "apply_s": 0.07,
+   "secs": 1.5,
+   "mean": 0.234
+  },
+  "FXP_FU_SIERRA": {
+   "label": "Sierra",
+   "made": "2026-11-17 18:46",
+   "apply_s": 0.07,
+   "secs": 1.5,
+   "mean": 0.4124
+  },
+  "FXP_FU_SEAMS": {
+   "label": "Seams",
+   "made": "2026-11-17 18:46",
+   "apply_s": 0.07,
+   "secs": 1.6,
+   "mean": 0.2459
+  },
+  "FXP_FU_QUASI": {
+   "label": "Quasi",
+   "made": "2026-11-17 21:13",
+   "apply_s": 0.5,
+   "secs": 2.5,
+   "mean": 0.264
+  },
+  "FXP_FU_MEANDER": {
+   "label": "Meander",
+   "made": "2026-11-17 18:46",
+   "apply_s": 0.07,
+   "secs": 1.7,
+   "mean": 0.1035
+  },
+  "FXP_FU_NAUTILUS": {
+   "label": "Nautilus",
+   "made": "2026-11-17 18:46",
+   "apply_s": 0.07,
+   "secs": 1.6,
+   "mean": 0.2219
+  },
+  "FXP_FU_RELIEF": {
+   "label": "Relief",
+   "made": "2026-11-17 18:46",
+   "apply_s": 0.07,
+   "secs": 1.5,
+   "mean": 0.1652
+  },
+  "FXP_FU_SATIN": {
+   "label": "Satin",
+   "made": "2026-11-17 18:46",
+   "apply_s": 0.07,
+   "secs": 1.4,
+   "mean": 0.1317
+  },
+  "FXP_FU_MEMBRANE": {
+   "label": "Membrane",
+   "made": "2026-11-17 18:46",
+   "apply_s": 0.07,
+   "secs": 1.6,
+   "mean": 0.0884
+  },
+  "FXP_FU_KNOT": {
+   "label": "Knot",
+   "made": "2026-11-17 18:46",
+   "apply_s": 0.07,
+   "secs": 1.6,
+   "mean": 0.2047
+  },
+  "FXP_FU_ROSETTE": {
+   "label": "Rosette",
+   "made": "2026-11-17 18:46",
+   "apply_s": 0.07,
+   "secs": 1.7,
+   "mean": 0.3615
+  },
+  "FXP_FU_ARGAND": {
+   "label": "Argand",
+   "made": "2026-11-17 18:46",
+   "apply_s": 0.07,
+   "secs": 1.4,
+   "mean": 0.2413
+  },
+  "FXP_FU_RHOMBS": {
+   "label": "Rhombs",
+   "made": "2026-11-17 21:13",
+   "apply_s": 0.08,
+   "secs": 1.5,
+   "mean": 0.1606
+  },
+  "FXP_FU_GUILLOCHE": {
+   "label": "Guilloche",
+   "made": "2026-11-17 18:46",
+   "apply_s": 0.07,
+   "secs": 1.4,
+   "mean": 0.2559
+  },
+  "FXP_FU_CLOISONNE": {
+   "label": "Cloisonne",
+   "made": "2026-11-17 18:46",
+   "apply_s": 0.07,
+   "secs": 2.6,
+   "mean": 0.3582
+  },
+  "FXP_FU_CUSHION": {
+   "label": "Cushion",
+   "made": "2026-11-17 18:46",
+   "apply_s": 0.07,
+   "secs": 2.4,
+   "mean": 0.1809
+  },
+  "FXP_FU_PHOSPHOR": {
+   "label": "Phosphor",
+   "made": "2026-11-17 18:46",
+   "apply_s": 0.07,
+   "secs": 1.6,
+   "mean": 0.0745
+  },
+  "FXP_FU_LEADLIGHT": {
+   "label": "Leadlight",
+   "made": "2026-11-17 18:46",
+   "apply_s": 0.07,
+   "secs": 1.6,
+   "mean": 0.2494
+  },
+  "FXP_FU_MOSAIC": {
+   "label": "Mosaic",
+   "made": "2026-11-17 18:46",
+   "apply_s": 0.07,
+   "secs": 4.5,
+   "mean": 0.3593
+  },
+  "FXP_FU_MARBLED": {
+   "label": "Marbled",
+   "made": "2026-11-17 18:46",
+   "apply_s": 0.07,
+   "secs": 2.8,
+   "mean": 0.0616
+  },
+  "FXP_FU_LACQUER": {
+   "label": "Lacquer",
+   "made": "2026-11-17 18:46",
+   "apply_s": 0.07,
+   "secs": 2.3,
+   "mean": 0.0534
+  },
+  "FXP_FU_HALFTONE": {
+   "label": "Halftone",
+   "made": "2026-11-17 18:46",
+   "apply_s": 0.07,
+   "secs": 1.6,
+   "mean": 0.2799
+  },
+  "FXP_FU_AZULEJO": {
+   "label": "Azulejo",
+   "made": "2026-11-17 18:46",
+   "apply_s": 0.08,
+   "secs": 2.4,
+   "mean": 0.2167
+  },
+  "FXP_FU_JACQUARD": {
+   "label": "Jacquard",
+   "made": "2026-11-17 18:47",
+   "apply_s": 0.07,
+   "secs": 2.1,
+   "mean": 0.2347
+  },
+  "FXP_FU_KOLAM": {
+   "label": "Kolam",
+   "made": "2026-11-17 18:47",
+   "apply_s": 0.07,
+   "secs": 2.0,
+   "mean": 0.0936
+  },
+  "MIX_VEILCORNERS": {
+   "label": "Veil Corners",
+   "made": "2026-11-17 21:13",
+   "apply_s": 3.37,
+   "secs": 6.3,
+   "mean": 0.1714
+  },
+  "MIX_BLOCKSCORNERS": {
+   "label": "Blocks Corners",
+   "made": "2026-11-18 00:16",
+   "apply_s": 4.69,
+   "secs": 7.2,
+   "mean": 0.1497
+  },
+  "MIX_NAUTILUSSTORM": {
+   "label": "Nautilus Storm",
+   "made": "2026-11-17 21:13",
+   "apply_s": 0.59,
+   "secs": 4.0,
+   "mean": 0.2193
+  },
+  "MIX_HALOSTORM": {
+   "label": "Halo Storm",
+   "made": "2026-11-17 21:13",
+   "apply_s": 0.09,
+   "secs": 2.8,
+   "mean": 0.1951
+  },
+  "MIX_LACQUERCORONA": {
+   "label": "Lacquer Corona",
+   "made": "2026-11-17 21:13",
+   "apply_s": 0.15,
+   "secs": 3.6,
+   "mean": 0.364
+  },
+  "MIX_LEADCORONA": {
+   "label": "Leadlight Corona",
+   "made": "2026-11-17 21:13",
+   "apply_s": 0.07,
+   "secs": 3.1,
+   "mean": 0.4298
+  },
+  "MIX_SIERRACANYON": {
+   "label": "Sierra Canyon",
+   "made": "2026-11-17 21:13",
+   "apply_s": 0.74,
+   "secs": 3.8,
+   "mean": 0.4567
+  },
+  "MIX_MEMBRANEWISP": {
+   "label": "Membrane Wisp",
+   "made": "2026-11-17 21:13",
+   "apply_s": 0.9,
+   "secs": 4.5,
+   "mean": 0.1995
+  },
+  "MIX_PAPERCUTHUD": {
+   "label": "Papercut HUD",
+   "made": "2026-11-17 21:13",
+   "apply_s": 0.61,
+   "secs": 4.2,
+   "mean": 0.0658
+  },
+  "MIX_CLOISONNERING": {
+   "label": "Cloisonne Ring",
+   "made": "2026-11-17 21:14",
+   "apply_s": 2.41,
+   "secs": 6.2,
+   "mean": 0.1307
+  },
+  "MIX_JACQUARDCRT": {
+   "label": "Jacquard CRT",
+   "made": "2026-11-17 21:14",
+   "apply_s": 0.12,
+   "secs": 2.2,
+   "mean": 0.1661
+  },
+  "MIX_AZULEJODITHER": {
+   "label": "Azulejo Dither",
+   "made": "2026-11-17 21:14",
+   "apply_s": 0.14,
+   "secs": 2.8,
+   "mean": 0.173
+  },
+  "MIX_ROSETTEKALEIDO": {
+   "label": "Rosette Kaleido",
+   "made": "2026-11-17 21:14",
+   "apply_s": 0.11,
+   "secs": 1.8,
+   "mean": 0.3651
+  },
+  "BL_LEADEDCORNERS": {
+   "label": "Leaded Corners",
+   "made": "2026-11-18 00:16",
+   "apply_s": 0.08,
+   "secs": 2.0,
+   "mean": 0.2259
+  },
+  "BL_DAMASKCORNERS": {
+   "label": "Damask Corners",
+   "made": "2026-11-18 00:16",
+   "apply_s": 0.03,
+   "secs": 1.9,
+   "mean": 0.4405
+  },
+  "BL_CLOISONNEHUD": {
+   "label": "Cloisonne HUD",
+   "made": "2026-11-18 00:16",
+   "apply_s": 0.65,
+   "secs": 2.5,
+   "mean": 0.1481
+  },
+  "BL_MAKIECANYON": {
+   "label": "Maki-e Canyon",
+   "made": "2026-11-18 00:16",
+   "apply_s": 0.72,
+   "secs": 2.9,
+   "mean": 0.1715
+  },
+  "BL_FILMWISP": {
+   "label": "Film Wisp",
+   "made": "2026-11-18 00:16",
+   "apply_s": 0.94,
+   "secs": 2.9,
+   "mean": 0.1434
+  },
+  "BL_PAPERCANYON": {
+   "label": "Paper Canyon",
+   "made": "2026-11-18 00:16",
+   "apply_s": 0.03,
+   "secs": 2.1,
+   "mean": 0.1815
+  },
+  "BL_HOPFCORONA": {
+   "label": "Hopf Corona",
+   "made": "2026-11-18 00:16",
+   "apply_s": 0.12,
+   "secs": 2.4,
+   "mean": 0.167
+  },
+  "BL_GUILLOCHECORE": {
+   "label": "Guilloche Core",
+   "made": "2026-11-18 00:17",
+   "apply_s": 2.73,
+   "secs": 6.9,
+   "mean": 0.1903
+  },
+  "BL_AZULEJOCORNERS": {
+   "label": "Azulejo Corners",
+   "made": "2026-11-18 00:17",
+   "apply_s": 0.12,
+   "secs": 3.2,
+   "mean": 0.3268
+  },
+  "BL_NAUTILUSRINGS": {
+   "label": "Nautilus Rings",
+   "made": "2026-11-18 00:17",
+   "apply_s": 0.01,
+   "secs": 2.3,
+   "mean": 0.1322
+  },
+  "SM_STEREOWINGS": {
+   "label": "Stereo Wings",
+   "made": "2026-11-18 13:56",
+   "apply_s": 0.33,
+   "secs": 2.2,
+   "mean": 0.152
+  },
+  "SM_FERROBASS": {
+   "label": "Ferro Bass",
+   "made": "2026-11-18 16:59",
+   "apply_s": 0.55,
+   "secs": 2.6,
+   "mean": 0.1904
+  },
+  "SM_STEMRIVER": {
+   "label": "Stem River",
+   "made": "2026-11-18 20:59",
+   "apply_s": 12.29,
+   "secs": 14.5,
+   "mean": 0.3768
+  },
+  "SM_VOICEBRUSH": {
+   "label": "Voice Brush",
+   "made": "2026-11-18 16:59",
+   "apply_s": 2.15,
+   "secs": 3.9,
+   "mean": 0.3743
+  },
+  "SM_SOUNDKNOTS": {
+   "label": "Sound Knots",
+   "made": "2026-11-18 16:59",
+   "apply_s": 3.16,
+   "secs": 4.4,
+   "mean": 0.0664
+  },
+  "SM_KICKSUNFLOWER": {
+   "label": "Kick Sunflower",
+   "made": "2026-11-18 16:59",
+   "apply_s": 0.27,
+   "secs": 1.9,
+   "mean": 0.0555
+  },
+  "SM_STEPCITYCORNERS": {
+   "label": "Step City Corners",
+   "made": "2026-11-18 16:59",
+   "apply_s": 1.09,
+   "secs": 3.4,
+   "mean": 0.3966
+  },
+  "SM_SUMIPAPER": {
+   "label": "Suminagashi Paper",
+   "made": "2026-11-18 16:59",
+   "apply_s": 5.75,
+   "secs": 7.8,
+   "mean": 0.406
+  },
+  "SM_MORPHOWINGS": {
+   "label": "Morpho Wings",
+   "made": "2026-11-18 17:00",
+   "apply_s": 0.29,
+   "secs": 1.9,
+   "mean": 0.107
+  },
+  "SM_STEMTUNNEL": {
+   "label": "Stem Tunnel",
+   "made": "2026-11-18 17:00",
+   "apply_s": 3.01,
+   "secs": 5.0,
+   "mean": 0.1443
+  },
+  "SM_CHLADNIPLATE": {
+   "label": "Chladni Plate",
+   "made": "2026-11-18 20:59",
+   "apply_s": 3.82,
+   "secs": 6.6,
+   "mean": 0.0358
+  },
+  "SM_TESLACOIL": {
+   "label": "Tesla Coil",
+   "made": "2026-11-18 20:59",
+   "apply_s": 0.44,
+   "secs": 2.1,
+   "mean": 0.0545
+  },
+  "SM_EVENTHORIZON": {
+   "label": "Accretion Disc",
+   "made": "2026-11-19 01:11",
+   "apply_s": 0.23,
+   "secs": 2.0,
+   "mean": 0.166
+  },
+  "SM_KINETICRAIN": {
+   "label": "Kinetic Rain",
+   "made": "2026-11-18 20:59",
+   "apply_s": 0.48,
+   "secs": 2.2,
+   "mean": 0.1499
+  },
+  "SM_WAVETUNNEL": {
+   "label": "Wave Tunnel",
+   "made": "2026-11-18 20:59",
+   "apply_s": 4.44,
+   "secs": 5.8,
+   "mean": 0.2234
+  },
+  "SM_LASERKNOTS": {
+   "label": "Laser Knots",
+   "made": "2026-11-18 20:59",
+   "apply_s": 5.5,
+   "secs": 6.9,
+   "mean": 0.2476
+  },
+  "SM_FERROSPHERE": {
+   "label": "Ferro Sphere",
+   "made": "2026-11-18 20:59",
+   "apply_s": 0.2,
+   "secs": 1.8,
+   "mean": 0.0314
+  },
+  "SM_HITGALAXY": {
+   "label": "Hit Galaxy",
+   "made": "2026-11-18 20:59",
+   "apply_s": 4.53,
+   "secs": 6.0,
+   "mean": 0.0488
+  },
+  "SM_GLASSWING": {
+   "label": "Glasswing",
+   "made": "2026-11-18 20:59",
+   "apply_s": 0.31,
+   "secs": 2.0,
+   "mean": 0.2633
+  },
+  "SM_GOLDINK": {
+   "label": "Gold Ink",
+   "made": "2026-11-18 20:59",
+   "apply_s": 6.34,
+   "secs": 8.4,
+   "mean": 0.2445
+  },
+  "SM_PENDULUMWAVE": {
+   "label": "Pendulum Wave",
+   "made": "2026-11-19 15:39",
+   "apply_s": 0.71,
+   "secs": 2.4,
+   "mean": 0.0791
+  },
+  "SM_PIPEDREAM": {
+   "label": "Pipe Dream",
+   "made": "2026-11-19 01:11",
+   "apply_s": 4.29,
+   "secs": 7.0,
+   "mean": 0.0629
+  },
+  "SM_BEATCUBE": {
+   "label": "Beat Cube",
+   "made": "2026-11-19 15:39",
+   "apply_s": 4.92,
+   "secs": 6.7,
+   "mean": 0.1075
+  },
+  "SM_SPEAKERWALL": {
+   "label": "Speaker Wall",
+   "made": "2026-11-19 01:11",
+   "apply_s": 1.15,
+   "secs": 4.3,
+   "mean": 0.0563
+  },
+  "SM_BEATLASERS": {
+   "label": "Beat Lasers",
+   "made": "2026-11-19 01:12",
+   "apply_s": 7.11,
+   "secs": 8.9,
+   "mean": 0.0969
+  },
+  "SM_KNOTTURNS": {
+   "label": "Knot Turns",
+   "made": "2026-11-19 01:12",
+   "apply_s": 0.01,
+   "secs": 1.8,
+   "mean": 0.1985
+  },
+  "SM_PULSESPHERE": {
+   "label": "Pulse Sphere",
+   "made": "2026-11-19 01:12",
+   "apply_s": 0.34,
+   "secs": 2.8,
+   "mean": 0.0323
+  },
+  "SM_CLOCKSPHERE": {
+   "label": "Clock Sphere",
+   "made": "2026-11-19 01:12",
+   "apply_s": 0.02,
+   "secs": 2.3,
+   "mean": 0.0313
+  },
+  "SM_FLIPWALL": {
+   "label": "Flip Dots",
+   "made": "2026-11-19 15:40",
+   "apply_s": 3.15,
+   "secs": 4.9,
+   "mean": 0.0838
+  },
+  "SM_RIPPLETANK": {
+   "label": "Ripple Tank",
+   "made": "2026-11-19 15:40",
+   "apply_s": 5.52,
+   "secs": 7.6,
+   "mean": 0.123
+  },
+  "SM_HARMONOGRAPH": {
+   "label": "Harmonograph",
+   "made": "2026-11-19 15:40",
+   "apply_s": 0.67,
+   "secs": 1.8,
+   "mean": 0.0335
+  },
+  "SM_IRISWALL": {
+   "label": "Iris Wall",
+   "made": "2026-11-20 14:57",
+   "apply_s": 1.78,
+   "secs": 4.2,
+   "mean": 0.0636
+  },
+  "SM_GIMBAL": {
+   "label": "Gimbal",
+   "made": "2026-11-19 20:47",
+   "apply_s": 8.08,
+   "secs": 10.7,
+   "mean": 0.1246
+  },
+  "SM_CLOCKWORK": {
+   "label": "Clockwork",
+   "made": "2026-11-19 20:47",
+   "apply_s": 4.53,
+   "secs": 7.0,
+   "mean": 0.0291
+  },
+  "SM_PRESSLINE": {
+   "label": "Press Line",
+   "made": "2026-11-20 14:58",
+   "apply_s": 9.57,
+   "secs": 12.2,
+   "mean": 0.0678
+  },
+  "SM_STRANDBEEST": {
+   "label": "Strandbeest",
+   "made": "2026-11-19 20:48",
+   "apply_s": 7.38,
+   "secs": 9.4,
+   "mean": 0.1637
+  },
+  "SM_MUSICBOX": {
+   "label": "Music Box",
+   "made": "2026-11-19 20:48",
+   "apply_s": 2.3,
+   "secs": 4.3,
+   "mean": 0.0768
+  },
+  "SM_WAVEMACHINE": {
+   "label": "Wave Machine",
+   "made": "2026-11-19 20:48",
+   "apply_s": 5.95,
+   "secs": 7.9,
+   "mean": 0.0401
+  },
+  "SM_HARMONOBAR": {
+   "label": "Harmonograph One Bar",
+   "made": "2026-11-19 20:48",
+   "apply_s": 0.81,
+   "secs": 1.9,
+   "mean": 0.0053
+  },
+  "SM_HARMONO2BAR": {
+   "label": "Harmonograph Two Bars",
+   "made": "2026-11-19 20:48",
+   "apply_s": 0.01,
+   "secs": 1.1,
+   "mean": 0.036
+  },
+  "MD_CUBEWAVE": {
+   "label": "Cube Wave",
+   "made": "2026-11-20 14:58",
+   "apply_s": 1.32,
+   "secs": 3.4,
+   "mean": 0.3784
+  },
+  "MD_TWISTTUNNEL": {
+   "label": "Twist Tunnel",
+   "made": "2026-11-20 14:58",
+   "apply_s": 0.03,
+   "secs": 1.6,
+   "mean": 0.4707
+  },
+  "MD_PHASERINGS": {
+   "label": "Phase Rings",
+   "made": "2026-11-20 14:58",
+   "apply_s": 0.02,
+   "secs": 1.4,
+   "mean": 0.0863
+  },
+  "MD_TILETURN": {
+   "label": "Tile Turn",
+   "made": "2026-11-20 14:58",
+   "apply_s": 0.02,
+   "secs": 2.0,
+   "mean": 0.2418
+  },
+  "MD_PLASMALINES": {
+   "label": "Plasma Lines",
+   "made": "2026-11-20 14:58",
+   "apply_s": 0.31,
+   "secs": 1.5,
+   "mean": 0.4509
+  },
+  "MD_MOIRE": {
+   "label": "Moire",
+   "made": "2026-11-20 14:58",
+   "apply_s": 0.04,
+   "secs": 1.2,
+   "mean": 0.3483
+  },
+  "MD_VIDEOSYNTH": {
+   "label": "Video Synth",
+   "made": "2026-11-20 14:58",
+   "apply_s": 0.05,
+   "secs": 1.2,
+   "mean": 0.5674
+  },
+  "MD_RASTERBARS": {
+   "label": "Raster Bars",
+   "made": "2026-11-20 14:58",
+   "apply_s": 0.28,
+   "secs": 1.5,
+   "mean": 0.287
+  },
+  "MD_MOSHCORNERS": {
+   "label": "Moshed Corners",
+   "made": "2026-11-20 14:58",
+   "apply_s": 5.42,
+   "secs": 8.1,
+   "mean": 0.1012
+  },
+  "MD_SORTEDCORONA": {
+   "label": "Sorted Corona",
+   "made": "2026-11-20 14:58",
+   "apply_s": 0.37,
+   "secs": 2.3,
+   "mean": 0.4822
+  },
+  "MD_EINKHARMONO": {
+   "label": "E-Ink Harmonograph",
+   "made": "2026-11-20 14:58",
+   "apply_s": 0.98,
+   "secs": 2.9,
+   "mean": 0.8625
+  },
+  "MD_SPECTRUMTUBE": {
+   "label": "Spectrum Tube",
+   "made": "2026-11-20 17:38",
+   "apply_s": 1.68,
+   "secs": 3.4,
+   "mean": 0.2452
+  },
+  "MD_SPECTROGRAM": {
+   "label": "Spectrogram",
+   "made": "2026-11-20 17:38",
+   "apply_s": 0.02,
+   "secs": 1.5,
+   "mean": 0.3517
+  },
+  "MD_WAVEDOTS": {
+   "label": "Wave Dots",
+   "made": "2026-11-20 17:38",
+   "apply_s": 0.02,
+   "secs": 1.5,
+   "mean": 0.1705
+  },
+  "MD_HEXTWIST": {
+   "label": "Hex Twist",
+   "made": "2026-11-20 17:38",
+   "apply_s": 0.02,
+   "secs": 1.4,
+   "mean": 0.3586
+  },
+  "MD_POLARTUNNEL": {
+   "label": "Polar Tunnel",
+   "made": "2026-11-20 17:38",
+   "apply_s": 0.29,
+   "secs": 1.4,
+   "mean": 0.1887
+  },
+  "MD_METABALLS": {
+   "label": "Metaball Lines",
+   "made": "2026-11-20 17:38",
+   "apply_s": 0.16,
+   "secs": 1.3,
+   "mean": 0.2009
+  },
+  "MD_KALEIDOFRACTAL": {
+   "label": "Kaleido Fractal",
+   "made": "2026-11-20 17:38",
+   "apply_s": 0.13,
+   "secs": 1.3,
+   "mean": 0.2865
+  },
+  "MD_MATRIXRAIN": {
+   "label": "Matrix Rain",
+   "made": "2026-11-20 17:38",
+   "apply_s": 0.06,
+   "secs": 1.2,
+   "mean": 0.0936
+  },
+  "MD_SORTEDSTORM": {
+   "label": "Sorted Storm",
+   "made": "2026-11-20 17:39",
+   "apply_s": 0.77,
+   "secs": 2.8,
+   "mean": 0.1444
+  },
+  "MD_SORTEDTWIST": {
+   "label": "Sorted Twist",
+   "made": "2026-11-20 17:39",
+   "apply_s": 0.27,
+   "secs": 1.7,
+   "mean": 0.5104
+  },
+  "MD_MOSHCANYON": {
+   "label": "Moshed Canyon",
+   "made": "2026-11-20 17:39",
+   "apply_s": 3.53,
+   "secs": 5.9,
+   "mean": 0.2276
+  },
+  "MD_CRUSHEDWISP": {
+   "label": "Crushed Wisp",
+   "made": "2026-11-20 17:39",
+   "apply_s": 0.87,
+   "secs": 3.6,
+   "mean": 0.1369
+  },
+  "MD_RADARSWEEP": {
+   "label": "Radar Sweep",
+   "made": "2026-11-20 21:02",
+   "apply_s": 0.47,
+   "secs": 1.9,
+   "mean": 0.0705
+  },
+  "MD_LISSAJOUS": {
+   "label": "Lissajous Scope",
+   "made": "2026-11-20 21:02",
+   "apply_s": 0.33,
+   "secs": 1.7,
+   "mean": 0.1818
+  },
+  "MD_CIRCUITTRACES": {
+   "label": "Circuit Traces",
+   "made": "2026-11-20 21:02",
+   "apply_s": 0.27,
+   "secs": 1.6,
+   "mean": 0.0768
+  },
+  "MD_HEXHUD": {
+   "label": "Hex HUD",
+   "made": "2026-11-20 21:02",
+   "apply_s": 0.14,
+   "secs": 1.4,
+   "mean": 0.2567
+  },
+  "MD_DATAWALL": {
+   "label": "Data Wall",
+   "made": "2026-11-20 21:02",
+   "apply_s": 0.89,
+   "secs": 2.1,
+   "mean": 0.208
+  },
+  "MD_WARPGRID": {
+   "label": "Warp Grid",
+   "made": "2026-11-20 21:02",
+   "apply_s": 0.3,
+   "secs": 1.5,
+   "mean": 0.0641
+  },
+  "MD_PULSARRIDGES": {
+   "label": "Pulsar Ridges",
+   "made": "2026-11-21 12:58",
+   "apply_s": 3.1,
+   "secs": 4.8,
+   "mean": 0.2181
+  },
+  "MD_LINETUNNEL": {
+   "label": "Line Tunnel",
+   "made": "2026-11-20 21:02",
+   "apply_s": 0.02,
+   "secs": 1.5,
+   "mean": 0.3098
+  },
+  "MD_SONARRINGS": {
+   "label": "Sonar Rings",
+   "made": "2026-11-21 12:58",
+   "apply_s": 0.03,
+   "secs": 1.4,
+   "mean": 0.131
+  },
+  "MD_ROLLINGHUD": {
+   "label": "Rolling HUD",
+   "made": "2026-11-20 21:03",
+   "apply_s": 0.7,
+   "secs": 4.3,
+   "mean": 0.0489
+  },
+  "MD_RISINGCORE": {
+   "label": "Rising Core",
+   "made": "2026-11-20 21:03",
+   "apply_s": 3.12,
+   "secs": 6.3,
+   "mean": 0.2237
+  },
+  "MD_MOSHEDWAVE": {
+   "label": "Moshed Wave",
+   "made": "2026-11-20 21:03",
+   "apply_s": 0.37,
+   "secs": 3.3,
+   "mean": 0.3819
+  },
+  "MD_WATERFALL": {
+   "label": "Signal Waterfall",
+   "made": "2026-11-21 12:58",
+   "apply_s": 0.85,
+   "secs": 2.2,
+   "mean": 0.3152
+  },
+  "MD_STRIPCHART": {
+   "label": "Strip Chart",
+   "made": "2026-11-21 12:58",
+   "apply_s": 1.52,
+   "secs": 3.0,
+   "mean": 0.1507
+  },
+  "MD_COLLIDER": {
+   "label": "Collider",
+   "made": "2026-11-21 12:58",
+   "apply_s": 1.36,
+   "secs": 2.8,
+   "mean": 0.039
+  },
+  "MD_CONSTELLATION": {
+   "label": "Constellation",
+   "made": "2026-11-21 12:58",
+   "apply_s": 1.81,
+   "secs": 3.2,
+   "mean": 0.0224
+  },
+  "MD_TERMINAL": {
+   "label": "Terminal",
+   "made": "2026-11-21 12:58",
+   "apply_s": 0.87,
+   "secs": 2.6,
+   "mean": 0.1617
+  },
+  "MD_EYEDIAGRAM": {
+   "label": "Eye Diagram",
+   "made": "2026-11-21 12:58",
+   "apply_s": 2.77,
+   "secs": 4.6,
+   "mean": 0.042
+  },
+  "MD_WIRETERRAIN": {
+   "label": "Wire Terrain",
+   "made": "2026-11-21 12:58",
+   "apply_s": 0.02,
+   "secs": 2.0,
+   "mean": 0.1814
+  },
+  "MD_WIRETUNNEL": {
+   "label": "Wire Tunnel",
+   "made": "2026-11-21 12:58",
+   "apply_s": 0.03,
+   "secs": 1.8,
+   "mean": 0.4322
+  },
+  "MD_POLARWEB": {
+   "label": "Polar Web",
+   "made": "2026-11-21 12:58",
+   "apply_s": 0.03,
+   "secs": 1.8,
+   "mean": 0.1724
+  },
+  "MD_HOLOTUNNEL": {
+   "label": "Holo Tunnel",
+   "made": "2026-11-21 12:58",
+   "apply_s": 0.06,
+   "secs": 2.4,
+   "mean": 0.2881
+  },
+  "MD_SORTEDTRACES": {
+   "label": "Sorted Traces",
+   "made": "2026-11-21 12:58",
+   "apply_s": 0.7,
+   "secs": 2.5,
+   "mean": 0.2118
+  },
+  "MD_STATICPANELS": {
+   "label": "Static Panels",
+   "made": "2026-11-21 12:58",
+   "apply_s": 4.68,
+   "secs": 7.3,
+   "mean": 0.2618
+  },
+  "MD_FRACTALFLAME": {
+   "label": "Fractal Flame",
+   "made": "2026-11-26 23:11",
+   "apply_s": 0.4,
+   "secs": 3.1,
+   "mean": 0.0387
+  },
+  "MD_CLIFFORDDUST": {
+   "label": "Clifford Dust",
+   "made": "2026-11-26 23:11",
+   "apply_s": 0.01,
+   "secs": 2.1,
+   "mean": 0.1533
+  },
+  "MD_JULIADUST": {
+   "label": "Julia Dust",
+   "made": "2026-11-26 23:11",
+   "apply_s": 0.01,
+   "secs": 1.8,
+   "mean": 0.059
+  },
+  "MD_LIFEBAR": {
+   "label": "Life Bar",
+   "made": "2026-11-26 23:11",
+   "apply_s": 1.55,
+   "secs": 3.8,
+   "mean": 0.1081
+  },
+  "MD_BRAINSTORM": {
+   "label": "Brain Storm",
+   "made": "2026-11-26 23:11",
+   "apply_s": 0.01,
+   "secs": 1.9,
+   "mean": 0.095
+  },
+  "MD_RULE30": {
+   "label": "Rule 30",
+   "made": "2026-11-26 23:11",
+   "apply_s": 0.01,
+   "secs": 2.2,
+   "mean": 0.3398
+  },
+  "MD_TWISTER": {
+   "label": "Twister",
+   "made": "2026-11-26 23:11",
+   "apply_s": 1.36,
+   "secs": 3.1,
+   "mean": 0.1649
+  },
+  "MD_VECTORMON": {
+   "label": "Vector Monitor",
+   "made": "2026-11-26 23:11",
+   "apply_s": 1.28,
+   "secs": 3.9,
+   "mean": 0.0553
+  },
+  "MD_ARROWFIELD": {
+   "label": "Arrow Field",
+   "made": "2026-11-26 23:11",
+   "apply_s": 0.23,
+   "secs": 2.3,
+   "mean": 0.0503
+  },
+  "MD_SLIPTRACES": {
+   "label": "Slipped Traces",
+   "made": "2026-11-26 23:11",
+   "apply_s": 0.31,
+   "secs": 3.0,
+   "mean": 0.0917
+  },
+  "MD_ECHOHEX": {
+   "label": "Echo Hex",
+   "made": "2026-11-26 23:11",
+   "apply_s": 0.17,
+   "secs": 1.6,
+   "mean": 0.2352
+  },
+  "MD_SPIRALRADAR": {
+   "label": "Spiral Radar",
+   "made": "2026-11-26 23:11",
+   "apply_s": 0.36,
+   "secs": 1.7,
+   "mean": 0.0741
+  }
+ },
+ "looks": {
+  "RIBBONS": {
+   "label": "Waveform Ribbons",
+   "made": "2026-11-07 22:45",
+   "apply_s": 0.0,
+   "secs": 2.6,
+   "mean": 0.0153
+  },
+  "TUNNEL": {
+   "label": "Waveform Tunnel",
+   "made": "2026-11-07 22:45",
+   "apply_s": 0.0,
+   "secs": 1.8,
+   "mean": 0.0273
+  },
+  "SCOPE": {
+   "label": "Oscilloscope",
+   "made": "2026-11-07 22:45",
+   "apply_s": 0.0,
+   "secs": 1.6,
+   "mean": 0.0226
+  },
+  "LINES": {
+   "label": "Spectrum Lines",
+   "made": "2026-11-07 22:45",
+   "apply_s": 0.0,
+   "secs": 2.0,
+   "mean": 0.0773
+  },
+  "CITY": {
+   "label": "Bar City",
+   "made": "2026-11-07 22:45",
+   "apply_s": 0.0,
+   "secs": 1.7,
+   "mean": 0.1113
+  },
+  "ORB": {
+   "label": "Ring + Orb",
+   "made": "2026-11-07 22:45",
+   "apply_s": 0.0,
+   "secs": 1.6,
+   "mean": 0.0958
+  },
+  "STEMS": {
+   "label": "Stem Stack",
+   "made": "2026-11-07 22:45",
+   "apply_s": 0.01,
+   "secs": 1.7,
+   "mean": 0.0222
+  },
+  "SPIRAL": {
+   "label": "Waveform Spiral",
+   "made": "2026-11-07 22:45",
+   "apply_s": 0.0,
+   "secs": 1.9,
+   "mean": 0.0446
+  },
+  "WALL": {
+   "label": "Waveform Wall",
+   "made": "2026-11-07 22:45",
+   "apply_s": 0.0,
+   "secs": 1.7,
+   "mean": 0.0142
+  },
+  "PULSE": {
+   "label": "Pulse Rings",
+   "made": "2026-11-07 22:45",
+   "apply_s": 0.0,
+   "secs": 1.7,
+   "mean": 0.0212
+  },
+  "TERRAIN": {
+   "label": "Spectrum Terrain",
+   "made": "2026-11-07 22:45",
+   "apply_s": 0.0,
+   "secs": 1.5,
+   "mean": 0.0101
+  },
+  "HALO": {
+   "label": "Halo",
+   "made": "2026-11-07 22:45",
+   "apply_s": 0.0,
+   "secs": 1.6,
+   "mean": 0.0334
+  },
+  "STEREO": {
+   "label": "Stereo Field",
+   "made": "2026-11-07 22:45",
+   "apply_s": 0.0,
+   "secs": 1.6,
+   "mean": 0.0334
+  },
+  "DUO": {
+   "label": "Drums & Bass",
+   "made": "2026-11-07 22:45",
+   "apply_s": 0.0,
+   "secs": 1.7,
+   "mean": 0.0696
+  },
+  "EQ": {
+   "label": "Equalizer",
+   "made": "2026-11-07 22:45",
+   "apply_s": 0.0,
+   "secs": 1.5,
+   "mean": 0.0491
+  },
+  "TOWER": {
+   "label": "Ring Tower",
+   "made": "2026-11-07 22:45",
+   "apply_s": 0.0,
+   "secs": 1.7,
+   "mean": 0.0033
+  },
+  "SPEC_TUNNEL": {
+   "label": "Spectrum Tunnel",
+   "made": "2026-11-07 22:45",
+   "apply_s": 0.0,
+   "secs": 1.6,
+   "mean": 0.0285
+  },
+  "PLANET": {
+   "label": "Planet Rings",
+   "made": "2026-11-07 22:45",
+   "apply_s": 0.0,
+   "secs": 1.6,
+   "mean": 0.0477
+  },
+  "EKG": {
+   "label": "Heartbeat",
+   "made": "2026-11-07 22:46",
+   "apply_s": 0.0,
+   "secs": 1.6,
+   "mean": 0.0173
+  },
+  "LISSAJOUS": {
+   "label": "Lissajous",
+   "made": "2026-11-07 22:46",
+   "apply_s": 0.0,
+   "secs": 1.7,
+   "mean": 0.029
+  },
+  "STEM_RINGS": {
+   "label": "Stem Rings",
+   "made": "2026-11-07 22:46",
+   "apply_s": 0.01,
+   "secs": 1.7,
+   "mean": 0.0304
+  },
+  "CURTAIN": {
+   "label": "Spectrum Wall",
+   "made": "2026-11-07 22:46",
+   "apply_s": 0.0,
+   "secs": 1.6,
+   "mean": 0.0545
+  },
+  "CROSS": {
+   "label": "Crossfire",
+   "made": "2026-11-07 22:46",
+   "apply_s": 0.0,
+   "secs": 1.8,
+   "mean": 0.0404
+  },
+  "HOLO_STACK": {
+   "label": "Hologram Stack",
+   "made": "2026-11-07 22:46",
+   "apply_s": 0.01,
+   "secs": 5.3,
+   "mean": 0.0122
+  },
+  "COMETS": {
+   "label": "Comet Rings",
+   "made": "2026-11-07 22:46",
+   "apply_s": 0.05,
+   "secs": 1.7,
+   "mean": 0.0315
+  },
+  "RIPPLES": {
+   "label": "Ripple Cells",
+   "made": "2026-11-07 22:46",
+   "apply_s": 0.1,
+   "secs": 1.6,
+   "mean": 0.0437
+  },
+  "OPART": {
+   "label": "Op-Art Ring",
+   "made": "2026-11-07 22:46",
+   "apply_s": 0.04,
+   "secs": 1.6,
+   "mean": 0.1026
+  },
+  "CRACKLE_RING": {
+   "label": "Crackle Ring",
+   "made": "2026-11-07 22:46",
+   "apply_s": 0.58,
+   "secs": 3.0,
+   "mean": 0.0358
+  },
+  "SPIKY_BALL": {
+   "label": "Spiky Ball",
+   "made": "2026-11-07 22:46",
+   "apply_s": 0.17,
+   "secs": 3.1,
+   "mean": 0.1179
+  },
+  "RING_CASCADE": {
+   "label": "Ring Cascade",
+   "made": "2026-11-07 22:46",
+   "apply_s": 0.14,
+   "secs": 1.9,
+   "mean": 0.0258
+  },
+  "NETWORK_SPHERE": {
+   "label": "Network Sphere",
+   "made": "2026-11-07 22:46",
+   "apply_s": 0.17,
+   "secs": 1.7,
+   "mean": 0.0439
+  },
+  "CIRCUIT_BOARD": {
+   "label": "Circuit Board",
+   "made": "2026-11-07 22:46",
+   "apply_s": 2.19,
+   "secs": 4.3,
+   "mean": 0.1191
+  },
+  "CORE_RING": {
+   "label": "Core Ring",
+   "made": "2026-11-07 22:46",
+   "apply_s": 0.01,
+   "secs": 2.2,
+   "mean": 0.0814
+  },
+  "GLITCH_PANELS": {
+   "label": "Glitch Panels",
+   "made": "2026-11-07 22:46",
+   "apply_s": 2.69,
+   "secs": 4.6,
+   "mean": 0.2387
+  },
+  "GLITCH_GRID": {
+   "label": "Glitch Grid",
+   "made": "2026-11-07 22:46",
+   "apply_s": 0.0,
+   "secs": 1.8,
+   "mean": 0.1653
+  },
+  "GLITCH_WALL": {
+   "label": "Glitch Wall",
+   "made": "2026-11-07 22:46",
+   "apply_s": 0.0,
+   "secs": 1.8,
+   "mean": 0.1478
+  },
+  "GLITCH_TUNNEL": {
+   "label": "Glitch Tunnel",
+   "made": "2026-11-07 22:46",
+   "apply_s": 0.0,
+   "secs": 1.9,
+   "mean": 0.2102
+  },
+  "VORTEX_STRANDS": {
+   "label": "Vortex Strands",
+   "made": "2026-11-07 22:46",
+   "apply_s": 0.58,
+   "secs": 5.6,
+   "mean": 0.0905
+  },
+  "PLASMA_ORB": {
+   "label": "Plasma Orb",
+   "made": "2026-11-07 22:46",
+   "apply_s": 0.54,
+   "secs": 3.7,
+   "mean": 0.0642
+  },
+  "CORE_BLOOM": {
+   "label": "Core Bloom",
+   "made": "2026-11-07 22:47",
+   "apply_s": 0.16,
+   "secs": 6.1,
+   "mean": 0.0166
+  },
+  "LATTICE_TUNNEL": {
+   "label": "Lattice Tunnel",
+   "made": "2026-11-07 22:47",
+   "apply_s": 0.54,
+   "secs": 2.6,
+   "mean": 0.0477
+  },
+  "STREAK_TUNNEL": {
+   "label": "Streak Tunnel",
+   "made": "2026-11-07 22:47",
+   "apply_s": 0.39,
+   "secs": 2.5,
+   "mean": 0.0888
+  },
+  "HYPERSPACE": {
+   "label": "Hyperspace",
+   "made": "2026-11-07 22:47",
+   "apply_s": 0.49,
+   "secs": 2.3,
+   "mean": 0.1021
+  },
+  "GREEBLE_TUBE": {
+   "label": "Greeble Tube",
+   "made": "2026-11-07 22:47",
+   "apply_s": 1.68,
+   "secs": 3.8,
+   "mean": 0.0631
+  },
+  "RING_TUNNEL": {
+   "label": "Ring Tunnel",
+   "made": "2026-11-07 22:47",
+   "apply_s": 0.63,
+   "secs": 2.5,
+   "mean": 0.1549
+  },
+  "HEX_TUNNEL": {
+   "label": "Hex Tunnel",
+   "made": "2026-11-07 22:47",
+   "apply_s": 0.52,
+   "secs": 2.9,
+   "mean": 0.0906
+  },
+  "DATA_BLOOM": {
+   "label": "Data Bloom",
+   "made": "2026-11-07 22:47",
+   "apply_s": 0.78,
+   "secs": 3.5,
+   "mean": 0.0472
+  },
+  "HUD_TUNNEL": {
+   "label": "HUD Tunnel",
+   "made": "2026-11-07 22:47",
+   "apply_s": 0.4,
+   "secs": 2.9,
+   "mean": 0.0746
+  },
+  "CABLE_BUNDLE": {
+   "label": "Cable Bundle",
+   "made": "2026-11-07 22:47",
+   "apply_s": 0.54,
+   "secs": 3.3,
+   "mean": 0.1322
+  },
+  "HOLO_TERRAIN": {
+   "label": "Isoline Terrain",
+   "made": "2026-11-07 22:47",
+   "apply_s": 0.64,
+   "secs": 4.3,
+   "mean": 0.1617
+  },
+  "WAVY_TILES": {
+   "label": "Wavy Tiles",
+   "made": "2026-11-07 22:47",
+   "apply_s": 0.29,
+   "secs": 2.2,
+   "mean": 0.0571
+  },
+  "ISO_TUNNEL": {
+   "label": "Isoline Tunnel",
+   "made": "2026-11-07 22:47",
+   "apply_s": 0.03,
+   "secs": 3.1,
+   "mean": 0.1608
+  },
+  "ASCII": {
+   "label": "ASCII Spectrum",
+   "made": "2026-11-07 22:47",
+   "apply_s": 0.11,
+   "secs": 1.7,
+   "mean": 0.0374
+  },
+  "NUMBERS": {
+   "label": "Number Field",
+   "made": "2026-11-07 22:47",
+   "apply_s": 0.01,
+   "secs": 1.7,
+   "mean": 0.0603
+  },
+  "ASCII_TUNNEL": {
+   "label": "ASCII Tunnel",
+   "made": "2026-11-07 22:47",
+   "apply_s": 0.13,
+   "secs": 1.7,
+   "mean": 0.017
+  },
+  "MANDALA": {
+   "label": "Spiral Mandala",
+   "made": "2026-11-07 22:47",
+   "apply_s": 0.11,
+   "secs": 1.6,
+   "mean": 0.0413
+  },
+  "LANTERN": {
+   "label": "Shell Lantern",
+   "made": "2026-11-07 22:47",
+   "apply_s": 0.18,
+   "secs": 1.9,
+   "mean": 0.0267
+  },
+  "MENGER_LANTERN": {
+   "label": "Menger Lantern",
+   "made": "2026-11-07 22:47",
+   "apply_s": 0.57,
+   "secs": 3.0,
+   "mean": 0.0101
+  },
+  "GYROID_CORE": {
+   "label": "Gyroid Core",
+   "made": "2026-11-07 22:47",
+   "apply_s": 0.34,
+   "secs": 2.8,
+   "mean": 0.0392
+  },
+  "SIGIL": {
+   "label": "Chrome Sigil",
+   "made": "2026-11-07 22:47",
+   "apply_s": 0.18,
+   "secs": 1.7,
+   "mean": 0.0249
+  },
+  "THORN_HALO": {
+   "label": "Thorn Halo",
+   "made": "2026-11-07 22:47",
+   "apply_s": 0.06,
+   "secs": 1.6,
+   "mean": 0.0415
+  },
+  "CANDLES": {
+   "label": "Candle Choir",
+   "made": "2026-11-07 22:47",
+   "apply_s": 0.07,
+   "secs": 1.7,
+   "mean": 0.0589
+  },
+  "AURORA": {
+   "label": "Aurora",
+   "made": "2026-11-07 22:47",
+   "apply_s": 0.26,
+   "secs": 2.6,
+   "mean": 0.1186
+  },
+  "BLOOD_MOON": {
+   "label": "Blood Moon",
+   "made": "2026-11-07 22:48",
+   "apply_s": 0.12,
+   "secs": 2.4,
+   "mean": 0.0283
+  },
+  "STIPPLE": {
+   "label": "Blood Stipple",
+   "made": "2026-11-07 22:48",
+   "apply_s": 0.07,
+   "secs": 2.9,
+   "mean": 0.0343
+  },
+  "PHOSPHOR": {
+   "label": "Phosphor Scope",
+   "made": "2026-11-07 22:48",
+   "apply_s": 0.01,
+   "secs": 1.6,
+   "mean": 0.0319
+  },
+  "BEAD_RINGS": {
+   "label": "Music Rings",
+   "made": "2026-11-07 22:48",
+   "apply_s": 0.04,
+   "secs": 1.7,
+   "mean": 0.1531
+  },
+  "SPECTRUM_BLOOM": {
+   "label": "Spectrum Bloom",
+   "made": "2026-11-07 22:48",
+   "apply_s": 0.29,
+   "secs": 2.7,
+   "mean": 0.0184
+  },
+  "RAZOR": {
+   "label": "Razor Tunnel",
+   "made": "2026-11-07 22:48",
+   "apply_s": 0.09,
+   "secs": 1.6,
+   "mean": 0.0553
+  },
+  "PULSE_SPHERE": {
+   "label": "Pulse Sphere",
+   "made": "2026-11-19 01:07",
+   "apply_s": 0.32,
+   "secs": 3.0,
+   "mean": 0.0121
+  },
+  "CORONA": {
+   "label": "Shock Corona",
+   "made": "2026-11-07 22:48",
+   "apply_s": 0.08,
+   "secs": 4.2,
+   "mean": 0.1222
+  },
+  "VORTEX_RING": {
+   "label": "Vortex Ring",
+   "made": "2026-11-07 22:48",
+   "apply_s": 0.28,
+   "secs": 5.1,
+   "mean": 0.0588
+  },
+  "STORM_ORB": {
+   "label": "Storm Orb",
+   "made": "2026-11-07 22:48",
+   "apply_s": 0.48,
+   "secs": 7.3,
+   "mean": 0.0467
+  },
+  "FRACTAL_BLOOM": {
+   "label": "Fractal Bloom",
+   "made": "2026-11-09 00:50",
+   "apply_s": 0.18,
+   "secs": 1.9,
+   "mean": 0.0195
+  },
+  "WARP_TUNNEL": {
+   "label": "Warp Tunnel",
+   "made": "2026-11-07 22:48",
+   "apply_s": 0.21,
+   "secs": 1.8,
+   "mean": 0.0864
+  },
+  "SPEED_LINES": {
+   "label": "Speed Lines",
+   "made": "2026-11-07 22:48",
+   "apply_s": 0.27,
+   "secs": 1.8,
+   "mean": 0.0785
+  },
+  "FIBER_HUD": {
+   "label": "Fibre HUD",
+   "made": "2026-11-08 01:07",
+   "apply_s": 0.91,
+   "secs": 5.7,
+   "mean": 0.0825
+  },
+  "ISO_HUD": {
+   "label": "Isoline Gates",
+   "made": "2026-11-08 01:07",
+   "apply_s": 0.67,
+   "secs": 3.9,
+   "mean": 0.1994
+  },
+  "LATTICE_ISO": {
+   "label": "Lattice Isolines",
+   "made": "2026-11-08 01:07",
+   "apply_s": 0.55,
+   "secs": 4.1,
+   "mean": 0.0896
+  },
+  "CRACKLE_PLAIN": {
+   "label": "Crackle Plain",
+   "made": "2026-11-08 01:07",
+   "apply_s": 0.15,
+   "secs": 2.1,
+   "mean": 0.072
+  },
+  "SHARD_RINGS": {
+   "label": "Shard Rings",
+   "made": "2026-11-08 01:08",
+   "apply_s": 0.29,
+   "secs": 3.3,
+   "mean": 0.0833
+  },
+  "BONE_TUNNEL": {
+   "label": "Bone Tunnel",
+   "made": "2026-11-08 14:49",
+   "apply_s": 2.88,
+   "secs": 5.7,
+   "mean": 0.0044
+  },
+  "CLOUD_TUNNEL": {
+   "label": "Cloud Tunnel",
+   "made": "2026-11-08 03:48",
+   "apply_s": 0.01,
+   "secs": 3.8,
+   "mean": 0.1799
+  },
+  "HUD_CYLINDER": {
+   "label": "HUD Cylinder",
+   "made": "2026-11-09 00:50",
+   "apply_s": 3.2,
+   "secs": 6.5,
+   "mean": 0.1823
+  },
+  "SHARD_FIELD": {
+   "label": "Contour Shards",
+   "made": "2026-11-08 03:48",
+   "apply_s": 0.43,
+   "secs": 3.0,
+   "mean": 0.0616
+  },
+  "STORM_HUD": {
+   "label": "Storm HUD",
+   "made": "2026-11-08 03:48",
+   "apply_s": 0.52,
+   "secs": 3.3,
+   "mean": 0.0991
+  },
+  "FIELD_CAGE": {
+   "label": "Field Cage",
+   "made": "2026-11-08 03:48",
+   "apply_s": 0.47,
+   "secs": 2.3,
+   "mean": 0.1407
+  },
+  "DOOR_HALL": {
+   "label": "Door Hall",
+   "made": "2026-11-09 00:50",
+   "apply_s": 5.18,
+   "secs": 7.0,
+   "mean": 0.0079
+  },
+  "LIGHTNING_TREE": {
+   "label": "Lightning Tree",
+   "made": "2026-11-09 00:50",
+   "apply_s": 8.64,
+   "secs": 11.1,
+   "mean": 0.0351
+  },
+  "PLASMA_BRIDGE": {
+   "label": "Plasma Bridge",
+   "made": "2026-11-08 03:48",
+   "apply_s": 0.22,
+   "secs": 4.2,
+   "mean": 0.1867
+  },
+  "SHOCK_DOMES": {
+   "label": "Shock Domes",
+   "made": "2026-11-08 03:48",
+   "apply_s": 0.25,
+   "secs": 3.1,
+   "mean": 0.266
+  },
+  "IMPACT_BURST": {
+   "label": "Impact Burst",
+   "made": "2026-11-08 03:48",
+   "apply_s": 0.13,
+   "secs": 1.5,
+   "mean": 0.0558
+  },
+  "GLYPH_STREET": {
+   "label": "Glyph Street",
+   "made": "2026-11-08 04:49",
+   "apply_s": 0.47,
+   "secs": 2.4,
+   "mean": 0.168
+  },
+  "TV_WALL": {
+   "label": "TV Wall",
+   "made": "2026-11-08 04:49",
+   "apply_s": 0.7,
+   "secs": 2.3,
+   "mean": 0.1809
+  },
+  "FIBRE_EYE": {
+   "label": "Fibre Eye",
+   "made": "2026-11-08 04:49",
+   "apply_s": 0.37,
+   "secs": 2.2,
+   "mean": 0.1502
+  },
+  "ENERGY_BLASTER": {
+   "label": "Energy Blaster",
+   "made": "2026-11-08 04:49",
+   "apply_s": 0.92,
+   "secs": 5.2,
+   "mean": 0.0693
+  },
+  "PIXEL_SORT": {
+   "label": "Pixel Sort",
+   "made": "2026-11-09 00:50",
+   "apply_s": 0.31,
+   "secs": 2.0,
+   "mean": 0.1161
+  },
+  "RADAR_SCOPE": {
+   "label": "Radar Scope",
+   "made": "2026-11-08 14:49",
+   "apply_s": 0.57,
+   "secs": 3.1,
+   "mean": 0.0765
+  },
+  "CORONA_TUNNEL": {
+   "label": "Corona Tunnel",
+   "made": "2026-11-08 14:49",
+   "apply_s": 0.65,
+   "secs": 7.8,
+   "mean": 0.1686
+  },
+  "SHAFT": {
+   "label": "Industrial Shaft",
+   "made": "2026-11-08 17:16",
+   "apply_s": 1.96,
+   "secs": 4.0,
+   "mean": 0.0767
+  },
+  "HOLO_GLOBE": {
+   "label": "Hologram Globe",
+   "made": "2026-11-08 17:16",
+   "apply_s": 0.42,
+   "secs": 3.5,
+   "mean": 0.107
+  },
+  "DUNGEON": {
+   "label": "Dungeon",
+   "made": "2026-11-08 17:16",
+   "apply_s": 1.74,
+   "secs": 3.5,
+   "mean": 0.1601
+  },
+  "LED_CATHEDRAL": {
+   "label": "LED Cathedral",
+   "made": "2026-11-08 17:16",
+   "apply_s": 1.06,
+   "secs": 2.6,
+   "mean": 0.1209
+  },
+  "TESSERACT": {
+   "label": "Tesseract",
+   "made": "2026-11-08 20:44",
+   "apply_s": 0.49,
+   "secs": 3.2,
+   "mean": 0.1225
+  },
+  "FUSION_CORE": {
+   "label": "Fusion Core",
+   "made": "2026-11-08 17:16",
+   "apply_s": 0.21,
+   "secs": 2.1,
+   "mean": 0.257
+  },
+  "HAIR_TUNNEL": {
+   "label": "Hair Tunnel",
+   "made": "2026-11-09 00:51",
+   "apply_s": 0.77,
+   "secs": 4.0,
+   "mean": 0.0611
+  },
+  "MEMORY_SMEAR": {
+   "label": "Memory Smear",
+   "made": "2026-11-09 00:51",
+   "apply_s": 1.17,
+   "secs": 3.8,
+   "mean": 0.2377
+  },
+  "MEMORY_SEA": {
+   "label": "Memory Sea",
+   "made": "2026-11-08 20:45",
+   "apply_s": 0.71,
+   "secs": 2.4,
+   "mean": 0.2212
+  },
+  "MEMORY_SCATTER": {
+   "label": "Memory Scatter",
+   "made": "2026-11-09 00:51",
+   "apply_s": 0.53,
+   "secs": 2.3,
+   "mean": 0.0618
+  },
+  "LIGHT_BURST": {
+   "label": "Light Burst",
+   "made": "2026-11-08 20:45",
+   "apply_s": 0.21,
+   "secs": 2.1,
+   "mean": 0.1873
+  },
+  "LINE_WORLD": {
+   "label": "Line World",
+   "made": "2026-11-09 00:51",
+   "apply_s": 0.85,
+   "secs": 3.0,
+   "mean": 0.1763
+  },
+  "POINT_SCAN": {
+   "label": "Point Scan",
+   "made": "2026-11-09 00:51",
+   "apply_s": 0.35,
+   "secs": 2.3,
+   "mean": 0.2012
+  },
+  "WIRE_TANGLE": {
+   "label": "Wire Tangle",
+   "made": "2026-11-09 00:51",
+   "apply_s": 0.94,
+   "secs": 3.5,
+   "mean": 0.0709
+  },
+  "MOON_SURFACE": {
+   "label": "Moon Surface",
+   "made": "2026-11-09 00:51",
+   "apply_s": 5.01,
+   "secs": 7.7,
+   "mean": 0.0015
+  },
+  "CLOUD_SKY": {
+   "label": "Volumetric Sky",
+   "made": "2026-11-09 00:51",
+   "apply_s": 0.1,
+   "secs": 1.6,
+   "mean": 0.0359
+  },
+  "PAINT_TOWN": {
+   "label": "Painted Town",
+   "made": "2026-11-08 20:45",
+   "apply_s": 0.3,
+   "secs": 1.8,
+   "mean": 0.1514
+  },
+  "VORTEX": {
+   "label": "Particle Vortex",
+   "made": "2026-11-08 20:45",
+   "apply_s": 0.51,
+   "secs": 2.1,
+   "mean": 0.0682
+  },
+  "CLOUD_LIGHT": {
+   "label": "Cloud Light",
+   "made": "2026-11-09 00:50",
+   "apply_s": 0.0,
+   "secs": 1.5,
+   "mean": 0.0032
+  },
+  "KALEIDO_CITY": {
+   "label": "Kaleido City",
+   "made": "2026-11-09 05:27",
+   "apply_s": 0.49,
+   "secs": 6.0,
+   "mean": 0.0713
+  },
+  "JULIA_4D": {
+   "label": "4D Julia",
+   "made": "2026-11-09 05:27",
+   "apply_s": 0.53,
+   "secs": 3.9,
+   "mean": 0.0249
+  },
+  "SDF_MORPH": {
+   "label": "SDF Morph",
+   "made": "2026-11-09 00:50",
+   "apply_s": 0.3,
+   "secs": 4.0,
+   "mean": 0.0299
+  },
+  "LAYERED_TYPE": {
+   "label": "Layered Type",
+   "made": "2026-11-09 05:27",
+   "apply_s": 0.29,
+   "secs": 1.8,
+   "mean": 0.1395
+  },
+  "TEXT_TRAIL": {
+   "label": "Text Trail",
+   "made": "2026-11-09 00:50",
+   "apply_s": 0.19,
+   "secs": 1.9,
+   "mean": 0.1613
+  },
+  "GRADIENT_ART": {
+   "label": "Gradient Art",
+   "made": "2026-11-09 05:27",
+   "apply_s": 0.21,
+   "secs": 1.9,
+   "mean": 0.5131
+  },
+  "GLASS_FLOWER": {
+   "label": "Glass Flower",
+   "made": "2026-11-09 00:51",
+   "apply_s": 0.34,
+   "secs": 2.7,
+   "mean": 0.0465
+  },
+  "HOLO_PROJECTOR": {
+   "label": "Projector Hologram",
+   "made": "2026-11-09 05:27",
+   "apply_s": 0.34,
+   "secs": 6.2,
+   "mean": 0.0606
+  },
+  "SHOCK_VOLUME": {
+   "label": "Shockwave",
+   "made": "2026-11-09 05:27",
+   "apply_s": 0.16,
+   "secs": 3.0,
+   "mean": 0.0702
+  },
+  "SYMBIOTE": {
+   "label": "Symbiote",
+   "made": "2026-11-09 05:27",
+   "apply_s": 0.44,
+   "secs": 1.9,
+   "mean": 0.0277
+  },
+  "PIXEL_HAND": {
+   "label": "Pixel Sort Hand",
+   "made": "2026-11-09 05:27",
+   "apply_s": 3.25,
+   "secs": 5.7,
+   "mean": 0.1508
+  },
+  "FRACTAL_TILES": {
+   "label": "Fractal Tiles",
+   "made": "2026-11-09 05:27",
+   "apply_s": 0.91,
+   "secs": 3.3,
+   "mean": 0.0857
+  },
+  "HOLO_CORNERS": {
+   "label": "Hologram Corners",
+   "made": "2026-11-09 05:27",
+   "apply_s": 0.59,
+   "secs": 7.9,
+   "mean": 0.2131
+  },
+  "LEADED_CORNERS": {
+   "label": "Leaded Corners",
+   "made": "2026-11-18 00:31",
+   "apply_s": 4.18,
+   "secs": 6.3,
+   "mean": 0.3042
+  },
+  "DAMASK_CORNERS": {
+   "label": "Damask Corners",
+   "made": "2026-11-18 00:31",
+   "apply_s": 0.02,
+   "secs": 2.0,
+   "mean": 0.4871
+  },
+  "CLOISONNE_HUD": {
+   "label": "Cloisonne HUD",
+   "made": "2026-11-18 00:31",
+   "apply_s": 0.59,
+   "secs": 2.3,
+   "mean": 0.0745
+  },
+  "MAKIE_CANYON": {
+   "label": "Maki-e Canyon",
+   "made": "2026-11-18 00:31",
+   "apply_s": 0.69,
+   "secs": 2.7,
+   "mean": 0.1371
+  },
+  "FILM_WISP": {
+   "label": "Film Wisp",
+   "made": "2026-11-18 00:31",
+   "apply_s": 0.88,
+   "secs": 2.8,
+   "mean": 0.0801
+  },
+  "PAPER_CANYON": {
+   "label": "Paper Canyon",
+   "made": "2026-11-18 00:31",
+   "apply_s": 0.02,
+   "secs": 2.4,
+   "mean": 0.1141
+  },
+  "HOPF_CORONA": {
+   "label": "Hopf Corona",
+   "made": "2026-11-18 00:31",
+   "apply_s": 0.11,
+   "secs": 5.2,
+   "mean": 0.0818
+  },
+  "GUILLOCHE_CORE": {
+   "label": "Guilloche Core",
+   "made": "2026-11-18 00:31",
+   "apply_s": 2.4,
+   "secs": 5.1,
+   "mean": 0.1308
+  },
+  "AZULEJO_CORNERS": {
+   "label": "Azulejo Tunnel",
+   "made": "2026-11-18 13:49",
+   "apply_s": 4.72,
+   "secs": 8.8,
+   "mean": 0.2545
+  },
+  "NAUTILUS_RINGS": {
+   "label": "Nautilus Rings",
+   "made": "2026-11-18 00:31",
+   "apply_s": 0.0,
+   "secs": 2.4,
+   "mean": 0.1907
+  },
+  "DAMASK_TUNNEL": {
+   "label": "Damask Tunnel",
+   "made": "2026-11-18 13:49",
+   "apply_s": 0.02,
+   "secs": 2.2,
+   "mean": 0.4857
+  },
+  "MAKIE_CORNERS": {
+   "label": "Maki-e Corners",
+   "made": "2026-11-18 13:49",
+   "apply_s": 3.28,
+   "secs": 6.0,
+   "mean": 0.1411
+  },
+  "STEP_CITY": {
+   "label": "Step City",
+   "made": "2026-11-18 13:49",
+   "apply_s": 0.52,
+   "secs": 2.8,
+   "mean": 0.3627
+  },
+  "TEMPO_ORRERY": {
+   "label": "Tempo Orrery",
+   "made": "2026-11-18 13:49",
+   "apply_s": 0.87,
+   "secs": 3.4,
+   "mean": 0.1082
+  },
+  "STEM_RANGES": {
+   "label": "Stem Ranges",
+   "made": "2026-11-18 13:49",
+   "apply_s": 0.02,
+   "secs": 2.3,
+   "mean": 0.1077
+  },
+  "SUMINAGASHI": {
+   "label": "Suminagashi",
+   "made": "2026-11-18 13:49",
+   "apply_s": 6.22,
+   "secs": 8.8,
+   "mean": 0.1996
+  },
+  "STEREO_WINGS": {
+   "label": "Stereo Wings",
+   "made": "2026-11-18 13:56",
+   "apply_s": 0.34,
+   "secs": 2.2,
+   "mean": 0.084
+  },
+  "FERRO_BASS": {
+   "label": "Ferro Bass",
+   "made": "2026-11-18 16:58",
+   "apply_s": 0.5,
+   "secs": 3.4,
+   "mean": 0.0345
+  },
+  "STEM_RIVER": {
+   "label": "Stem River",
+   "made": "2026-11-18 20:55",
+   "apply_s": 10.84,
+   "secs": 14.2,
+   "mean": 0.3066
+  },
+  "VOICE_BRUSH": {
+   "label": "Voice Brush",
+   "made": "2026-11-18 16:58",
+   "apply_s": 2.2,
+   "secs": 5.1,
+   "mean": 0.1068
+  },
+  "SOUND_KNOTS": {
+   "label": "Sound Knots",
+   "made": "2026-11-18 16:58",
+   "apply_s": 3.23,
+   "secs": 5.6,
+   "mean": 0.0543
+  },
+  "KICK_SUNFLOWER": {
+   "label": "Kick Sunflower",
+   "made": "2026-11-18 16:58",
+   "apply_s": 0.29,
+   "secs": 2.7,
+   "mean": 0.0454
+  },
+  "STEP_CITY_CORNERS": {
+   "label": "Step City Corners",
+   "made": "2026-11-18 16:58",
+   "apply_s": 1.23,
+   "secs": 4.0,
+   "mean": 0.3618
+  },
+  "SUMI_PAPER": {
+   "label": "Suminagashi Paper",
+   "made": "2026-11-18 16:59",
+   "apply_s": 6.51,
+   "secs": 9.6,
+   "mean": 0.0858
+  },
+  "MORPHO_WINGS": {
+   "label": "Morpho Wings",
+   "made": "2026-11-18 16:59",
+   "apply_s": 0.31,
+   "secs": 2.8,
+   "mean": 0.0699
+  },
+  "STEM_TUNNEL": {
+   "label": "Stem Tunnel",
+   "made": "2026-11-18 16:59",
+   "apply_s": 3.08,
+   "secs": 6.0,
+   "mean": 0.0991
+  },
+  "CHLADNI_PLATE": {
+   "label": "Chladni Plate",
+   "made": "2026-11-18 20:55",
+   "apply_s": 3.78,
+   "secs": 7.7,
+   "mean": 0.0173
+  },
+  "TESLA_COIL": {
+   "label": "Tesla Coil",
+   "made": "2026-11-18 20:55",
+   "apply_s": 0.46,
+   "secs": 2.9,
+   "mean": 0.0511
+  },
+  "EVENT_HORIZON": {
+   "label": "Accretion Disc",
+   "made": "2026-11-19 01:07",
+   "apply_s": 0.22,
+   "secs": 2.5,
+   "mean": 0.1253
+  },
+  "KINETIC_RAIN": {
+   "label": "Kinetic Rain",
+   "made": "2026-11-18 20:55",
+   "apply_s": 0.49,
+   "secs": 3.0,
+   "mean": 0.0763
+  },
+  "WAVE_TUNNEL": {
+   "label": "Wave Tunnel",
+   "made": "2026-11-18 20:56",
+   "apply_s": 4.24,
+   "secs": 7.1,
+   "mean": 0.1278
+  },
+  "LASER_KNOTS": {
+   "label": "Laser Knots",
+   "made": "2026-11-18 20:56",
+   "apply_s": 5.14,
+   "secs": 7.8,
+   "mean": 0.2043
+  },
+  "FERRO_SPHERE": {
+   "label": "Ferro Sphere",
+   "made": "2026-11-18 20:56",
+   "apply_s": 0.19,
+   "secs": 2.8,
+   "mean": 0.0104
+  },
+  "HIT_GALAXY": {
+   "label": "Hit Galaxy",
+   "made": "2026-11-18 20:56",
+   "apply_s": 4.18,
+   "secs": 7.4,
+   "mean": 0.0454
+  },
+  "GLASSWING": {
+   "label": "Glasswing",
+   "made": "2026-11-18 20:56",
+   "apply_s": 0.29,
+   "secs": 2.9,
+   "mean": 0.0217
+  },
+  "GOLD_INK": {
+   "label": "Gold Ink",
+   "made": "2026-11-18 20:56",
+   "apply_s": 5.94,
+   "secs": 9.1,
+   "mean": 0.1277
+  },
+  "PENDULUM_WAVE": {
+   "label": "Pendulum Wave",
+   "made": "2026-11-19 15:37",
+   "apply_s": 0.69,
+   "secs": 3.1,
+   "mean": 0.0518
+  },
+  "PIPE_DREAM": {
+   "label": "Pipe Dream",
+   "made": "2026-11-19 01:07",
+   "apply_s": 4.22,
+   "secs": 6.6,
+   "mean": 0.0356
+  },
+  "BEAT_CUBE": {
+   "label": "Beat Cube",
+   "made": "2026-11-19 15:37",
+   "apply_s": 4.66,
+   "secs": 7.0,
+   "mean": 0.1029
+  },
+  "SPEAKER_WALL": {
+   "label": "Speaker Wall",
+   "made": "2026-11-19 01:07",
+   "apply_s": 1.15,
+   "secs": 4.0,
+   "mean": 0.0118
+  },
+  "BEAT_LASERS": {
+   "label": "Beat Lasers",
+   "made": "2026-11-19 01:07",
+   "apply_s": 6.95,
+   "secs": 9.4,
+   "mean": 0.0831
+  },
+  "KNOT_TURNS": {
+   "label": "Knot Turns",
+   "made": "2026-11-19 01:07",
+   "apply_s": 0.01,
+   "secs": 2.4,
+   "mean": 0.1662
+  },
+  "CLOCK_SPHERE": {
+   "label": "Clock Sphere",
+   "made": "2026-11-19 01:07",
+   "apply_s": 0.01,
+   "secs": 2.2,
+   "mean": 0.012
+  },
+  "FLIP_WALL": {
+   "label": "Flip Dots",
+   "made": "2026-11-19 15:37",
+   "apply_s": 2.99,
+   "secs": 5.4,
+   "mean": 0.0392
+  },
+  "RIPPLE_TANK": {
+   "label": "Ripple Tank",
+   "made": "2026-11-19 15:37",
+   "apply_s": 5.28,
+   "secs": 7.9,
+   "mean": 0.0094
+  },
+  "HARMONOGRAPH": {
+   "label": "Harmonograph",
+   "made": "2026-11-19 15:37",
+   "apply_s": 0.63,
+   "secs": 2.7,
+   "mean": 0.0359
+  },
+  "IRIS_WALL": {
+   "label": "Iris Wall",
+   "made": "2026-11-20 16:07",
+   "apply_s": 1.5,
+   "secs": 3.4,
+   "mean": 0.0636
+  },
+  "GIMBAL": {
+   "label": "Gimbal",
+   "made": "2026-11-19 20:46",
+   "apply_s": 6.72,
+   "secs": 8.9,
+   "mean": 0.1108
+  },
+  "CLOCKWORK": {
+   "label": "Clockwork",
+   "made": "2026-11-19 20:46",
+   "apply_s": 3.27,
+   "secs": 5.8,
+   "mean": 0.02
+  },
+  "PRESS_LINE": {
+   "label": "Press Line",
+   "made": "2026-11-19 20:46",
+   "apply_s": 7.86,
+   "secs": 10.6,
+   "mean": 0.0114
+  },
+  "STRANDBEEST": {
+   "label": "Strandbeest",
+   "made": "2026-11-19 20:46",
+   "apply_s": 5.95,
+   "secs": 8.8,
+   "mean": 0.0384
+  },
+  "MUSIC_BOX": {
+   "label": "Music Box",
+   "made": "2026-11-19 20:46",
+   "apply_s": 1.93,
+   "secs": 4.5,
+   "mean": 0.0417
+  },
+  "WAVE_MACHINE": {
+   "label": "Wave Machine",
+   "made": "2026-11-19 20:47",
+   "apply_s": 5.95,
+   "secs": 8.5,
+   "mean": 0.0281
+  },
+  "HARMONO_BAR": {
+   "label": "Harmonograph One Bar",
+   "made": "2026-11-19 20:47",
+   "apply_s": 0.77,
+   "secs": 2.9,
+   "mean": 0.0114
+  },
+  "HARMONO_2BAR": {
+   "label": "Harmonograph Two Bars",
+   "made": "2026-11-19 20:47",
+   "apply_s": 0.01,
+   "secs": 2.0,
+   "mean": 0.0369
+  },
+  "SPECTRUM_TUBE": {
+   "label": "Spectrum Tube",
+   "made": "2026-11-20 17:42",
+   "apply_s": 1.71,
+   "secs": 3.9,
+   "mean": 0.2206
+  },
+  "SPECTROGRAM": {
+   "label": "Spectrogram",
+   "made": "2026-11-20 17:42",
+   "apply_s": 0.02,
+   "secs": 1.9,
+   "mean": 0.2912
+  },
+  "WAVE_DOTS": {
+   "label": "Wave Dots",
+   "made": "2026-11-20 17:42",
+   "apply_s": 0.02,
+   "secs": 2.2,
+   "mean": 0.1447
+  },
+  "HEX_TWIST": {
+   "label": "Hex Twist",
+   "made": "2026-11-20 17:42",
+   "apply_s": 0.02,
+   "secs": 1.7,
+   "mean": 0.2777
+  },
+  "POLAR_TUNNEL": {
+   "label": "Polar Tunnel",
+   "made": "2026-11-20 17:42",
+   "apply_s": 0.29,
+   "secs": 1.8,
+   "mean": 0.1454
+  },
+  "METABALL_LINES": {
+   "label": "Metaball Lines",
+   "made": "2026-11-20 17:42",
+   "apply_s": 0.17,
+   "secs": 1.7,
+   "mean": 0.1462
+  },
+  "KALEIDO_FRACTAL": {
+   "label": "Kaleido Fractal",
+   "made": "2026-11-20 17:42",
+   "apply_s": 0.14,
+   "secs": 1.7,
+   "mean": 0.2029
+  },
+  "MATRIX_RAIN": {
+   "label": "Matrix Rain",
+   "made": "2026-11-20 17:42",
+   "apply_s": 0.07,
+   "secs": 1.6,
+   "mean": 0.0623
+  },
+  "RADAR_SWEEP": {
+   "label": "Radar Sweep",
+   "made": "2026-11-20 21:03",
+   "apply_s": 0.5,
+   "secs": 2.7,
+   "mean": 0.053
+  },
+  "LISSAJOUS_SCOPE": {
+   "label": "Lissajous Scope",
+   "made": "2026-11-20 21:03",
+   "apply_s": 0.34,
+   "secs": 2.2,
+   "mean": 0.1209
+  },
+  "CIRCUIT_TRACES": {
+   "label": "Circuit Traces",
+   "made": "2026-11-20 21:03",
+   "apply_s": 0.24,
+   "secs": 2.1,
+   "mean": 0.0455
+  },
+  "HEX_HUD": {
+   "label": "Hex HUD",
+   "made": "2026-11-20 21:03",
+   "apply_s": 0.13,
+   "secs": 2.0,
+   "mean": 0.1904
+  },
+  "DATA_WALL": {
+   "label": "Data Wall",
+   "made": "2026-11-20 21:03",
+   "apply_s": 0.94,
+   "secs": 2.9,
+   "mean": 0.1588
+  },
+  "WARP_GRID": {
+   "label": "Warp Grid",
+   "made": "2026-11-20 21:03",
+   "apply_s": 0.31,
+   "secs": 2.0,
+   "mean": 0.0546
+  },
+  "PULSAR_RIDGES": {
+   "label": "Pulsar Ridges",
+   "made": "2026-11-21 12:59",
+   "apply_s": 4.45,
+   "secs": 7.6,
+   "mean": 0.1833
+  },
+  "LINE_TUNNEL": {
+   "label": "Line Tunnel",
+   "made": "2026-11-20 21:03",
+   "apply_s": 0.02,
+   "secs": 1.8,
+   "mean": 0.2169
+  },
+  "SONAR_RINGS": {
+   "label": "Sonar Rings",
+   "made": "2026-11-21 12:59",
+   "apply_s": 0.02,
+   "secs": 2.5,
+   "mean": 0.085
+  },
+  "SIGNAL_WATERFALL": {
+   "label": "Signal Waterfall",
+   "made": "2026-11-21 12:59",
+   "apply_s": 0.82,
+   "secs": 2.8,
+   "mean": 0.2261
+  },
+  "STRIP_CHART": {
+   "label": "Strip Chart",
+   "made": "2026-11-21 12:59",
+   "apply_s": 1.47,
+   "secs": 3.3,
+   "mean": 0.1063
+  },
+  "COLLIDER": {
+   "label": "Collider",
+   "made": "2026-11-21 12:59",
+   "apply_s": 1.17,
+   "secs": 2.9,
+   "mean": 0.0251
+  },
+  "CONSTELLATION": {
+   "label": "Constellation",
+   "made": "2026-11-21 12:59",
+   "apply_s": 1.6,
+   "secs": 3.4,
+   "mean": 0.0146
+  },
+  "TERMINAL": {
+   "label": "Terminal",
+   "made": "2026-11-21 12:59",
+   "apply_s": 0.76,
+   "secs": 2.5,
+   "mean": 0.1104
+  },
+  "EYE_DIAGRAM": {
+   "label": "Eye Diagram",
+   "made": "2026-11-21 12:59",
+   "apply_s": 2.1,
+   "secs": 4.0,
+   "mean": 0.0314
+  },
+  "WIRE_TERRAIN": {
+   "label": "Wire Terrain",
+   "made": "2026-11-21 12:59",
+   "apply_s": 0.02,
+   "secs": 2.1,
+   "mean": 0.1536
+  },
+  "WIRE_TUNNEL": {
+   "label": "Wire Tunnel",
+   "made": "2026-11-21 12:59",
+   "apply_s": 0.02,
+   "secs": 2.1,
+   "mean": 0.3389
+  },
+  "POLAR_WEB": {
+   "label": "Polar Web",
+   "made": "2026-11-21 12:59",
+   "apply_s": 0.02,
+   "secs": 2.0,
+   "mean": 0.1071
+  },
+  "FRACTAL_FLAME": {
+   "label": "Fractal Flame",
+   "made": "2026-11-26 23:11",
+   "apply_s": 0.42,
+   "secs": 4.8,
+   "mean": 0.0402
+  },
+  "CLIFFORD_DUST": {
+   "label": "Clifford Dust",
+   "made": "2026-11-26 23:11",
+   "apply_s": 0.0,
+   "secs": 3.4,
+   "mean": 0.1106
+  },
+  "JULIA_DUST": {
+   "label": "Julia Dust",
+   "made": "2026-11-26 23:11",
+   "apply_s": 0.0,
+   "secs": 3.2,
+   "mean": 0.0345
+  },
+  "LIFE_BAR": {
+   "label": "Life Bar",
+   "made": "2026-11-26 23:12",
+   "apply_s": 1.58,
+   "secs": 3.9,
+   "mean": 0.0628
+  },
+  "BRAIN_STORM": {
+   "label": "Brain Storm",
+   "made": "2026-11-26 23:12",
+   "apply_s": 0.01,
+   "secs": 2.0,
+   "mean": 0.0659
+  },
+  "RULE_30": {
+   "label": "Rule 30",
+   "made": "2026-11-26 23:12",
+   "apply_s": 0.01,
+   "secs": 2.2,
+   "mean": 0.231
+  },
+  "TWISTER": {
+   "label": "Twister",
+   "made": "2026-11-26 23:12",
+   "apply_s": 1.19,
+   "secs": 2.6,
+   "mean": 0.1143
+  },
+  "VECTOR_MONITOR": {
+   "label": "Vector Monitor",
+   "made": "2026-11-26 23:12",
+   "apply_s": 0.96,
+   "secs": 2.5,
+   "mean": 0.0428
+  },
+  "ARROW_FIELD": {
+   "label": "Arrow Field",
+   "made": "2026-11-26 23:12",
+   "apply_s": 0.17,
+   "secs": 1.6,
+   "mean": 0.0368
+  },
+  "SLIPPED_TRACES": {
+   "label": "Slipped Traces",
+   "made": "2026-11-26 23:12",
+   "apply_s": 0.28,
+   "secs": 2.0,
+   "mean": 0.0548
+  },
+  "ECHO_HEX": {
+   "label": "Echo Hex",
+   "made": "2026-11-26 23:12",
+   "apply_s": 0.16,
+   "secs": 1.6,
+   "mean": 0.173
+  },
+  "SPIRAL_RADAR": {
+   "label": "Spiral Radar",
+   "made": "2026-11-26 23:12",
+   "apply_s": 0.27,
+   "secs": 1.8,
+   "mean": 0.0573
+  }
+ },
+ "window": {
+  "song": "All_Is_Fair_In_Love_And_Brostep_with_Ragga_Twins_KLICKAUD",
+  "drop_s": 27.763,
+  "frames": [
+   688,
+   691,
+   694,
+   697,
+   700,
+   703,
+   706,
+   709,
+   712,
+   715,
+   718,
+   721,
+   724,
+   727,
+   730,
+   733
+  ],
+  "fps": 24,
+  "size": [
+   320,
+   180
+  ],
+  "step": 3
+ }
+}

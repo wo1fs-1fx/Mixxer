@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "about": "Suggest Look (CLAP): every prompt describes a kind of music; the song and each section are scored against all of them, and the best matches suggest their look, set and accent. Edit freely: change the words, add prompts, point them at other Looks (keys: RIBBONS TUNNEL SCOPE LINES CITY ORB STEMS SPIRAL WALL PULSE TERRAIN HALO STEREO DUO EQ TOWER SPEC_TUNNEL PLANET EKG LISSAJOUS STEM_RINGS CURTAIN CROSS), sets (VOID GRID STAGE INDUSTRIAL RUINS SPACE CITY TUNNEL TRANSPARENT LASERS OCEAN AURORA CROWD DESERT WHITE CANDY SKY MEADOW DISCO CHROME) and accents (BLOOD EMBER SICK STEEL MOON TOXIC CANDY AQUA GOLD HOLO). Mixxer reads this file each time it scores; Score Again after editing.",
+ "prompts": [
+  {"text": "aggressive death metal with blast beats and growled vocals", "look": "CITY", "env": "INDUSTRIAL", "accent": "BLOOD"},
+  {"text": "heavy metal breakdown with chugging palm-muted guitars", "look": "SPEC_TUNNEL", "env": "RUINS", "accent": "BLOOD"},
+  {"text": "slow doomy sludge metal, heavy and dark", "look": "TERRAIN", "env": "RUINS", "accent": "EMBER"},
+  {"text": "technical progressive metal with fast odd-time riffs", "look": "HALO", "env": "INDUSTRIAL", "accent": "STEEL"},
+  {"text": "hard rock band with live drums and distorted guitars", "look": "STEMS", "env": "STAGE", "accent": "EMBER"},
+  {"text": "punk rock, fast and loud", "look": "EQ", "env": "STAGE", "accent": "BLOOD"},
+  {"text": "brostep with heavy wobble bass and aggressive drops", "look": "SPEC_TUNNEL", "env": "GRID", "accent": "TOXIC"},
+  {"text": "dubstep with deep sub bass and half-time drums", "look": "HALO", "env": "LASERS", "accent": "SICK"},
+  {"text": "fast drum and bass with rolling breakbeats", "look": "TUNNEL", "env": "TUNNEL", "accent": "STEEL"},
+  {"text": "bright electronic dance music with a big euphoric drop", "look": "SPIRAL", "env": "LASERS", "accent": "TOXIC"},
+  {"text": "hard techno, industrial and pounding", "look": "TOWER", "env": "INDUSTRIAL", "accent": "STEEL"},
+  {"text": "hardstyle rave with distorted kicks", "look": "HALO", "env": "CROWD", "accent": "BLOOD"},
+  {"text": "retro synthwave with arpeggiated synthesizers", "look": "LINES", "env": "GRID", "accent": "TOXIC"},
+  {"text": "hip hop beat with heavy 808 bass and rap vocals", "look": "PULSE", "env": "CITY", "accent": "GOLD"},
+  {"text": "trap music with rolling hi-hats and booming 808s", "look": "ORB", "env": "CITY", "accent": "TOXIC"},
+  {"text": "calm ambient music with soft pads", "look": "STEM_RINGS", "env": "SPACE", "accent": "MOON"},
+  {"text": "chill lo-fi beat, relaxed and warm", "look": "RIBBONS", "env": "MEADOW", "accent": "AQUA"},
+  {"text": "happy upbeat pop song with catchy vocals", "look": "PLANET", "env": "CANDY", "accent": "CANDY"},
+  {"text": "emotional ballad with a solo singer", "look": "EKG", "env": "OCEAN", "accent": "MOON"},
+  {"text": "epic orchestral cinematic music", "look": "WALL", "env": "DESERT", "accent": "GOLD"},
+  {"text": "acoustic jazz with piano and upright bass", "look": "LISSAJOUS", "env": "VOID", "accent": "GOLD"},
+  {"text": "funky disco groove with bass guitar", "look": "CROSS", "env": "DISCO", "accent": "HOLO"},
+  {"text": "dark atmospheric soundscape, eerie and cold", "look": "CURTAIN", "env": "AURORA", "accent": "STEEL"},
+  {"text": "glitchy experimental electronic music", "look": "SCOPE", "env": "CHROME", "accent": "HOLO"}
+ ]
+}

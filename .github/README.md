@@ -52,7 +52,7 @@ panel: your stems as tracks, a mixer, and camera cuts laid out on the bars.
   <img src="about/preset-settings.jpg" width="360" alt="Preset Settings: hue, saturation and glow sliders, accent colours and effect controls">
 </p>
 
-## Presets in motion
+## Preset Examples
 
 Two-second loops from the app's own preset gallery.
 

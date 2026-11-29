@@ -33,8 +33,8 @@ Drop a song in. In one go, Mixxer:
 A copy built from this code installs the stem splitter with one click the first time (about 350 MB).
 
 Then try any of **hundreds of presets**, each a whole scene in one click. Fine-tuning and editing are easy in the **Studio**
-panel: your stems as tracks, a mixer, and camera cuts laid out on the bars. Render to MP4, or to ProRes 4444 with a
-transparent background.
+panel: your stems as tracks, a mixer, and camera cuts laid out on the bars. 
+
 
 ## Screenshots
 

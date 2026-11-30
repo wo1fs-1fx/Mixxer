@@ -179,10 +179,13 @@ def draw_song(self, context):
             box = L.box()
             box.label(text='Drop a song or its stems on the viewport', icon='IMPORT')
             box.label(text='Stems from Logic are recognised by name', icon='BLANK1')
-    if not paths.splitter_installed():
+    if st.busy:
+        pass                        # an install or another job is running: no button that could start a second one
+    elif not paths.splitter_installed():
         b = L.box()
-        b.label(text='Stem splitter not installed', icon='ERROR')
-        b.operator('mixxer.install_splitter', icon='IMPORT', text='Install (about 350 MB)')
+        both = not paths.beat_this_installed()      # the button gets Beat This! too, when it is missing
+        b.label(text='Splitter and beat tracker not installed' if both else 'Stem splitter not installed', icon='ERROR')
+        b.operator('mixxer.install_splitter', icon='IMPORT', text='Install (about %d MB)' % (430 if both else 350))
     elif not paths.beat_this_installed():
         b = L.box()
         b.label(text='Beat This! (neural beats) not installed', icon='INFO')

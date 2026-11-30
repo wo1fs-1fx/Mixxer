@@ -5489,7 +5489,8 @@ another) with its Python compiled ahead, and the default preferences.
   same geometry nodes that read a baked song read the stream. Blender's playback runs with frame dropping, so the
   timeline keeps real time, and a frame-change handler writes what arrived since the last frame (about 3 ms).
 - Beat This! (CPJKU, MIT; the `final0` checkpoint, 80 MB) is installed into Mixxer's own runtime by the same
-  Install flow as Demucs (`runtime/site_beats`, its checkpoint in `runtime/torch_home`). It runs on the Apple GPU
+  Install flow as Demucs (`runtime/site_beats`, its checkpoint in `runtime/torch_home`): the **Install** button in
+  the Mixxer panel gets both, about 430 MB, when neither is there. It runs on the Apple GPU
   (MPS), which gives exactly the same beats as the CPU and is about 3× faster: about 0.6 s for a 4-minute song. A
   Core ML or MLX port wouldn't be worth it at that speed. MP3 / M4A songs are decoded with macOS's `afconvert` first.
   It runs on the mix and on the drums stem; the result that agrees better with Mixxer's own grid is used (a tie goes

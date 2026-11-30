@@ -30,7 +30,8 @@ Drop a song in. In one go, Mixxer:
 - **finds the BPM, bars and sections**, and syncs camera spins or movements to the bpm (180 rotations every bar),
 - **builds a 3D visualizer that reacts to the audio**: kick, snare, hats, bass and vocals can each drive motion, light and effects,
 
-A copy built from this code installs the stem splitter with one click the first time (about 350 MB).
+A copy built from this code installs the stem splitter and the beat tracker with one click the first time (about
+430 MB).
 
 Then try any of **hundreds of presets**, each a whole scene in one click. Fine-tuning and editing are easy in the **Studio**
 panel: your stems as tracks, a mixer, and camera cuts laid out on the bars. 
@@ -58,30 +59,44 @@ Two-second loops from the app's own preset gallery.
 
 <table>
   <tr>
-    <td align="center"><img src="about/loops/cable-throat.gif" width="260" alt="Cable Throat"><br>Cable Throat<br><sub>Ducky 3D</sub></td>
-    <td align="center"><img src="about/loops/contour-city.gif" width="260" alt="Contour City"><br>Contour City<br><sub>Ducky 3D</sub></td>
-    <td align="center"><img src="about/loops/isoline-tunnel.gif" width="260" alt="Isoline Tunnel"><br>Isoline Tunnel<br><sub>Ducky 3D</sub></td>
+    <td align="center"><img src="about/loops/cable-throat.gif" width="260" alt="Cable Throat"><br>Cable Throat<br><sub><a href="https://www.youtube.com/@TheDucky3D">Ducky 3D</a></sub></td>
+    <td align="center"><img src="about/loops/contour-city.gif" width="260" alt="Contour City"><br>Contour City<br><sub><a href="https://www.youtube.com/@TheDucky3D">Ducky 3D</a></sub></td>
+    <td align="center"><img src="about/loops/isoline-tunnel.gif" width="260" alt="Isoline Tunnel"><br>Isoline Tunnel<br><sub><a href="https://www.youtube.com/@TheDucky3D">Ducky 3D</a></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="about/loops/fractal-field.gif" width="260" alt="Fractal Field"><br>Fractal Field<br><sub>Bad Normals</sub></td>
-    <td align="center"><img src="about/loops/hologram-loop.gif" width="260" alt="Hologram Loop"><br>Hologram Loop<br><sub>Bad Normals</sub></td>
-    <td align="center"><img src="about/loops/glitch-grid.gif" width="260" alt="Glitch Grid"><br>Glitch Grid<br><sub>Ducky 3D</sub></td>
+    <td align="center"><img src="about/loops/fractal-field.gif" width="260" alt="Fractal Field"><br>Fractal Field<br><sub><a href="https://www.youtube.com/@BadNormals">Bad Normals</a></sub></td>
+    <td align="center"><img src="about/loops/hologram-loop.gif" width="260" alt="Hologram Loop"><br>Hologram Loop<br><sub><a href="https://www.youtube.com/@BadNormals">Bad Normals</a></sub></td>
+    <td align="center"><img src="about/loops/glitch-grid.gif" width="260" alt="Glitch Grid"><br>Glitch Grid<br><sub><a href="https://www.youtube.com/@TheDucky3D">Ducky 3D</a></sub></td>
   </tr>
   <tr>
     <td align="center"><img src="about/loops/static-panels.gif" width="260" alt="Static Panels"><br>Static Panels<br><sub>Modular</sub></td>
-    <td align="center"><img src="about/loops/isoline-canyon.gif" width="260" alt="Isoline Canyon"><br>Isoline Canyon<br><sub>Ducky 3D</sub></td>
-    <td align="center"><img src="about/loops/core-bloom-dither.gif" width="260" alt="Core Bloom Dither"><br>Core Bloom Dither<br><sub>Ducky 3D</sub></td>
+    <td align="center"><img src="about/loops/isoline-canyon.gif" width="260" alt="Isoline Canyon"><br>Isoline Canyon<br><sub><a href="https://www.youtube.com/@TheDucky3D">Ducky 3D</a></sub></td>
+    <td align="center"><img src="about/loops/core-bloom-dither.gif" width="260" alt="Core Bloom Dither"><br>Core Bloom Dither<br><sub><a href="https://www.youtube.com/@TheDucky3D">Ducky 3D</a></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="about/loops/corona-burst.gif" width="260" alt="Corona Burst"><br>Corona Burst<br><sub>Iago Mota</sub></td>
-    <td align="center"><img src="about/loops/music-rings.gif" width="260" alt="Music Rings"><br>Music Rings<br><sub>MTR Animation</sub></td>
-    <td align="center"><img src="about/loops/pixel-sort-hand.gif" width="260" alt="Pixel Sort Hand"><br>Pixel Sort Hand<br><sub>Bad Normals</sub></td>
+    <td align="center"><img src="about/loops/corona-burst.gif" width="260" alt="Corona Burst"><br>Corona Burst<br><sub><a href="https://www.youtube.com/@IagoMotaVFX">Iago Mota</a></sub></td>
+    <td align="center"><img src="about/loops/music-rings.gif" width="260" alt="Music Rings"><br>Music Rings<br><sub><a href="https://www.youtube.com/@mtranimation">MTR Animation</a></sub></td>
+    <td align="center"><img src="about/loops/pixel-sort-hand.gif" width="260" alt="Pixel Sort Hand"><br>Pixel Sort Hand<br><sub><a href="https://www.youtube.com/@BadNormals">Bad Normals</a></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="about/loops/flash-flight.gif" width="260" alt="Flash Flight"><br>Flash Flight<br><sub>MTR Animation</sub></td>
-    <td align="center"><img src="about/loops/overcast-clouds.gif" width="260" alt="Overcast Clouds"><br>Overcast Clouds<br><sub>MTR Animation</sub></td>
+    <td align="center"><img src="about/loops/flash-flight.gif" width="260" alt="Flash Flight"><br>Flash Flight<br><sub><a href="https://www.youtube.com/@mtranimation">MTR Animation</a></sub></td>
+    <td align="center"><img src="about/loops/overcast-clouds.gif" width="260" alt="Overcast Clouds"><br>Overcast Clouds<br><sub><a href="https://www.youtube.com/@mtranimation">MTR Animation</a></sub></td>
+    <td align="center"><img src="about/loops/eye-diagram.gif" width="260" alt="Eye Diagram"><br>Eye Diagram<br><sub>Modular</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="about/loops/strip-chart.gif" width="260" alt="Strip Chart"><br>Strip Chart<br><sub>Modular</sub></td>
+    <td align="center"><img src="about/loops/rule-30.gif" width="260" alt="Rule 30"><br>Rule 30<br><sub>Modular</sub></td>
+    <td align="center"><img src="about/loops/nixie-spectrum.gif" width="260" alt="Nixie Spectrum"><br>Nixie Spectrum<br><sub>FX Playlist*</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="about/loops/gyroid.gif" width="260" alt="Gyroid"><br>Gyroid<br><sub>FX Playlist*</sub></td>
+    <td align="center"><img src="about/loops/veil.gif" width="260" alt="Veil"><br>Veil<br><sub>FX Playlist*</sub></td>
+    <td align="center"><img src="about/loops/sierpinski.gif" width="260" alt="Sierpinski"><br>Sierpinski<br><sub>FX Playlist*</sub></td>
   </tr>
 </table>
+
+<sub>* Nixie Spectrum, Gyroid, Veil and Sierpinski come with the FX Playlist pack, which isn't part of this repository,
+so a copy built from GitHub doesn't include them.</sub>
 
 ## Demo song
 
@@ -96,7 +111,8 @@ and bundled third-party pieces keep their own licenses: see [THIRD_PARTY_NOTICES
 ## Credits
 
 Built on [Blender](https://www.blender.org).
-The name under each loop is the artist or collection the preset comes from. Stems are split with
+The name under each loop is the artist the preset comes from, linked to their YouTube channel; Modular is Mixxer's own
+set, and FX Playlist the pack noted under the loops. Stems are split with
 [Demucs](https://github.com/facebookresearch/demucs) and beats are checked with
 [Beat This!](https://github.com/CPJKU/beat_this).
 

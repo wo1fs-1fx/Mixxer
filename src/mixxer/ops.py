@@ -773,7 +773,8 @@ class MIXXER_OT_cancel(Operator):
 
 
 class MIXXER_OT_install_splitter(Operator):
-    """Download PyTorch + Demucs (about 350 MB) into Mixxer's own folder so it can split songs into stems"""
+    """Download PyTorch, Demucs and Beat This! (about 430 MB) into Mixxer's own folder, so it can split songs into
+    stems and find their beats"""
     bl_idname = 'mixxer.install_splitter'
     bl_label = 'Install Stem Splitter'
     models: StringProperty(default='htdemucs,htdemucs_6s')
@@ -781,6 +782,11 @@ class MIXXER_OT_install_splitter(Operator):
     def execute(self, context):
         def done(sc, job, st):
             sc.mixxer.status = st.get('message', 'Stem splitter ready')
+            if not paths.beat_this_installed():     # one button gets both: Beat This! straight after the splitter
+                def beats_done(sc, job, st):
+                    sc.mixxer.status = st.get('message', 'Beat This! ready') + \
+                        ': it runs on the next song you drop (or Re-analyse)'
+                jobs.start_install_beats(sc, beats_done)
         jobs.start_install(context.scene, self.models, done)
         return {'FINISHED'}
 

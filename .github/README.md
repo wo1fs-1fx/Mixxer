@@ -61,7 +61,7 @@ Two-second loops from the app's own preset gallery.
   <tr>
     <td align="center"><img src="about/loops/cable-throat.gif" width="260" alt="Cable Throat"><br>Cable Throat<br><sub><a href="https://www.youtube.com/@TheDucky3D">Ducky 3D</a></sub></td>
     <td align="center"><img src="about/loops/contour-city.gif" width="260" alt="Contour City"><br>Contour City<br><sub><a href="https://www.youtube.com/@TheDucky3D">Ducky 3D</a></sub></td>
-    <td align="center"><img src="about/loops/isoline-tunnel.gif" width="260" alt="Isoline Tunnel"><br>Isoline Tunnel<br><sub><a href="https://www.youtube.com/@TheDucky3D">Ducky 3D</a></sub></td>
+    <td align="center"><img src="about/loops/flash-flight-crt.gif" width="260" alt="Flash Flight CRT"><br>Flash Flight CRT<br><sub><a href="https://www.youtube.com/@mtranimation">MTR Animation</a></sub></td>
   </tr>
   <tr>
     <td align="center"><img src="about/loops/fractal-field.gif" width="260" alt="Fractal Field"><br>Fractal Field<br><sub><a href="https://www.youtube.com/@BadNormals">Bad Normals</a></sub></td>
@@ -74,12 +74,12 @@ Two-second loops from the app's own preset gallery.
     <td align="center"><img src="about/loops/core-bloom-dither.gif" width="260" alt="Core Bloom Dither"><br>Core Bloom Dither<br><sub><a href="https://www.youtube.com/@TheDucky3D">Ducky 3D</a></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="about/loops/corona-burst.gif" width="260" alt="Corona Burst"><br>Corona Burst<br><sub><a href="https://www.youtube.com/@IagoMotaVFX">Iago Mota</a></sub></td>
+    <td align="center"><img src="about/loops/corona-kaleido.gif" width="260" alt="Corona Kaleido"><br>Corona Kaleido<br><sub><a href="https://www.youtube.com/@IagoMotaVFX">Iago Mota</a></sub></td>
     <td align="center"><img src="about/loops/music-rings.gif" width="260" alt="Music Rings"><br>Music Rings<br><sub><a href="https://www.youtube.com/@mtranimation">MTR Animation</a></sub></td>
     <td align="center"><img src="about/loops/pixel-sort-hand.gif" width="260" alt="Pixel Sort Hand"><br>Pixel Sort Hand<br><sub><a href="https://www.youtube.com/@BadNormals">Bad Normals</a></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="about/loops/flash-flight.gif" width="260" alt="Flash Flight"><br>Flash Flight<br><sub><a href="https://www.youtube.com/@mtranimation">MTR Animation</a></sub></td>
+    <td align="center"><img src="about/loops/phase-rings.gif" width="260" alt="Phase Rings"><br>Phase Rings<br><sub>Modular</sub></td>
     <td align="center"><img src="about/loops/overcast-clouds.gif" width="260" alt="Overcast Clouds"><br>Overcast Clouds<br><sub><a href="https://www.youtube.com/@mtranimation">MTR Animation</a></sub></td>
     <td align="center"><img src="about/loops/eye-diagram.gif" width="260" alt="Eye Diagram"><br>Eye Diagram<br><sub>Modular</sub></td>
   </tr>
